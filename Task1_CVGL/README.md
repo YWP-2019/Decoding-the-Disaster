@@ -4,9 +4,9 @@ This directory contains the code for **Task 1** of [GRDisaster](../README.md).
 
 > *Decoding the Disaster: Multi-Task Geospatial Reasoning with Vision-Language Models and Crowdsourced Imagery for Disaster Mapping*
 
-Given a crowdsourced disaster photo from PhotoMappers (**VGI**), the retrieval models search a gallery of georeferenced Google Street View panoramas (**SVI**) and Bing remote sensing imagery (**RSI**). The top-ranked location provides a candidate VGI–SVI–RSI triplet for verification in [Task 2](../Task2_Spatial_Reasoning/).
+Given a crowdsourced disaster image from PhotoMappers (**VGI**), the retrieval models search a gallery of georeferenced Google Street View panoramas (**SVI**) and Bing remote sensing imagery (**RSI**). The top-ranked location provides a candidate VGI–SVI–RSI triplet for verification in [Task 2](../Task2_Spatial_Reasoning/).
 
-The **PLONK** baselines use Riemannian flow matching (RFM) to predict coordinates directly from the VGI photo without a reference gallery.
+The **PLONK** baselines use Riemannian flow matching (RFM) to predict coordinates directly from the VGI image without a reference gallery.
 
 ## 🧭 Method
 
@@ -39,9 +39,9 @@ python scripts/build_dataset.py --dataset-root /path/to/dataset
 ```
 
 <details>
-<summary>Optional · Use the original PhotoMappers photos</summary>
+<summary>Optional · Use the original PhotoMappers images</summary>
 
-To download the original VGI photos and use them with the same SVI and RSI references, run these commands instead.
+To download the original VGI images and use them with the same SVI and RSI references, run these commands instead.
 
 ```bash
 python scripts/download_vgi.py --out data/vgi_original
@@ -114,7 +114,7 @@ Task1_CVGL/
 
 - **Data split.** Training and test locations are distinct, although the same disaster event may appear in both subsets.
 - **Model selection.** The benchmark has no separate validation split. We selected checkpoints using test R@1 and tuned the fusion weight and Sinkhorn temperature on the test groups.
-- **Gallery coverage.** Each query has a matching location in the gallery. Sinkhorn re-ranking may be less effective when multiple photos share a location. PLONK operates without a gallery, so its distance metrics should be interpreted in that context.
+- **Gallery coverage.** Each query has a matching location in the gallery. Sinkhorn re-ranking may be less effective when multiple images share a location. PLONK operates without a gallery, so its distance metrics should be interpreted in that context.
 
 See [Reproducibility notes](docs/REPRODUCIBILITY.md) for details on the recall protocols used in the training logs and evaluation scripts.
 
