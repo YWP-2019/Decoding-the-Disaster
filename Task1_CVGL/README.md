@@ -32,7 +32,7 @@ python -m pip install -r requirements.txt
 python -m pip install -e .
 ```
 
-## 📂 Data preparation
+## 📂 Data Preparation
 
 See the [main README](../README.md) for dataset access. Place the benchmark split file at `data/splits/photomappers_8780_split.csv`. The scripts use it to match image filenames with coordinates and train/test assignments.
 
@@ -43,7 +43,7 @@ python scripts/build_dataset.py --dataset-root /path/to/dataset
 ```
 
 <details>
-<summary>Optional · Use the original PhotoMappers images</summary>
+<summary>Optional · Use the Original PhotoMappers Images</summary>
 
 To download the original VGI images and use them with the same SVI and RSI references, run these commands instead.
 
@@ -54,7 +54,7 @@ python scripts/build_dataset.py --dataset-root /path/to/dataset --vgi-dir data/v
 
 </details>
 
-## 🧩 Model weights
+## 🧩 Model Weights
 
 For evaluation with existing checkpoints, organize the files as `<weights>/<backbone>/<branch>.pth`. The DINOv3-L example below uses the following files for VGI localization.
 
@@ -67,9 +67,9 @@ GRDisaster_weights/
 
 The optional `svi_rsi.pth` checkpoint is used for separate SVI–RSI retrieval evaluation.
 
-## 🚀 Training and evaluation
+## 🚀 Training and Evaluation
 
-### Evaluate existing checkpoints
+### Evaluate Existing Checkpoints
 
 ```bash
 python scripts/evaluate.py --weights /path/to/GRDisaster_weights --backbones dinov3_l
@@ -78,7 +78,7 @@ python scripts/geo_metrics.py
 
 The evaluation script saves ranked candidates in `results/predictions/` and recall tables in `results/tables/`. The distance script reads available prediction files and reports mean and median geolocation errors, accuracy at different distance thresholds and per-query errors.
 
-### Train your own models
+### Train Your Own Models
 
 ```bash
 python scripts/train.py --backbone dinov3_l --branch vgi_rsi
@@ -101,7 +101,7 @@ python scripts/train.py --backbone convnext_b --branch svi_vgi
 
 For the generative baselines with DINOv2-L and StreetCLIP embeddings, see the [PLONK setup and training instructions](baselines/plonk/README.md).
 
-## 🗂️ Directory layout
+## 🗂️ Directory Layout
 
 ```text
 Task1_CVGL/
@@ -114,7 +114,7 @@ Task1_CVGL/
 └── requirements.txt     Python dependencies
 ```
 
-## 🔎 Evaluation notes
+## 🔎 Evaluation Notes
 
 - **Data split.** Training and test locations are distinct, although the same disaster event may appear in both subsets.
 - **Model selection.** The benchmark has no separate validation split. We selected checkpoints using test R@1 and tuned the fusion weight and Sinkhorn temperature on the test groups.
@@ -131,7 +131,7 @@ See [Reproducibility notes](docs/REPRODUCIBILITY.md) for details on the recall p
 
 </details>
 
-## 📚 Acknowledgements and licensing
+## 📚 Acknowledgements and Licensing
 
 We thank GISCorps and the NAPSG Foundation for PhotoMappers and the authors of Sample4Geo, DINOv2, DINOv3, ConvNeXt, TransGeo, SAIG, PLONK and StreetCLIP for their work.
 
