@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+
+# data (images are not redistributed, see data/README.md); keep the split file
+data/*
+!data/README.md
+!data/splits/
+
+# training / evaluation outputs and downloaded weights
+runs/
+pretrained/
+third_party/
+*.pth
+*.pth.tar
+*.ckpt
+*.safetensors

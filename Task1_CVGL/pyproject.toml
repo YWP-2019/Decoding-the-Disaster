@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "grdisaster"
+version = "1.0.0"
+description = "Cross-view geolocalization of crowdsourced disaster photos (VGI) with street-view and satellite references"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch", "torchvision", "timm>=1.0.20", "albumentations>=2", "transformers",
+                "opencv-python-headless", "numpy", "pandas", "tqdm"]
+
+[tool.setuptools.packages.find]
+include = ["grdisaster*"]
