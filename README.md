@@ -9,7 +9,7 @@ Wenping Yin, Fabian Deuser, Ziqi Liu, Naixia Mou, Weijia Li, Pedram Ghamisi, Yon
 ## 🌍 Dataset
 
 The benchmark contains **8,780 human-validated triplets (26,340 images)** from disaster events in the United States, Canada, and Mexico (2017–2026). Each triplet pairs a PhotoMappers photo (VGI) with Google Street View imagery (SVI) and Bing Maps aerial imagery (RSI).
-
+<br>
 <p align="center">
   <img src="images/figure_dataset_20261222.png" alt="PhotoMappers disaster photos and corresponding overhead views" width="100%">
 </p>
