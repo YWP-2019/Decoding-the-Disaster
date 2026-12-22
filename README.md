@@ -37,38 +37,39 @@ The evaluation framework consists of **30 spatial reasoning indicators** organiz
 
 #### 📋 Table 1. Evaluation indicators for VLM-based interpretive reasoning of cross-view geolocalization results.
 
-| No. | Indicator name | Evaluation focus | Appearance | Spatial layout | Landmark cue |
+| <sub>No.</sub> | <sub>Indicator name</sub> | <sub>Evaluation focus</sub> | <sub>Appearance</sub> | <sub>Spatial layout</sub> | <sub>Landmark cue</sub> |
 |:---:|:---|:---|:---:|:---:|:---:|
-| 1 | Building type and scale | Building and structure: Building appearance consistency | ✓ | | |
-| 2 | Overall building appearance | Building and structure: Building appearance consistency | ✓ | | |
-| 3 | Building position relative to nearby roads or open space | Building and structure: Building spatial-position consistency | | ✓ | |
-| 4 | Building position and shape correspondence in SVI–RSI | Building and structure: Building spatial-position consistency | | ✓ | |
-| 5 | Recognizable building outline | Building and structure: Corresponding building landmark | | | ✓ |
-| 6 | Distinctive building appearance or visible name | Building and structure: Corresponding building landmark | | | ✓ |
-| 7 | Road type and width | Road and transport: Road appearance consistency | ✓ | | |
-| 8 | Road markings and boundary features | Road and transport: Road appearance consistency | ✓ | | |
-| 9 | Road direction and connectivity | Road and transport: Road spatial-structure consistency | | ✓ | |
-| 10 | Road position relative to surrounding elements | Road and transport: Road spatial-structure consistency | | ✓ | |
-| 11 | Distinctive intersection, bridge, or road curve | Road and transport: Corresponding road landmark | | | ✓ |
-| 12 | Traffic lights, road signs, or road markers | Road and transport: Corresponding road landmark | | | ✓ |
-| 13 | Vegetation coverage and type | Vegetation and terrain: Natural-surface appearance consistency | ✓ | | |
-| 14 | Ground surface characteristics | Vegetation and terrain: Natural-surface appearance consistency | ✓ | | |
-| 15 | Vegetation position relative to roads or buildings | Vegetation and terrain: Natural-element spatial consistency | | ✓ | |
-| 16 | Waterbody, shoreline, or open-space position | Vegetation and terrain: Natural-element spatial consistency | | ✓ | |
-| 17 | Prominent trees, forest belts, or distinctive vegetation | Vegetation and terrain: Corresponding natural-terrain landmark | | | ✓ |
-| 18 | Coastline, river, lake, or slope outline | Vegetation and terrain: Corresponding natural-terrain landmark | | | ✓ |
-| 19 | Utility poles, streetlights, and cables | Objects and facilities: Stable facility appearance consistency | ✓ | | |
-| 20 | Road signs, fences, and guardrails | Objects and facilities: Stable facility appearance consistency | ✓ | | |
-| 21 | Facility position relative to roads or buildings | Objects and facilities: Facility spatial-distribution consistency | | ✓ | |
-| 22 | Local facility grouping and arrangement | Objects and facilities: Facility spatial-distribution consistency | | ✓ | |
-| 23 | Large facilities such as antennas, water towers, or pylons | Objects and facilities: Corresponding facility landmark | | | ✓ |
-| 24 | Recognizable signs such as storefront signs, billboards, or gas-station signs | Objects and facilities: Corresponding facility landmark | | | ✓ |
-| 25 | Scene functional type | Global scene: Overall scene-type consistency | ✓ | | |
-| 26 | Spatial density and openness | Global scene: Overall scene-type consistency | ✓ | | |
-| 27 | Overall building–road–vegetation relationship | Global scene: Overall scene-structure consistency | | ✓ | |
-| 28 | Consistency between the VGI visible scene and the SVI–RSI overall scene | Global scene: Overall scene-structure consistency | | ✓ | |
-| 29 | Large building complex, community, or commercial area | Global scene: Corresponding regional background cue | | | ✓ |
-| 30 | Coastline, river, bridge, or regional background | Global scene: Corresponding regional background cue | | | ✓ |
+| <sub>1</sub> | <sub>Building type and scale</sub> | <sub>Building and structure: Building appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>2</sub> | <sub>Overall building appearance</sub> | <sub>Building and structure: Building appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>3</sub> | <sub>Building position relative to nearby roads or open space</sub> | <sub>Building and structure: Building spatial-position consistency</sub> | | <sub>✓</sub> | |
+| <sub>4</sub> | <sub>Building position and shape correspondence in SVI–RSI</sub> | <sub>Building and structure: Building spatial-position consistency</sub> | | <sub>✓</sub> | |
+| <sub>5</sub> | <sub>Recognizable building outline</sub> | <sub>Building and structure: Corresponding building landmark</sub> | | | <sub>✓</sub> |
+| <sub>6</sub> | <sub>Distinctive building appearance or visible name</sub> | <sub>Building and structure: Corresponding building landmark</sub> | | | <sub>✓</sub> |
+| <sub>7</sub> | <sub>Road type and width</sub> | <sub>Road and transport: Road appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>8</sub> | <sub>Road markings and boundary features</sub> | <sub>Road and transport: Road appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>9</sub> | <sub>Road direction and connectivity</sub> | <sub>Road and transport: Road spatial-structure consistency</sub> | | <sub>✓</sub> | |
+| <sub>10</sub> | <sub>Road position relative to surrounding elements</sub> | <sub>Road and transport: Road spatial-structure consistency</sub> | | <sub>✓</sub> | |
+| <sub>11</sub> | <sub>Distinctive intersection, bridge, or road curve</sub> | <sub>Road and transport: Corresponding road landmark</sub> | | | <sub>✓</sub> |
+| <sub>12</sub> | <sub>Traffic lights, road signs, or road markers</sub> | <sub>Road and transport: Corresponding road landmark</sub> | | | <sub>✓</sub> |
+| <sub>13</sub> | <sub>Vegetation coverage and type</sub> | <sub>Vegetation and terrain: Natural-surface appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>14</sub> | <sub>Ground surface characteristics</sub> | <sub>Vegetation and terrain: Natural-surface appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>15</sub> | <sub>Vegetation position relative to roads or buildings</sub> | <sub>Vegetation and terrain: Natural-element spatial consistency</sub> | | <sub>✓</sub> | |
+| <sub>16</sub> | <sub>Waterbody, shoreline, or open-space position</sub> | <sub>Vegetation and terrain: Natural-element spatial consistency</sub> | | <sub>✓</sub> | |
+| <sub>17</sub> | <sub>Prominent trees, forest belts, or distinctive vegetation</sub> | <sub>Vegetation and terrain: Corresponding natural-terrain landmark</sub> | | | <sub>✓</sub> |
+| <sub>18</sub> | <sub>Coastline, river, lake, or slope outline</sub> | <sub>Vegetation and terrain: Corresponding natural-terrain landmark</sub> | | | <sub>✓</sub> |
+| <sub>19</sub> | <sub>Utility poles, streetlights, and cables</sub> | <sub>Objects and facilities: Stable facility appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>20</sub> | <sub>Road signs, fences, and guardrails</sub> | <sub>Objects and facilities: Stable facility appearance consistency</sub> | <sub>✓</sub> | | |
+| <sub>21</sub> | <sub>Facility position relative to roads or buildings</sub> | <sub>Objects and facilities: Facility spatial-distribution consistency</sub> | | <sub>✓</sub> | |
+| <sub>22</sub> | <sub>Local facility grouping and arrangement</sub> | <sub>Objects and facilities: Facility spatial-distribution consistency</sub> | | <sub>✓</sub> | |
+| <sub>23</sub> | <sub>Large facilities such as antennas, water towers, or pylons</sub> | <sub>Objects and facilities: Corresponding facility landmark</sub> | | | <sub>✓</sub> |
+| <sub>24</sub> | <sub>Recognizable signs such as storefront signs, billboards, or gas-station signs</sub> | <sub>Objects and facilities: Corresponding facility landmark</sub> | | | <sub>✓</sub> |
+| <sub>25</sub> | <sub>Scene functional type</sub> | <sub>Global scene: Overall scene-type consistency</sub> | <sub>✓</sub> | | |
+| <sub>26</sub> | <sub>Spatial density and openness</sub> | <sub>Global scene: Overall scene-type consistency</sub> | <sub>✓</sub> | | |
+| <sub>27</sub> | <sub>Overall building–road–vegetation relationship</sub> | <sub>Global scene: Overall scene-structure consistency</sub> | | <sub>✓</sub> | |
+| <sub>28</sub> | <sub>Consistency between the VGI visible scene and the SVI–RSI overall scene</sub> | <sub>Global scene: Overall scene-structure consistency</sub> | | <sub>✓</sub> | |
+| <sub>29</sub> | <sub>Large building complex, community, or commercial area</sub> | <sub>Global scene: Corresponding regional background cue</sub> | | | <sub>✓</sub> |
+| <sub>30</sub> | <sub>Coastline, river, bridge, or regional background</sub> | <sub>Global scene: Corresponding regional background cue</sub> | | | <sub>✓</sub> |
+
 
 #### 📊 Scoring Criteria
 
