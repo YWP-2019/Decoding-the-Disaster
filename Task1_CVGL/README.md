@@ -10,11 +10,15 @@ The **PLONK** baselines use Riemannian flow matching (RFM) to predict coordinate
 
 ## 🧭 Method
 
-- **Cross-view retrieval.** We train each image pair separately using [Sample4Geo](https://github.com/Skyy93/Sample4Geo) and a shared encoder within each branch. The branches are VGI–RSI, SVI–VGI and SVI–RSI.
-- **Late fusion.** For VGI queries, we use the SVI–VGI branch in reverse. We standardize the VGI–SVI and VGI–RSI similarity matrices separately using z-scores and combine them with a weighted sum.
-- **Sinkhorn re-ranking.** We normalize the fused scores across queries and gallery locations to account for the benchmark’s one-to-one matching setup.
+- **Cross-view retrieval.** We evaluate DINOv2 and DINOv3 backbones for cross-view geolocalization using the contrastive learning framework of [Sample4Geo](https://github.com/Skyy93/Sample4Geo). Three retrieval branches are trained independently, including VGI–RSI, VGI–SVI and SVI–RSI.
 
-Late fusion and Sinkhorn re-ranking require no additional training.
+- **Multi-view fusion.** Building on our previous work on [StaGeo and TriGeo](https://doi.org/10.1080/13658816.2025.2524857), we integrate complementary geographic information from VGI, SVI and RSI through a weighted combination of normalized cross-view similarity scores.
+
+- **Sinkhorn re-ranking.** We further refine the fused similarity scores using Sinkhorn normalization to account for the one-to-one correspondence between queries and reference locations in the benchmark.
+
+- **Generative geolocalization.** We also evaluate reference-free probabilistic geolocalization using [PLONK](https://github.com/nicolas-dufour/plonk) with DINOv2-L and StreetCLIP embeddings.
+
+Multi-view fusion and Sinkhorn re-ranking require no additional training.
 
 ## ⚙️ Installation
 
