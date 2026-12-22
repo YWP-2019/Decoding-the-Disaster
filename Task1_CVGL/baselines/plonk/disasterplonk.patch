@@ -1,0 +1,114 @@
+diff --git a/plonk/data/datamodule.py b/plonk/data/datamodule.py
+index 418ae78..08ce9a9 100644
+--- a/plonk/data/datamodule.py
++++ b/plonk/data/datamodule.py
+@@ -72,24 +72,24 @@ class ImageDataModule(L.LightningDataModule):
+          )
+ 
+     def val_dataloader(self):
+-        return DataLoader(  
+-             self.val_dataset, 
+-             batch_size=self.full_batch_size, 
+-             shuffle=False, 
+-             pin_memory=False, 
+-             drop_last=True, 
+-             num_workers=self.num_workers, 
+-         ) 
++        return DataLoader(
++             self.val_dataset,
++             batch_size=self.full_batch_size,
++             shuffle=False,
++             pin_memory=False,
++             drop_last=False,
++             num_workers=self.num_workers,
++         )
+ 
+     def test_dataloader(self):
+-        return DataLoader(  
+-             self.test_dataset,  
+-             batch_size=self.full_batch_size, 
+-             shuffle=False, 
+-             pin_memory=False, 
+-             drop_last=True, 
+-             num_workers=self.num_workers, 
+-         ) 
++        return DataLoader(
++             self.test_dataset,
++             batch_size=self.full_batch_size,
++             shuffle=False,
++             pin_memory=False,
++             drop_last=False,
++             num_workers=self.num_workers,
++         )
+     def get_webdataset_length(
+         self, dataset, collate_fn, full_batch_size, batch_size, num_workers=0
+     ):
+diff --git a/plonk/models/module.py b/plonk/models/module.py
+index 1357c87..b5a429d 100755
+--- a/plonk/models/module.py
++++ b/plonk/models/module.py
+@@ -160,6 +160,28 @@ class DiffGeolocalizer(L.LightningModule):
+             cfg=self.cfg.cfg_rate,
+         )
+         self.test_metrics.update({"gps": samples}, batch)
++        # --- optional per-sample dump (env-gated): gid, pred/gt lat-lon (deg), haversine km ---
++        import os as _os
++        _dump = _os.environ.get("PLONK_DUMP_CSV")
++        if _dump:
++            import csv as _csv
++            from metrics.utils import haversine as _hav
++            _gt = batch["gps"]
++            _d = _hav(samples, _gt)
++            _deg = 57.29577951308232
++            _ids = batch.get("ID", batch.get("idx"))
++            _new = not _os.path.exists(_dump)
++            with open(_dump, "a", newline="") as _f:
++                _w = _csv.writer(_f)
++                if _new:
++                    _w.writerow(["gid", "pred_lat", "pred_lon", "gt_lat", "gt_lon", "distance_km"])
++                for _i in range(samples.shape[0]):
++                    _id = _ids[_i]
++                    _id = _id.item() if hasattr(_id, "item") else _id
++                    _w.writerow([_id,
++                                 float(samples[_i, 0]) * _deg, float(samples[_i, 1]) * _deg,
++                                 float(_gt[_i, 0]) * _deg, float(_gt[_i, 1]) * _deg,
++                                 float(_d[_i])])
+         if self.cfg.compute_nll:
+             nll = -self.compute_exact_loglikelihood(batch, cfg=0).mean()
+             self.log(
+diff --git a/plonk/train.py b/plonk/train.py
+index f5406a5..26b22eb 100755
+--- a/plonk/train.py
++++ b/plonk/train.py
+@@ -56,9 +56,14 @@ def load_model(cfg, dict_config, wandb_id, callbacks):
+     """
+     directory = cfg.checkpoints.dirpath
+     if cfg.dataset.val_dataset.embedding_name == "street_clip":
+-        weights_path = "/home/t21bfade/gpfs/t21bfade/DisasterPlonk/plonk/osm.safetensors"
++        weights_path = "/gpfs-home/DisasterPlonk/plonk/osm.safetensors"
+     else:
+-        weights_path = "/home/t21bfade/gpfs/t21bfade/DisasterPlonk/plonk/yfcc.safetensors"
++        weights_path = "/gpfs-home/DisasterPlonk/plonk/yfcc.safetensors"
++    # Optionally warm-start from a different base head (e.g. a disaster-adapted model.safetensors,
++    # same 85-key raw format). Set PLONK_BASE_WEIGHTS to override the default base.
++    _base = os.environ.get("PLONK_BASE_WEIGHTS")
++    if _base:
++        weights_path = _base
+     logger = instantiate(cfg.logger, id=wandb_id, resume="allow")
+     print(f"Loading weights from {weights_path} ...")
+     # Instantiate model
+@@ -71,6 +76,14 @@ def load_model(cfg, dict_config, wandb_id, callbacks):
+         new_state_dict[f"network.{k}"] = v
+         new_state_dict[f"ema_network.{k}"] = v
+     model.load_state_dict(new_state_dict, strict=True)  # strict=False allows missing keys if needed
++    # Optionally overwrite with a fine-tuned Lightning checkpoint (for eval of our trained model)
++    _ck = os.environ.get("PLONK_CKPT")
++    if _ck:
++        _sd = torch.load(_ck, map_location="cpu", weights_only=False)
++        _sd = _sd.get("state_dict", _sd)
++        _missing, _unexpected = model.load_state_dict(_sd, strict=False)
++        print(f"Loaded fine-tuned ckpt {_ck}: matched network+ema, "
++              f"missing={len(_missing)} unexpected={len(_unexpected)}")
+     ckpt_path = None
+     trainer, strategy = cfg.trainer, cfg.trainer.strategy
+     # from pytorch_lightning.profilers import PyTorchProfiler
