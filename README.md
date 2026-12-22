@@ -15,7 +15,9 @@ The benchmark contains **8,780 human-validated triplets (26,340 images)** from d
   <img src="images/figure_dataset_20261222.png" alt="PhotoMappers disaster photos and corresponding overhead views" width="100%">
 </p>
 
-**Download** · [Baidu Netdisk (百度网盘)](https://pan.baidu.com/s/1o9AYu8NMz1-HS1zar5XrSQ?pwd=1111) · Access code `1111`
+**Download** · 
+
+[Baidu Netdisk (百度网盘)](https://pan.baidu.com/s/1o9AYu8NMz1-HS1zar5XrSQ?pwd=1111) · Access code `1111`
 
 [Google Drive](https://drive.google.com/drive/folders/1KARkdmr08OgY9aRw4M2zRq-UxjGCDMc9?usp=drive_link)
 
