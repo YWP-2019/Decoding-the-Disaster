@@ -4,7 +4,7 @@ Wenping Yin, Fabian Deuser, Ziqi Liu, Naixia Mou, Weijia Li, Pedram Ghamisi, Yon
 
 *Manuscript submitted to the ISPRS Journal of Photogrammetry and Remote Sensing (2026).*
 
-**GRDisaster** evaluates how well models locate crowdsourced disaster photos, verify the proposed geolocations, and assess visible damage.
+**GRDisaster** evaluates how well models locate crowdsourced disaster images, verify the proposed geolocations, and assess visible damage.
 
 ## 🌍 Dataset
 
