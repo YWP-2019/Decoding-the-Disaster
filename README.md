@@ -53,6 +53,15 @@ Task 2 uses the top-ranked DINOv3-L fusion results after Sinkhorn re-ranking (77
 
 We report agreement and quadratic weighted kappa for both tasks. Task 2 also reports binary classification metrics and confusion matrices. Task 3 reports how often models underestimate or overestimate severity.
 
+## 📚 Acknowledgements and Licensing
+
+We sincerely thank GISCorps, the NAPSG Foundation, and all PhotoMappers volunteers for their valuable contributions to crowdsourced disaster mapping. We also acknowledge Google Street View and Microsoft Bing Maps for providing the reference imagery.
+
+We thank the authors and developers of Sample4Geo, DINOv2, DINOv3, ConvNeXt, TransGeo, SAIG, PLONK, and StreetCLIP, as well as the teams behind Qwen, GPT-4o, InternVL, and Gemini, for their contributions to this research.
+
+All third-party code, datasets, imagery, and model weights remain subject to their respective licenses and terms of use. Please follow the original providers’ attribution and usage requirements.
+
+
 ## 📖 Citation
 
 ```bibtex
