@@ -1,8 +1,8 @@
 # Decoding the Disaster: Multi-Task Geospatial Reasoning with Vision-Language Models and Crowdsourced Imagery for Disaster Mapping
 
-**GRDisaster | Code and Dataset**
+**GRDisaster | Dataset and Code**
 
-**Wenping Yin**, Fabian Deuser, Ziqi Liu, Naixia Mou, Weijia Li, Pedram Ghamisi, Yong Xue, Xiao Xiang Zhu, and **Hao Li**
+Wenping Yin, Fabian Deuser, Ziqi Liu, Naixia Mou, Weijia Li, Pedram Ghamisi, Yong Xue, Xiao Xiang Zhu, and Hao Li
 
 *Manuscript submitted to the ISPRS Journal of Photogrammetry and Remote Sensing (2026).*
 
@@ -10,46 +10,78 @@
 
 GRDisaster is a multi-task geospatial reasoning and evaluation framework that uses crowdsourced imagery to support disaster mapping. It examines the ability of existing cross-view geolocalization methods and vision-language models (VLMs) to localize disaster photographs, verify geographic matches, and assess visible disaster damage.
 
-The framework is built on a newly curated benchmark derived from PhotoMappers, containing **8,780 human-validated VGI–SVI–RSI triplets (26,340 images)** covering disaster events from 2017 to 2026.
+The framework is built on a newly curated benchmark derived from PhotoMappers, containing 8,780 human-validated VGI–SVI–RSI triplets (26,340 images) covering disaster events from 2017 to 2026.
 
-<!-- Optional: upload the framework figure to images/overview.png and uncomment the following HTML.
+<br>
 <p align="center">
-  <img src="images/overview.png" alt="Overview of the three complementary tasks in GRDisaster" width="100%">
+  <img src="images/figure_dataset_20261222.png" width="100%">
 </p>
--->
 
-## ✨ Project Highlights
-
-- A three-view disaster imagery benchmark combining volunteered geographic information (VGI), street-view imagery (SVI), and remote sensing imagery (RSI).
-- Evaluation of existing deterministic retrieval and probabilistic geolocalization methods.
-- Structured VLM-based verification of retrieved cross-view matches using **30 spatial reasoning indicators**.
-- VGI-based disaster damage severity assessment using **six damage indicators** and visual explanations.
-- Human-in-the-loop evaluation with two experts reviewing a subset of the generated annotations independently.
 
 ## 🧩 Research Tasks
 
 ### Task 1 — Cross-View Geolocalization (CVGL)
 
-Evaluate existing geolocalization methods on the curated benchmark.
-
 - **Deterministic retrieval:** SAIG-D, TransGeo, and Sample4Geo with ConvNeXt-B, DINOv2, and DINOv3 visual backbones. Experiments cover VGI–RSI, VGI–SVI, SVI–RSI, and three-view fusion with optional Sinkhorn re-ranking.
 - **Probabilistic geolocalization:** Riemannian flow matching (RFM) conditioned on DINOv2-L or StreetCLIP representations to estimate geographic coordinates and spatial uncertainty without a reference gallery.
-
-Performance is evaluated using recall at different retrieval ranks and geographic distance errors.
 
 ### Task 2 — Cross-View Spatial Reasoning and Validation
 
 Use VLMs to verify the top-ranked VGI–SVI–RSI matches retrieved in Task 1. The reasoning framework includes 30 indicators grouped into five categories, with six indicators per category:
 
-| Category | Evidence |
-| --- | --- |
-| Building and structure | Building appearance, position, shape, and landmarks |
-| Road and transport | Road type, connectivity, layout, and traffic cues |
-| Vegetation and terrain | Vegetation, ground surface, water bodies, and terrain |
-| Objects and facilities | Utility poles, signs, facilities, and spatial relationships |
-| Global scene | Scene type, spatial density, overall consistency, and regional context |
+### Task 2 — Cross-View Spatial Reasoning and Validation
 
-Each indicator is scored as **0 (incorrect)**, **1 (partially correct)**, or **2 (correct)**. The models also provide a binary match/non-match decision and supporting reasoning.
+Use VLMs to verify the top-ranked VGI–SVI–RSI matches retrieved in Task 1 and explain the supporting spatial evidence.
+
+The evaluation framework consists of **30 spatial reasoning indicators** organized into five semantic categories and three reasoning dimensions: **visual appearance, spatial layout, and landmark cues**.
+
+#### 📋 Table 1. Evaluation indicators for VLM-based interpretive reasoning of cross-view geolocalization results.
+
+| No. | Indicator name | Evaluation focus | Appearance | Spatial layout | Landmark cue |
+|:---:|:---|:---|:---:|:---:|:---:|
+| 1 | Building type and scale | Building and structure: Building appearance consistency | ✓ | | |
+| 2 | Overall building appearance | Building and structure: Building appearance consistency | ✓ | | |
+| 3 | Building position relative to nearby roads or open space | Building and structure: Building spatial-position consistency | | ✓ | |
+| 4 | Building position and shape correspondence in SVI–RSI | Building and structure: Building spatial-position consistency | | ✓ | |
+| 5 | Recognizable building outline | Building and structure: Corresponding building landmark | | | ✓ |
+| 6 | Distinctive building appearance or visible name | Building and structure: Corresponding building landmark | | | ✓ |
+| 7 | Road type and width | Road and transport: Road appearance consistency | ✓ | | |
+| 8 | Road markings and boundary features | Road and transport: Road appearance consistency | ✓ | | |
+| 9 | Road direction and connectivity | Road and transport: Road spatial-structure consistency | | ✓ | |
+| 10 | Road position relative to surrounding elements | Road and transport: Road spatial-structure consistency | | ✓ | |
+| 11 | Distinctive intersection, bridge, or road curve | Road and transport: Corresponding road landmark | | | ✓ |
+| 12 | Traffic lights, road signs, or road markers | Road and transport: Corresponding road landmark | | | ✓ |
+| 13 | Vegetation coverage and type | Vegetation and terrain: Natural-surface appearance consistency | ✓ | | |
+| 14 | Ground surface characteristics | Vegetation and terrain: Natural-surface appearance consistency | ✓ | | |
+| 15 | Vegetation position relative to roads or buildings | Vegetation and terrain: Natural-element spatial consistency | | ✓ | |
+| 16 | Waterbody, shoreline, or open-space position | Vegetation and terrain: Natural-element spatial consistency | | ✓ | |
+| 17 | Prominent trees, forest belts, or distinctive vegetation | Vegetation and terrain: Corresponding natural-terrain landmark | | | ✓ |
+| 18 | Coastline, river, lake, or slope outline | Vegetation and terrain: Corresponding natural-terrain landmark | | | ✓ |
+| 19 | Utility poles, streetlights, and cables | Objects and facilities: Stable facility appearance consistency | ✓ | | |
+| 20 | Road signs, fences, and guardrails | Objects and facilities: Stable facility appearance consistency | ✓ | | |
+| 21 | Facility position relative to roads or buildings | Objects and facilities: Facility spatial-distribution consistency | | ✓ | |
+| 22 | Local facility grouping and arrangement | Objects and facilities: Facility spatial-distribution consistency | | ✓ | |
+| 23 | Large facilities such as antennas, water towers, or pylons | Objects and facilities: Corresponding facility landmark | | | ✓ |
+| 24 | Recognizable signs such as storefront signs, billboards, or gas-station signs | Objects and facilities: Corresponding facility landmark | | | ✓ |
+| 25 | Scene functional type | Global scene: Overall scene-type consistency | ✓ | | |
+| 26 | Spatial density and openness | Global scene: Overall scene-type consistency | ✓ | | |
+| 27 | Overall building–road–vegetation relationship | Global scene: Overall scene-structure consistency | | ✓ | |
+| 28 | Consistency between the VGI visible scene and the SVI–RSI overall scene | Global scene: Overall scene-structure consistency | | ✓ | |
+| 29 | Large building complex, community, or commercial area | Global scene: Corresponding regional background cue | | | ✓ |
+| 30 | Coastline, river, bridge, or regional background | Global scene: Corresponding regional background cue | | | ✓ |
+
+#### 📊 Scoring Criteria
+
+Each spatial reasoning indicator is evaluated using a three-level scoring scheme:
+
+| Score | Reasoning quality |
+|:---:|:---|
+| 🟢 **2** | Correct |
+| 🟡 **1** | Partially correct |
+| 🔴 **0** | Incorrect |
+
+Each semantic category contains six indicators, while each reasoning dimension contains ten indicators. The VLMs also provide a binary **Match / Non-match** decision and supporting spatial evidence for each retrieved triplet.
+
 
 ### Task 3 — Disaster Damage Severity Assessment
 
@@ -63,12 +95,6 @@ Assess damage directly observable in post-disaster VGI images using six indicato
 6. Debris and scene disruption
 
 Each indicator is scored from 0 to 2. The six scores are summed to obtain an overall severity level:
-
-| Total score | Overall damage severity |
-| :---: | :--- |
-| 0–3 | Low |
-| 4–7 | Medium |
-| 8–12 | High |
 
 Task 3 is evaluated independently of the geolocalization predictions because corresponding post-disaster SVI and RSI may be unavailable.
 
@@ -178,21 +204,3 @@ If you use GRDisaster, the benchmark, or the associated code in your research, p
 }
 ```
 
-## 📄 License and Data Use
-
-The PhotoMappers portal is licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/), as described in the manuscript. This license does not automatically apply to Google Street View, Bing Maps imagery, or other third-party materials.
-
-Please follow the original sources' licensing and attribution requirements. The license for the authors' code and newly created annotations will be specified with the release.
-
-## 🤝 Acknowledgments
-
-We thank GISCorps, the NAPSG Foundation, and the PhotoMappers volunteers for their efforts in collecting, geolocating, and validating crowdsourced disaster imagery. We also thank the developers of the geolocalization methods and vision-language models evaluated in this study.
-
-## 📬 Contact
-
-For questions about the code, dataset, or experimental settings, please contact:
-
-- Wenping Yin — [wenping@sdust.edu.cn](mailto:wenping@sdust.edu.cn)
-- Hao Li (corresponding author) — [hao.li@nus.edu.sg](mailto:hao.li@nus.edu.sg)
-
-You may also raise an issue in this GitHub repository.
