@@ -17,6 +17,8 @@ The benchmark contains **8,780 human-validated triplets (26,340 images)** from d
 **Download** · [Baidu Netdisk (百度网盘)](https://pan.baidu.com/s/1o9AYu8NMz1-HS1zar5XrSQ?pwd=1111) · Access code `1111`
 <!-- [Google Drive](GOOGLE_DRIVE_URL) -->
 
+The Google Drive upload is still in progress due to the large dataset size.
+In the meantime, please feel free to download the dataset using the Baidu Netdisk link above.
 Please follow each imagery provider’s terms of use and attribution requirements.
 
 ## 🧩 Research Tasks
