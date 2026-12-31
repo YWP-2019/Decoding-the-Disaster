@@ -1,0 +1,31 @@
+category,dimension,indicator
+Building and structure,Appearance,Building type and scale
+Building and structure,Appearance,Overall building appearance
+Building and structure,Spatial Layout,Building position relative to nearby roads or open space
+Building and structure,Spatial Layout,Building position and shape correspondence in SVI--RSI
+Building and structure,Landmark Cue,Recognizable building outline
+Building and structure,Landmark Cue,Distinctive building appearance or visible name
+Road and transport,Appearance,Road type and width
+Road and transport,Appearance,Road markings and boundary features
+Road and transport,Spatial Layout,Road direction and connectivity
+Road and transport,Spatial Layout,Road position relative to surrounding elements
+Road and transport,Landmark Cue,"Distinctive intersection, bridge, or road curve"
+Road and transport,Landmark Cue,"Traffic lights, road signs, or road markers"
+Vegetation and terrain,Appearance,Vegetation coverage and type
+Vegetation and terrain,Appearance,Ground surface characteristics
+Vegetation and terrain,Spatial Layout,Vegetation position relative to roads or buildings
+Vegetation and terrain,Spatial Layout,"Waterbody, shoreline, or open-space position"
+Vegetation and terrain,Landmark Cue,"Prominent trees, forest belts, or distinctive vegetation"
+Vegetation and terrain,Landmark Cue,"Coastline, river, lake, or slope outline"
+Objects and facilities,Appearance,"Utility poles, streetlights, and cables"
+Objects and facilities,Appearance,"Road signs, fences, and guardrails"
+Objects and facilities,Spatial Layout,Facility position relative to roads or buildings
+Objects and facilities,Spatial Layout,Local facility grouping and arrangement
+Objects and facilities,Landmark Cue,"Large facilities such as antennas, water towers, or pylons"
+Objects and facilities,Landmark Cue,"Recognizable signs such as storefront signs, billboards, or gas-station signs"
+Global scene,Appearance,Scene functional type
+Global scene,Appearance,Spatial density and openness
+Global scene,Spatial Layout,Overall building--road--vegetation relationship
+Global scene,Spatial Layout,Consistency between the VGI visible scene and the SVI--RSI overall scene
+Global scene,Landmark Cue,"Large building complex, community, or commercial area"
+Global scene,Landmark Cue,"Coastline, river, bridge, or regional background"

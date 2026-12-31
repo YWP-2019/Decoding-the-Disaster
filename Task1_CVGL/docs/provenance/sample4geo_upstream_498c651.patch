@@ -1,0 +1,370 @@
+diff --git a/eval_cvusa.py b/eval_cvusa.py
+index 5756fbc..67c5af7 100644
+--- a/eval_cvusa.py
++++ b/eval_cvusa.py
+@@ -13,7 +13,7 @@ from sample4geo.model import TimmModel
+ class Configuration:
+     
+     # Model
+-    model: str = 'convnext_base.fb_in22k_ft_in1k_384'
++    model: str = os.environ.get('CVGEO_S4G_MODEL', 'convnext_base.fb_in22k_ft_in1k_384')
+     
+     # Override model image size
+     img_size: int = 384
+@@ -25,10 +25,10 @@ class Configuration:
+     normalize_features: bool = True
+     
+     # Dataset
+-    data_folder = "./data/CVUSA"     
++    data_folder = os.environ.get('CVGEO_CVUSA_ROOT', "./data/CVUSA")
+     
+     # Checkpoint to start from
+-    checkpoint_start = 'pretrained/cvusa/convnext_base.fb_in22k_ft_in1k_384/weights_e40_98.6830.pth'   
++    checkpoint_start = os.environ.get('CVGEO_S4G_CKPT', 'pretrained/cvusa/convnext_base.fb_in22k_ft_in1k_384/weights_e40_98.6830.pth')
+   
+     # set num_workers to 0 if on Windows
+     num_workers: int = 0 if os.name == 'nt' else 4 
+@@ -72,7 +72,7 @@ if __name__ == '__main__':
+     # load pretrained Checkpoint    
+     if config.checkpoint_start is not None:  
+         print("Start from:", config.checkpoint_start)
+-        model_state_dict = torch.load(config.checkpoint_start)  
++        model_state_dict = torch.load(config.checkpoint_start, weights_only=False)
+         model.load_state_dict(model_state_dict, strict=False)     
+ 
+     # Data parallel
+diff --git a/sample4geo/model.py b/sample4geo/model.py
+index 5f1137f..e1d001e 100644
+--- a/sample4geo/model.py
++++ b/sample4geo/model.py
+@@ -6,18 +6,22 @@ import torch.nn as nn
+ 
+ class TimmModel(nn.Module):
+ 
+-    def __init__(self, 
++    def __init__(self,
+                  model_name,
+                  pretrained=True,
+-                 img_size=383):
+-                 
++                 img_size=383,
++                 dynamic_img_size=False):
++
+         super(TimmModel, self).__init__()
+-        
++
+         self.img_size = img_size
+-        
++
+         if "vit" in model_name:
+             # automatically change interpolate pos-encoding to img_size
+-            self.model = timm.create_model(model_name, pretrained=pretrained, num_classes=0, img_size=img_size) 
++            kwargs = dict(pretrained=pretrained, num_classes=0, img_size=img_size)
++            if dynamic_img_size:   # grsm2026: allow mixed sat/ground sizes (e.g. square sat + 2:1 SVI ground)
++                kwargs['dynamic_img_size'] = True
++            self.model = timm.create_model(model_name, **kwargs)
+         else:
+             self.model = timm.create_model(model_name, pretrained=pretrained, num_classes=0)
+         
+diff --git a/sample4geo/transforms.py b/sample4geo/transforms.py
+index 91c9c86..8c25d6a 100644
+--- a/sample4geo/transforms.py
++++ b/sample4geo/transforms.py
+@@ -3,28 +3,35 @@ import albumentations as A
+ from albumentations.pytorch import ToTensorV2
+ from albumentations.core.transforms_interface import ImageOnlyTransform
+ 
++# ---------------------------------------------------------------------------
++# grsm2026 patch: ported to the albumentations 2.x API (base env ships 2.0.8).
++# Changes vs upstream:
++#   * Cut.__init__ no longer forwards the removed `always_apply` positional.
++#   * ImageCompression(quality_lower/upper) -> ImageCompression(quality_range).
++#   * CoarseDropout(max_holes/min_holes/max_height/...) -> num_holes_range/
++#     hole_height_range/hole_width_range.
++#   * dropped `always_apply=` kwargs.
++# Behaviour (ranges, probabilities, normalization) is preserved.
++# ---------------------------------------------------------------------------
++
+ 
+ class Cut(ImageOnlyTransform):
+-    def __init__(self, 
++    def __init__(self,
+                  cutting=None,
+-                 always_apply=False,
+                  p=1.0):
+-        
+-        super(Cut, self).__init__(always_apply, p)
++
++        super().__init__(p=p)
+         self.cutting = cutting
+-    
+-    
++
+     def apply(self, image, **params):
+-        
++
+         if self.cutting:
+-            image = image[self.cutting:-self.cutting,:,:]
+-            
+-        return image
+-            
+-    def get_transform_init_args_names(self):
+-        return ("size", "cutting")     
++            image = image[self.cutting:-self.cutting, :, :]
+ 
++        return image
+ 
++    def get_transform_init_args_names(self):
++        return ("cutting",)
+ 
+ 
+ def get_transforms_train(image_size_sat,
+@@ -32,59 +39,47 @@ def get_transforms_train(image_size_sat,
+                          mean=[0.485, 0.456, 0.406],
+                          std=[0.229, 0.224, 0.225],
+                          ground_cutting=0):
+-    
+-    
+-    
++
+     satellite_transforms = A.Compose([
+-                                      A.ImageCompression(quality_lower=90, quality_upper=100, p=0.5),
+-                                      A.Resize(image_size_sat[0], image_size_sat[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
+-                                      A.ColorJitter(brightness=0.15, contrast=0.15, saturation=0.15, hue=0.15, always_apply=False, p=0.5),
+-                                      A.OneOf([
+-                                               A.AdvancedBlur(p=1.0),
+-                                               A.Sharpen(p=1.0),
+-                                              ], p=0.3),
+-                                      A.OneOf([
+-                                               A.GridDropout(ratio=0.4, p=1.0),
+-                                               A.CoarseDropout(max_holes=25,
+-                                                               max_height=int(0.2*image_size_sat[0]),
+-                                                               max_width=int(0.2*image_size_sat[0]),
+-                                                               min_holes=10,
+-                                                               min_height=int(0.1*image_size_sat[0]),
+-                                                               min_width=int(0.1*image_size_sat[0]),
+-                                                               p=1.0),
+-                                              ], p=0.3),
+-                                      A.Normalize(mean, std),
+-                                      ToTensorV2(),
+-                                     ])
+-            
+-    
+-
+-    ground_transforms = A.Compose([Cut(cutting=ground_cutting, p=1.0),
+-                                   A.ImageCompression(quality_lower=90, quality_upper=100, p=0.5),
+-                                   A.Resize(img_size_ground[0], img_size_ground[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
+-                                   A.ColorJitter(brightness=0.15, contrast=0.15, saturation=0.15, hue=0.15, always_apply=False, p=0.5),
+-                                   A.OneOf([
+-                                            A.AdvancedBlur(p=1.0),
+-                                            A.Sharpen(p=1.0),
+-                                           ], p=0.3),
+-                                   A.OneOf([
+-                                            A.GridDropout(ratio=0.5, p=1.0),
+-                                            A.CoarseDropout(max_holes=25,
+-                                                            max_height=int(0.2*img_size_ground[0]),
+-                                                            max_width=int(0.2*img_size_ground[0]),
+-                                                            min_holes=10,
+-                                                            min_height=int(0.1*img_size_ground[0]),
+-                                                            min_width=int(0.1*img_size_ground[0]),
+-                                                            p=1.0),
+-                                           ], p=0.3),
+-                                   A.Normalize(mean, std),
+-                                   ToTensorV2(),
+-                                   ])
+-                
+-            
+-               
+-    return satellite_transforms, ground_transforms
++        A.ImageCompression(quality_range=(90, 100), p=0.5),
++        A.Resize(image_size_sat[0], image_size_sat[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
++        A.ColorJitter(brightness=0.15, contrast=0.15, saturation=0.15, hue=0.15, p=0.5),
++        A.OneOf([
++            A.AdvancedBlur(p=1.0),
++            A.Sharpen(p=1.0),
++        ], p=0.3),
++        A.OneOf([
++            A.GridDropout(ratio=0.4, p=1.0),
++            A.CoarseDropout(num_holes_range=(10, 25),
++                            hole_height_range=(int(0.1 * image_size_sat[0]), int(0.2 * image_size_sat[0])),
++                            hole_width_range=(int(0.1 * image_size_sat[0]), int(0.2 * image_size_sat[0])),
++                            p=1.0),
++        ], p=0.3),
++        A.Normalize(mean, std),
++        ToTensorV2(),
++    ])
++
++    ground_transforms = A.Compose([
++        Cut(cutting=ground_cutting, p=1.0),
++        A.ImageCompression(quality_range=(90, 100), p=0.5),
++        A.Resize(img_size_ground[0], img_size_ground[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
++        A.ColorJitter(brightness=0.15, contrast=0.15, saturation=0.15, hue=0.15, p=0.5),
++        A.OneOf([
++            A.AdvancedBlur(p=1.0),
++            A.Sharpen(p=1.0),
++        ], p=0.3),
++        A.OneOf([
++            A.GridDropout(ratio=0.5, p=1.0),
++            A.CoarseDropout(num_holes_range=(10, 25),
++                            hole_height_range=(int(0.1 * img_size_ground[0]), int(0.2 * img_size_ground[0])),
++                            hole_width_range=(int(0.1 * img_size_ground[0]), int(0.2 * img_size_ground[0])),
++                            p=1.0),
++        ], p=0.3),
++        A.Normalize(mean, std),
++        ToTensorV2(),
++    ])
+ 
++    return satellite_transforms, ground_transforms
+ 
+ 
+ def get_transforms_val(image_size_sat,
+@@ -92,22 +87,18 @@ def get_transforms_val(image_size_sat,
+                        mean=[0.485, 0.456, 0.406],
+                        std=[0.229, 0.224, 0.225],
+                        ground_cutting=0):
+-    
+-    
+-    
+-    satellite_transforms = A.Compose([A.Resize(image_size_sat[0], image_size_sat[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
+-                                      A.Normalize(mean, std),
+-                                      ToTensorV2(),
+-                                     ])
+-            
+-    
+- 
+-
+-    ground_transforms = A.Compose([Cut(cutting=ground_cutting, p=1.0),
+-                                   A.Resize(img_size_ground[0], img_size_ground[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
+-                                   A.Normalize(mean, std),
+-                                   ToTensorV2(),
+-                                  ])
+-            
+-               
+-    return satellite_transforms, ground_transforms
+\ No newline at end of file
++
++    satellite_transforms = A.Compose([
++        A.Resize(image_size_sat[0], image_size_sat[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
++        A.Normalize(mean, std),
++        ToTensorV2(),
++    ])
++
++    ground_transforms = A.Compose([
++        Cut(cutting=ground_cutting, p=1.0),
++        A.Resize(img_size_ground[0], img_size_ground[1], interpolation=cv2.INTER_LINEAR_EXACT, p=1.0),
++        A.Normalize(mean, std),
++        ToTensorV2(),
++    ])
++
++    return satellite_transforms, ground_transforms
+diff --git a/train_cvusa.py b/train_cvusa.py
+index 3de5a41..ed0cc5b 100644
+--- a/train_cvusa.py
++++ b/train_cvusa.py
+@@ -23,27 +23,27 @@ from sample4geo.model import TimmModel
+ class Configuration:
+     
+     # Model
+-    model: str = 'convnext_base.fb_in22k_ft_in1k_384' 
++    model: str = os.environ.get('CVGEO_S4G_MODEL', 'convnext_base.fb_in22k_ft_in1k_384')
+     
+     # Override model image size
+-    img_size: int = 384
++    img_size: int = int(os.environ.get('CVGEO_IMG_SIZE', '384'))
+     
+     # Training 
+     mixed_precision: bool = True
+     seed = 42
+-    epochs: int = 40
+-    batch_size: int = 128        # keep in mind real_batch_size = 2 * batch_size
++    epochs: int = int(os.environ.get('CVGEO_EPOCHS', '40'))
++    batch_size: int = int(os.environ.get('CVGEO_BATCH', '128'))        # keep in mind real_batch_size = 2 * batch_size
+     verbose: bool = True
+-    gpu_ids: tuple = (0,1,2,3)   # GPU ids for training
++    gpu_ids: tuple = tuple(int(x) for x in os.environ.get('CVGEO_GPUS', '0,1,2,3').split(','))   # GPU ids for training
+     
+     
+     # Similarity Sampling
+-    custom_sampling: bool = True   # use custom sampling instead of random
+-    gps_sample: bool = True        # use gps sampling
+-    sim_sample: bool = True        # use similarity sampling
++    custom_sampling: bool = os.environ.get('CVGEO_CUSTOM_SAMPLING', '1') == '1'   # use custom sampling instead of random
++    gps_sample: bool = os.environ.get('CVGEO_CUSTOM_SAMPLING', '1') == '1'        # use gps sampling (needs gps_dict)
++    sim_sample: bool = os.environ.get('CVGEO_CUSTOM_SAMPLING', '1') == '1'        # use similarity sampling
+     neighbour_select: int = 64     # max selection size from pool
+     neighbour_range: int = 128     # pool size for selection
+-    gps_dict_path: str = "./data/CVUSA/gps_dict.pkl"   # path to pre-computed distances
++    gps_dict_path: str = os.environ.get('CVGEO_GPS_DICT', "./data/CVUSA/gps_dict.pkl")   # path to pre-computed distances
+  
+     # Eval
+     batch_size_eval: int = 128
+@@ -53,19 +53,19 @@ class Configuration:
+     # Optimizer 
+     clip_grad = 100.                   # None | float
+     decay_exclue_bias: bool = False
+-    grad_checkpointing: bool = False   # Gradient Checkpointing
++    grad_checkpointing: bool = os.environ.get('CVGEO_GRAD_CKPT', '0') == '1'   # Gradient Checkpointing
+     
+     # Loss
+     label_smoothing: float = 0.1
+     
+     # Learning Rate
+-    lr: float = 0.001                  # 1 * 10^-4 for ViT | 1 * 10^-1 for CNN
++    lr: float = float(os.environ.get('CVGEO_LR', '0.001'))   # 1e-4 for ViT | 1e-1 for CNN; CVGEO_LR overrides
+     scheduler: str = "cosine"          # "polynomial" | "cosine" | "constant" | None
+     warmup_epochs: int = 1
+     lr_end: float = 0.0001             #  only for "polynomial"
+     
+     # Dataset
+-    data_folder = "./data/CVUSA"     
++    data_folder = os.environ.get('CVGEO_CVUSA_ROOT', "./data/CVUSA")
+     
+     # Augment Images
+     prob_rotate: float = 0.75          # rotates the sat image and ground images simultaneously
+@@ -78,7 +78,7 @@ class Configuration:
+     zero_shot: bool = False 
+     
+     # Checkpoint to start from
+-    checkpoint_start = None   
++    checkpoint_start = os.environ.get('CVGEO_S4G_CKPT') or None
+   
+     # set num_workers to 0 if on Windows
+     num_workers: int = 0 if os.name == 'nt' else 4 
+@@ -127,7 +127,8 @@ if __name__ == '__main__':
+ 
+     model = TimmModel(config.model,
+                       pretrained=True,
+-                      img_size=config.img_size)
++                      img_size=config.img_size,
++                      dynamic_img_size=os.environ.get('CVGEO_DYNAMIC') == '1')
+                           
+     data_config = model.get_config()
+     print(data_config)
+@@ -137,9 +138,15 @@ if __name__ == '__main__':
+     
+     image_size_sat = (img_size, img_size)
+     
+-    new_width = config.img_size * 2    
+-    new_hight = round((224 / 1232) * new_width)
+-    img_size_ground = (new_hight, new_width)
++    if os.environ.get('CVGEO_GROUND_HW'):              # grsm2026: explicit "H,W" ground (e.g. 2:1 SVI panorama)
++        _gh, _gw = os.environ['CVGEO_GROUND_HW'].split(',')
++        img_size_ground = (int(_gh), int(_gw))
++    elif os.environ.get('CVGEO_GROUND_SQUARE') == '1':   # grsm2026: VGI photos are ~square, NOT panoramas
++        img_size_ground = (img_size, img_size)
++    else:
++        new_width = config.img_size * 2
++        new_hight = round((224 / 1232) * new_width)
++        img_size_ground = (new_hight, new_width)
+     
+     # Activate gradient checkpointing
+     if config.grad_checkpointing:
+@@ -148,7 +155,7 @@ if __name__ == '__main__':
+     # Load pretrained Checkpoint    
+     if config.checkpoint_start is not None:  
+         print("Start from:", config.checkpoint_start)
+-        model_state_dict = torch.load(config.checkpoint_start)  
++        model_state_dict = torch.load(config.checkpoint_start, weights_only=False)
+         model.load_state_dict(model_state_dict, strict=False)     
+ 
+     # Data parallel

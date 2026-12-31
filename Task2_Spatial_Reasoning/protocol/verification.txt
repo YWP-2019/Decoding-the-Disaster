@@ -1,0 +1,18 @@
+This is a post-disaster Volunteered Geographic Information (VGI) image with corresponding SVI and RSI reference images. Please determine whether the VGI image and the SVI--RSI image pair represent the same geolocation.
+
+Evaluate the match between the VGI image and the SVI--RSI image pair using the following 30 indicators. For each indicator, provide a concise but sufficiently informative explanation and assign a score. Finally, output the total score and the final matching decision. The final decision must be either "Yes" or "No".
+
+Please generate the result in a long-table format with the following fields: VGI filename, SVI filename, RSI filename, indicator name, reasoning explanation, indicator score, total score, and matching decision. Each image triplet should contain 30 rows, with one row for each indicator. The filenames, total score, and matching decision should remain the same across the 30 rows for the same image triplet. The matching decision can only be "Yes" or "No".
+
+Scoring scheme:
+2 = Correct: Clearly supported by the VGI image and at least one reference view, or consistently absent across views, with no contradiction from the other view.
+1 = Partially correct: Weakly or partially supported, with insufficient, ambiguous, or incomplete cross-view evidence.
+0 = Incorrect: Unsupported, contradicted across views, spatially mismatched, or hallucinated.
+
+Notes:
+1)Do not evaluate the match between SVI and RSI, as they are already treated as a matched reference pair.
+2)Do not use disaster damage as matching evidence, since the VGI image is post-disaster while SVI and RSI come from other times.
+3)Use a containment-based judgment: the local scene visible in VGI only needs to be reasonably supported by or contained within part of the SVI--RSI reference pair. One-to-one correspondence between all elements is not required.{context_note}
+
+
+{rubric}

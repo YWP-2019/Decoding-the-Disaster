@@ -1,0 +1,2096 @@
+Namespace(workers=4, epochs=40, start_epoch=0, batch_size=32, lr=0.0001, schedule=[120, 160], momentum=0.9, weight_decay=0.03, print_freq=10, resume='', save_path='<workspace>/grsm2026/results/runs/transgeo_scratch_vgi', world_size=1, rank=0, dist_url='tcp://localhost:10061', dist_backend='nccl', seed=None, gpu=None, multiprocessing_distributed=True, evaluate=False, dim=1000, cos=True, cross=False, dataset='cvusa', op='sam', share=False, mining=False, asam=True, rho=2.5, sat_res=256, crop=False, fov=0)
+Use GPU: 0 for training
+=> creating model '{}'
+module.query_net.cls_token
+module.query_net.pos_embed
+module.query_net.dist_token
+module.query_net.patch_embed.proj.weight
+module.query_net.patch_embed.proj.bias
+module.query_net.blocks.0.norm1.weight
+module.query_net.blocks.0.norm1.bias
+module.query_net.blocks.0.attn.qkv.weight
+module.query_net.blocks.0.attn.qkv.bias
+module.query_net.blocks.0.attn.proj.weight
+module.query_net.blocks.0.attn.proj.bias
+module.query_net.blocks.0.norm2.weight
+module.query_net.blocks.0.norm2.bias
+module.query_net.blocks.0.mlp.fc1.weight
+module.query_net.blocks.0.mlp.fc1.bias
+module.query_net.blocks.0.mlp.fc2.weight
+module.query_net.blocks.0.mlp.fc2.bias
+module.query_net.blocks.1.norm1.weight
+module.query_net.blocks.1.norm1.bias
+module.query_net.blocks.1.attn.qkv.weight
+module.query_net.blocks.1.attn.qkv.bias
+module.query_net.blocks.1.attn.proj.weight
+module.query_net.blocks.1.attn.proj.bias
+module.query_net.blocks.1.norm2.weight
+module.query_net.blocks.1.norm2.bias
+module.query_net.blocks.1.mlp.fc1.weight
+module.query_net.blocks.1.mlp.fc1.bias
+module.query_net.blocks.1.mlp.fc2.weight
+module.query_net.blocks.1.mlp.fc2.bias
+module.query_net.blocks.2.norm1.weight
+module.query_net.blocks.2.norm1.bias
+module.query_net.blocks.2.attn.qkv.weight
+module.query_net.blocks.2.attn.qkv.bias
+module.query_net.blocks.2.attn.proj.weight
+module.query_net.blocks.2.attn.proj.bias
+module.query_net.blocks.2.norm2.weight
+module.query_net.blocks.2.norm2.bias
+module.query_net.blocks.2.mlp.fc1.weight
+module.query_net.blocks.2.mlp.fc1.bias
+module.query_net.blocks.2.mlp.fc2.weight
+module.query_net.blocks.2.mlp.fc2.bias
+module.query_net.blocks.3.norm1.weight
+module.query_net.blocks.3.norm1.bias
+module.query_net.blocks.3.attn.qkv.weight
+module.query_net.blocks.3.attn.qkv.bias
+module.query_net.blocks.3.attn.proj.weight
+module.query_net.blocks.3.attn.proj.bias
+module.query_net.blocks.3.norm2.weight
+module.query_net.blocks.3.norm2.bias
+module.query_net.blocks.3.mlp.fc1.weight
+module.query_net.blocks.3.mlp.fc1.bias
+module.query_net.blocks.3.mlp.fc2.weight
+module.query_net.blocks.3.mlp.fc2.bias
+module.query_net.blocks.4.norm1.weight
+module.query_net.blocks.4.norm1.bias
+module.query_net.blocks.4.attn.qkv.weight
+module.query_net.blocks.4.attn.qkv.bias
+module.query_net.blocks.4.attn.proj.weight
+module.query_net.blocks.4.attn.proj.bias
+module.query_net.blocks.4.norm2.weight
+module.query_net.blocks.4.norm2.bias
+module.query_net.blocks.4.mlp.fc1.weight
+module.query_net.blocks.4.mlp.fc1.bias
+module.query_net.blocks.4.mlp.fc2.weight
+module.query_net.blocks.4.mlp.fc2.bias
+module.query_net.blocks.5.norm1.weight
+module.query_net.blocks.5.norm1.bias
+module.query_net.blocks.5.attn.qkv.weight
+module.query_net.blocks.5.attn.qkv.bias
+module.query_net.blocks.5.attn.proj.weight
+module.query_net.blocks.5.attn.proj.bias
+module.query_net.blocks.5.norm2.weight
+module.query_net.blocks.5.norm2.bias
+module.query_net.blocks.5.mlp.fc1.weight
+module.query_net.blocks.5.mlp.fc1.bias
+module.query_net.blocks.5.mlp.fc2.weight
+module.query_net.blocks.5.mlp.fc2.bias
+module.query_net.blocks.6.norm1.weight
+module.query_net.blocks.6.norm1.bias
+module.query_net.blocks.6.attn.qkv.weight
+module.query_net.blocks.6.attn.qkv.bias
+module.query_net.blocks.6.attn.proj.weight
+module.query_net.blocks.6.attn.proj.bias
+module.query_net.blocks.6.norm2.weight
+module.query_net.blocks.6.norm2.bias
+module.query_net.blocks.6.mlp.fc1.weight
+module.query_net.blocks.6.mlp.fc1.bias
+module.query_net.blocks.6.mlp.fc2.weight
+module.query_net.blocks.6.mlp.fc2.bias
+module.query_net.blocks.7.norm1.weight
+module.query_net.blocks.7.norm1.bias
+module.query_net.blocks.7.attn.qkv.weight
+module.query_net.blocks.7.attn.qkv.bias
+module.query_net.blocks.7.attn.proj.weight
+module.query_net.blocks.7.attn.proj.bias
+module.query_net.blocks.7.norm2.weight
+module.query_net.blocks.7.norm2.bias
+module.query_net.blocks.7.mlp.fc1.weight
+module.query_net.blocks.7.mlp.fc1.bias
+module.query_net.blocks.7.mlp.fc2.weight
+module.query_net.blocks.7.mlp.fc2.bias
+module.query_net.blocks.8.norm1.weight
+module.query_net.blocks.8.norm1.bias
+module.query_net.blocks.8.attn.qkv.weight
+module.query_net.blocks.8.attn.qkv.bias
+module.query_net.blocks.8.attn.proj.weight
+module.query_net.blocks.8.attn.proj.bias
+module.query_net.blocks.8.norm2.weight
+module.query_net.blocks.8.norm2.bias
+module.query_net.blocks.8.mlp.fc1.weight
+module.query_net.blocks.8.mlp.fc1.bias
+module.query_net.blocks.8.mlp.fc2.weight
+module.query_net.blocks.8.mlp.fc2.bias
+module.query_net.blocks.9.norm1.weight
+module.query_net.blocks.9.norm1.bias
+module.query_net.blocks.9.attn.qkv.weight
+module.query_net.blocks.9.attn.qkv.bias
+module.query_net.blocks.9.attn.proj.weight
+module.query_net.blocks.9.attn.proj.bias
+module.query_net.blocks.9.norm2.weight
+module.query_net.blocks.9.norm2.bias
+module.query_net.blocks.9.mlp.fc1.weight
+module.query_net.blocks.9.mlp.fc1.bias
+module.query_net.blocks.9.mlp.fc2.weight
+module.query_net.blocks.9.mlp.fc2.bias
+module.query_net.blocks.10.norm1.weight
+module.query_net.blocks.10.norm1.bias
+module.query_net.blocks.10.attn.qkv.weight
+module.query_net.blocks.10.attn.qkv.bias
+module.query_net.blocks.10.attn.proj.weight
+module.query_net.blocks.10.attn.proj.bias
+module.query_net.blocks.10.norm2.weight
+module.query_net.blocks.10.norm2.bias
+module.query_net.blocks.10.mlp.fc1.weight
+module.query_net.blocks.10.mlp.fc1.bias
+module.query_net.blocks.10.mlp.fc2.weight
+module.query_net.blocks.10.mlp.fc2.bias
+module.query_net.blocks.11.norm1.weight
+module.query_net.blocks.11.norm1.bias
+module.query_net.blocks.11.attn.qkv.weight
+module.query_net.blocks.11.attn.qkv.bias
+module.query_net.blocks.11.attn.proj.weight
+module.query_net.blocks.11.attn.proj.bias
+module.query_net.blocks.11.norm2.weight
+module.query_net.blocks.11.norm2.bias
+module.query_net.blocks.11.mlp.fc1.weight
+module.query_net.blocks.11.mlp.fc1.bias
+module.query_net.blocks.11.mlp.fc2.weight
+module.query_net.blocks.11.mlp.fc2.bias
+module.query_net.norm.weight
+module.query_net.norm.bias
+module.query_net.head.weight
+module.query_net.head.bias
+module.query_net.head_dist.weight
+module.query_net.head_dist.bias
+module.reference_net.cls_token
+module.reference_net.pos_embed
+module.reference_net.dist_token
+module.reference_net.patch_embed.proj.weight
+module.reference_net.patch_embed.proj.bias
+module.reference_net.blocks.0.norm1.weight
+module.reference_net.blocks.0.norm1.bias
+module.reference_net.blocks.0.attn.qkv.weight
+module.reference_net.blocks.0.attn.qkv.bias
+module.reference_net.blocks.0.attn.proj.weight
+module.reference_net.blocks.0.attn.proj.bias
+module.reference_net.blocks.0.norm2.weight
+module.reference_net.blocks.0.norm2.bias
+module.reference_net.blocks.0.mlp.fc1.weight
+module.reference_net.blocks.0.mlp.fc1.bias
+module.reference_net.blocks.0.mlp.fc2.weight
+module.reference_net.blocks.0.mlp.fc2.bias
+module.reference_net.blocks.1.norm1.weight
+module.reference_net.blocks.1.norm1.bias
+module.reference_net.blocks.1.attn.qkv.weight
+module.reference_net.blocks.1.attn.qkv.bias
+module.reference_net.blocks.1.attn.proj.weight
+module.reference_net.blocks.1.attn.proj.bias
+module.reference_net.blocks.1.norm2.weight
+module.reference_net.blocks.1.norm2.bias
+module.reference_net.blocks.1.mlp.fc1.weight
+module.reference_net.blocks.1.mlp.fc1.bias
+module.reference_net.blocks.1.mlp.fc2.weight
+module.reference_net.blocks.1.mlp.fc2.bias
+module.reference_net.blocks.2.norm1.weight
+module.reference_net.blocks.2.norm1.bias
+module.reference_net.blocks.2.attn.qkv.weight
+module.reference_net.blocks.2.attn.qkv.bias
+module.reference_net.blocks.2.attn.proj.weight
+module.reference_net.blocks.2.attn.proj.bias
+module.reference_net.blocks.2.norm2.weight
+module.reference_net.blocks.2.norm2.bias
+module.reference_net.blocks.2.mlp.fc1.weight
+module.reference_net.blocks.2.mlp.fc1.bias
+module.reference_net.blocks.2.mlp.fc2.weight
+module.reference_net.blocks.2.mlp.fc2.bias
+module.reference_net.blocks.3.norm1.weight
+module.reference_net.blocks.3.norm1.bias
+module.reference_net.blocks.3.attn.qkv.weight
+module.reference_net.blocks.3.attn.qkv.bias
+module.reference_net.blocks.3.attn.proj.weight
+module.reference_net.blocks.3.attn.proj.bias
+module.reference_net.blocks.3.norm2.weight
+module.reference_net.blocks.3.norm2.bias
+module.reference_net.blocks.3.mlp.fc1.weight
+module.reference_net.blocks.3.mlp.fc1.bias
+module.reference_net.blocks.3.mlp.fc2.weight
+module.reference_net.blocks.3.mlp.fc2.bias
+module.reference_net.blocks.4.norm1.weight
+module.reference_net.blocks.4.norm1.bias
+module.reference_net.blocks.4.attn.qkv.weight
+module.reference_net.blocks.4.attn.qkv.bias
+module.reference_net.blocks.4.attn.proj.weight
+module.reference_net.blocks.4.attn.proj.bias
+module.reference_net.blocks.4.norm2.weight
+module.reference_net.blocks.4.norm2.bias
+module.reference_net.blocks.4.mlp.fc1.weight
+module.reference_net.blocks.4.mlp.fc1.bias
+module.reference_net.blocks.4.mlp.fc2.weight
+module.reference_net.blocks.4.mlp.fc2.bias
+module.reference_net.blocks.5.norm1.weight
+module.reference_net.blocks.5.norm1.bias
+module.reference_net.blocks.5.attn.qkv.weight
+module.reference_net.blocks.5.attn.qkv.bias
+module.reference_net.blocks.5.attn.proj.weight
+module.reference_net.blocks.5.attn.proj.bias
+module.reference_net.blocks.5.norm2.weight
+module.reference_net.blocks.5.norm2.bias
+module.reference_net.blocks.5.mlp.fc1.weight
+module.reference_net.blocks.5.mlp.fc1.bias
+module.reference_net.blocks.5.mlp.fc2.weight
+module.reference_net.blocks.5.mlp.fc2.bias
+module.reference_net.blocks.6.norm1.weight
+module.reference_net.blocks.6.norm1.bias
+module.reference_net.blocks.6.attn.qkv.weight
+module.reference_net.blocks.6.attn.qkv.bias
+module.reference_net.blocks.6.attn.proj.weight
+module.reference_net.blocks.6.attn.proj.bias
+module.reference_net.blocks.6.norm2.weight
+module.reference_net.blocks.6.norm2.bias
+module.reference_net.blocks.6.mlp.fc1.weight
+module.reference_net.blocks.6.mlp.fc1.bias
+module.reference_net.blocks.6.mlp.fc2.weight
+module.reference_net.blocks.6.mlp.fc2.bias
+module.reference_net.blocks.7.norm1.weight
+module.reference_net.blocks.7.norm1.bias
+module.reference_net.blocks.7.attn.qkv.weight
+module.reference_net.blocks.7.attn.qkv.bias
+module.reference_net.blocks.7.attn.proj.weight
+module.reference_net.blocks.7.attn.proj.bias
+module.reference_net.blocks.7.norm2.weight
+module.reference_net.blocks.7.norm2.bias
+module.reference_net.blocks.7.mlp.fc1.weight
+module.reference_net.blocks.7.mlp.fc1.bias
+module.reference_net.blocks.7.mlp.fc2.weight
+module.reference_net.blocks.7.mlp.fc2.bias
+module.reference_net.blocks.8.norm1.weight
+module.reference_net.blocks.8.norm1.bias
+module.reference_net.blocks.8.attn.qkv.weight
+module.reference_net.blocks.8.attn.qkv.bias
+module.reference_net.blocks.8.attn.proj.weight
+module.reference_net.blocks.8.attn.proj.bias
+module.reference_net.blocks.8.norm2.weight
+module.reference_net.blocks.8.norm2.bias
+module.reference_net.blocks.8.mlp.fc1.weight
+module.reference_net.blocks.8.mlp.fc1.bias
+module.reference_net.blocks.8.mlp.fc2.weight
+module.reference_net.blocks.8.mlp.fc2.bias
+module.reference_net.blocks.9.norm1.weight
+module.reference_net.blocks.9.norm1.bias
+module.reference_net.blocks.9.attn.qkv.weight
+module.reference_net.blocks.9.attn.qkv.bias
+module.reference_net.blocks.9.attn.proj.weight
+module.reference_net.blocks.9.attn.proj.bias
+module.reference_net.blocks.9.norm2.weight
+module.reference_net.blocks.9.norm2.bias
+module.reference_net.blocks.9.mlp.fc1.weight
+module.reference_net.blocks.9.mlp.fc1.bias
+module.reference_net.blocks.9.mlp.fc2.weight
+module.reference_net.blocks.9.mlp.fc2.bias
+module.reference_net.blocks.10.norm1.weight
+module.reference_net.blocks.10.norm1.bias
+module.reference_net.blocks.10.attn.qkv.weight
+module.reference_net.blocks.10.attn.qkv.bias
+module.reference_net.blocks.10.attn.proj.weight
+module.reference_net.blocks.10.attn.proj.bias
+module.reference_net.blocks.10.norm2.weight
+module.reference_net.blocks.10.norm2.bias
+module.reference_net.blocks.10.mlp.fc1.weight
+module.reference_net.blocks.10.mlp.fc1.bias
+module.reference_net.blocks.10.mlp.fc2.weight
+module.reference_net.blocks.10.mlp.fc2.bias
+module.reference_net.blocks.11.norm1.weight
+module.reference_net.blocks.11.norm1.bias
+module.reference_net.blocks.11.attn.qkv.weight
+module.reference_net.blocks.11.attn.qkv.bias
+module.reference_net.blocks.11.attn.proj.weight
+module.reference_net.blocks.11.attn.proj.bias
+module.reference_net.blocks.11.norm2.weight
+module.reference_net.blocks.11.norm2.bias
+module.reference_net.blocks.11.mlp.fc1.weight
+module.reference_net.blocks.11.mlp.fc1.bias
+module.reference_net.blocks.11.mlp.fc2.weight
+module.reference_net.blocks.11.mlp.fc2.bias
+module.reference_net.norm.weight
+module.reference_net.norm.bias
+module.reference_net.head.weight
+module.reference_net.head.bias
+module.reference_net.head_dist.weight
+module.reference_net.head_dist.bias
+[256, 256] [256, 256]
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/train-19zl.csv
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/train-19zl.csv  data_size = 7024
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/val-19zl.csv
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/val-19zl.csv  data_size = 1756
+[256, 256] [256, 256]
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/train-19zl.csv
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/train-19zl.csv  data_size = 7024
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/val-19zl.csv
+CVUSA: load <workspace>/grsm2026/data/cvformat/disaster_vgi/splits/val-19zl.csv  data_size = 1756
+start epoch:0, date:2026-07-16 03:00:05.678066
+<conda>/envs/cvgeo-transgeo/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Epoch: [0][  0/219]	Time 13.772 (13.772)	Data 10.967 (10.967)	Loss 7.5082e-01 (7.5082e-01)	Mean-P   0.37 (  0.37)	Mean-N   0.32 (  0.32)
+Epoch: [0][ 10/219]	Time  0.403 ( 1.616)	Data  0.001 ( 0.998)	Loss 6.2193e-01 (7.5596e-01)	Mean-P   0.28 (  0.26)	Mean-N   0.26 (  0.23)
+Epoch: [0][ 20/219]	Time  0.407 ( 1.036)	Data  0.001 ( 0.524)	Loss 6.9039e-01 (7.1488e-01)	Mean-P   0.23 (  0.25)	Mean-N   0.23 (  0.24)
+Epoch: [0][ 30/219]	Time  0.405 ( 0.832)	Data  0.001 ( 0.355)	Loss 6.9373e-01 (7.0354e-01)	Mean-P   0.23 (  0.25)	Mean-N   0.23 (  0.24)
+Epoch: [0][ 40/219]	Time  0.404 ( 0.727)	Data  0.001 ( 0.269)	Loss 6.8643e-01 (7.0013e-01)	Mean-P   0.18 (  0.24)	Mean-N   0.18 (  0.23)
+Epoch: [0][ 50/219]	Time  0.410 ( 0.664)	Data  0.002 ( 0.216)	Loss 6.9182e-01 (6.9812e-01)	Mean-P   0.18 (  0.23)	Mean-N   0.18 (  0.22)
+Epoch: [0][ 60/219]	Time  0.397 ( 0.621)	Data  0.001 ( 0.181)	Loss 6.8868e-01 (6.9676e-01)	Mean-P   0.18 (  0.22)	Mean-N   0.18 (  0.21)
+Epoch: [0][ 70/219]	Time  0.393 ( 0.590)	Data  0.001 ( 0.156)	Loss 6.9070e-01 (6.9601e-01)	Mean-P   0.18 (  0.21)	Mean-N   0.18 (  0.21)
+Epoch: [0][ 80/219]	Time  0.393 ( 0.567)	Data  0.001 ( 0.137)	Loss 6.8962e-01 (6.9541e-01)	Mean-P   0.18 (  0.21)	Mean-N   0.18 (  0.20)
+Epoch: [0][ 90/219]	Time  0.402 ( 0.549)	Data  0.001 ( 0.122)	Loss 6.9103e-01 (6.9495e-01)	Mean-P   0.18 (  0.21)	Mean-N   0.18 (  0.20)
+Epoch: [0][100/219]	Time  0.403 ( 0.535)	Data  0.001 ( 0.110)	Loss 6.9238e-01 (6.9455e-01)	Mean-P   0.18 (  0.20)	Mean-N   0.18 (  0.20)
+Epoch: [0][110/219]	Time  0.413 ( 0.523)	Data  0.001 ( 0.100)	Loss 6.9076e-01 (6.9419e-01)	Mean-P   0.18 (  0.20)	Mean-N   0.18 (  0.20)
+Epoch: [0][120/219]	Time  0.399 ( 0.513)	Data  0.001 ( 0.092)	Loss 6.8913e-01 (6.9391e-01)	Mean-P   0.17 (  0.20)	Mean-N   0.17 (  0.20)
+Epoch: [0][130/219]	Time  0.408 ( 0.505)	Data  0.001 ( 0.085)	Loss 6.9039e-01 (6.9361e-01)	Mean-P   0.16 (  0.20)	Mean-N   0.16 (  0.19)
+Epoch: [0][140/219]	Time  0.395 ( 0.497)	Data  0.002 ( 0.079)	Loss 6.9027e-01 (6.9344e-01)	Mean-P   0.16 (  0.19)	Mean-N   0.16 (  0.19)
+Epoch: [0][150/219]	Time  0.404 ( 0.491)	Data  0.001 ( 0.074)	Loss 6.9034e-01 (6.9323e-01)	Mean-P   0.16 (  0.19)	Mean-N   0.16 (  0.19)
+Epoch: [0][160/219]	Time  0.403 ( 0.486)	Data  0.001 ( 0.069)	Loss 6.9068e-01 (6.9307e-01)	Mean-P   0.16 (  0.19)	Mean-N   0.16 (  0.19)
+Epoch: [0][170/219]	Time  0.398 ( 0.481)	Data  0.001 ( 0.065)	Loss 6.8783e-01 (6.9288e-01)	Mean-P   0.16 (  0.19)	Mean-N   0.16 (  0.19)
+Epoch: [0][180/219]	Time  0.409 ( 0.476)	Data  0.001 ( 0.062)	Loss 6.9039e-01 (6.9270e-01)	Mean-P   0.17 (  0.19)	Mean-N   0.17 (  0.18)
+Epoch: [0][190/219]	Time  0.415 ( 0.472)	Data  0.001 ( 0.059)	Loss 6.8639e-01 (6.9252e-01)	Mean-P   0.17 (  0.19)	Mean-N   0.16 (  0.18)
+Epoch: [0][200/219]	Time  0.394 ( 0.469)	Data  0.002 ( 0.056)	Loss 6.8885e-01 (6.9236e-01)	Mean-P   0.17 (  0.19)	Mean-N   0.17 (  0.18)
+Epoch: [0][210/219]	Time  0.392 ( 0.466)	Data  0.001 ( 0.053)	Loss 6.9127e-01 (6.9221e-01)	Mean-P   0.17 (  0.18)	Mean-N   0.17 (  0.18)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.444 (11.444)
+Test_reference: [10/28]	Time  0.237 ( 1.210)
+Test_reference: [20/28]	Time  0.102 ( 0.746)
+<conda>/envs/cvgeo-transgeo/lib/python3.13/site-packages/torch/distributed/distributed_c10d.py:4631: UserWarning: No device id is provided via `init_process_group` or `barrier `. Using the current device set by the user. 
+  warnings.warn(  # warn only once
+Test_query: [ 0/55]	Time 11.583 ( 0.995)
+Test_query: [10/55]	Time  0.054 ( 0.928)
+Test_query: [20/55]	Time  0.054 ( 0.851)
+Test_query: [30/55]	Time  0.054 ( 0.797)
+Test_query: [40/55]	Time  0.054 ( 0.745)
+Test_query: [50/55]	Time  0.085 ( 0.716)
+Percentage-top1:0.11389521640091116, top5:0.45558086560364464, top10:0.9681093394077449, top1%:1.5375854214123008, time:0.11684703826904297
+start epoch:1, date:2026-07-16 03:02:50.426480
+Epoch: [1][  0/219]	Time 12.001 (12.001)	Data 11.535 (11.535)	Loss 6.8422e-01 (6.8422e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.17 (  0.17)
+Epoch: [1][ 10/219]	Time  0.395 ( 1.457)	Data  0.002 ( 1.050)	Loss 6.8985e-01 (6.8841e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.17 (  0.17)
+Epoch: [1][ 20/219]	Time  0.399 ( 0.955)	Data  0.001 ( 0.551)	Loss 6.7856e-01 (6.8834e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.17 (  0.17)
+Epoch: [1][ 30/219]	Time  0.393 ( 0.776)	Data  0.001 ( 0.373)	Loss 6.9054e-01 (6.8769e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.17 (  0.17)
+Epoch: [1][ 40/219]	Time  0.403 ( 0.684)	Data  0.001 ( 0.283)	Loss 6.7970e-01 (6.8712e-01)	Mean-P   0.18 (  0.17)	Mean-N   0.18 (  0.17)
+Epoch: [1][ 50/219]	Time  0.407 ( 0.629)	Data  0.001 ( 0.227)	Loss 6.8654e-01 (6.8684e-01)	Mean-P   0.24 (  0.18)	Mean-N   0.24 (  0.18)
+Epoch: [1][ 60/219]	Time  0.388 ( 0.591)	Data  0.001 ( 0.190)	Loss 6.8658e-01 (6.8652e-01)	Mean-P   0.26 (  0.19)	Mean-N   0.26 (  0.19)
+Epoch: [1][ 70/219]	Time  0.401 ( 0.564)	Data  0.001 ( 0.164)	Loss 6.7915e-01 (6.8563e-01)	Mean-P   0.26 (  0.20)	Mean-N   0.26 (  0.20)
+Epoch: [1][ 80/219]	Time  0.421 ( 0.544)	Data  0.002 ( 0.144)	Loss 6.7713e-01 (6.8451e-01)	Mean-P   0.26 (  0.21)	Mean-N   0.26 (  0.21)
+Epoch: [1][ 90/219]	Time  0.399 ( 0.528)	Data  0.002 ( 0.128)	Loss 6.7316e-01 (6.8318e-01)	Mean-P   0.26 (  0.21)	Mean-N   0.26 (  0.21)
+Epoch: [1][100/219]	Time  0.400 ( 0.516)	Data  0.001 ( 0.115)	Loss 6.4858e-01 (6.8065e-01)	Mean-P   0.25 (  0.22)	Mean-N   0.25 (  0.22)
+Epoch: [1][110/219]	Time  0.407 ( 0.507)	Data  0.001 ( 0.105)	Loss 6.6281e-01 (6.7855e-01)	Mean-P   0.20 (  0.22)	Mean-N   0.20 (  0.22)
+Epoch: [1][120/219]	Time  0.394 ( 0.499)	Data  0.001 ( 0.097)	Loss 6.7106e-01 (6.7796e-01)	Mean-P   0.16 (  0.21)	Mean-N   0.16 (  0.21)
+Epoch: [1][130/219]	Time  0.408 ( 0.491)	Data  0.001 ( 0.089)	Loss 6.8346e-01 (6.7793e-01)	Mean-P   0.14 (  0.21)	Mean-N   0.14 (  0.21)
+Epoch: [1][140/219]	Time  0.402 ( 0.485)	Data  0.001 ( 0.083)	Loss 6.6393e-01 (6.7761e-01)	Mean-P   0.15 (  0.21)	Mean-N   0.14 (  0.20)
+Epoch: [1][150/219]	Time  0.402 ( 0.479)	Data  0.001 ( 0.078)	Loss 6.5197e-01 (6.7631e-01)	Mean-P   0.16 (  0.20)	Mean-N   0.15 (  0.20)
+Epoch: [1][160/219]	Time  0.409 ( 0.475)	Data  0.004 ( 0.073)	Loss 6.1850e-01 (6.7442e-01)	Mean-P   0.17 (  0.20)	Mean-N   0.16 (  0.20)
+Epoch: [1][170/219]	Time  0.399 ( 0.470)	Data  0.001 ( 0.069)	Loss 6.5293e-01 (6.7276e-01)	Mean-P   0.17 (  0.20)	Mean-N   0.16 (  0.20)
+Epoch: [1][180/219]	Time  0.399 ( 0.466)	Data  0.001 ( 0.065)	Loss 6.7422e-01 (6.7188e-01)	Mean-P   0.19 (  0.20)	Mean-N   0.19 (  0.19)
+Epoch: [1][190/219]	Time  0.410 ( 0.463)	Data  0.001 ( 0.062)	Loss 6.5971e-01 (6.7062e-01)	Mean-P   0.21 (  0.20)	Mean-N   0.21 (  0.19)
+Epoch: [1][200/219]	Time  0.418 ( 0.460)	Data  0.002 ( 0.059)	Loss 6.1590e-01 (6.6856e-01)	Mean-P   0.22 (  0.20)	Mean-N   0.20 (  0.19)
+Epoch: [1][210/219]	Time  0.398 ( 0.457)	Data  0.001 ( 0.056)	Loss 6.6903e-01 (6.6646e-01)	Mean-P   0.14 (  0.20)	Mean-N   0.14 (  0.19)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.873 (10.873)
+Test_reference: [10/28]	Time  0.327 ( 1.188)
+Test_reference: [20/28]	Time  0.318 ( 0.728)
+Test_query: [ 0/55]	Time 11.573 ( 0.974)
+Test_query: [10/55]	Time  0.054 ( 0.907)
+Test_query: [20/55]	Time  0.054 ( 0.822)
+Test_query: [30/55]	Time  0.054 ( 0.770)
+Test_query: [40/55]	Time  0.054 ( 0.721)
+Test_query: [50/55]	Time  0.419 ( 0.697)
+Percentage-top1:0.05694760820045558, top5:0.683371298405467, top10:1.5375854214123008, top1%:2.164009111617312, time:0.2183065414428711
+start epoch:2, date:2026-07-16 03:05:31.182737
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+Epoch: [2][  0/219]	Time 11.587 (11.587)	Data 11.212 (11.212)	Loss 6.4510e-01 (6.4510e-01)	Mean-P   0.14 (  0.14)	Mean-N   0.14 (  0.14)
+Epoch: [2][ 10/219]	Time  0.382 ( 1.432)	Data  0.001 ( 1.042)	Loss 5.8272e-01 (6.3621e-01)	Mean-P   0.17 (  0.16)	Mean-N   0.16 (  0.15)
+Epoch: [2][ 20/219]	Time  0.406 ( 0.942)	Data  0.001 ( 0.547)	Loss 5.5985e-01 (6.2116e-01)	Mean-P   0.13 (  0.16)	Mean-N   0.11 (  0.15)
+Epoch: [2][ 30/219]	Time  0.403 ( 0.767)	Data  0.001 ( 0.371)	Loss 6.6606e-01 (6.1554e-01)	Mean-P   0.06 (  0.14)	Mean-N   0.06 (  0.12)
+Epoch: [2][ 40/219]	Time  0.397 ( 0.677)	Data  0.001 ( 0.281)	Loss 6.4543e-01 (6.2122e-01)	Mean-P   0.03 (  0.11)	Mean-N   0.02 (  0.10)
+Epoch: [2][ 50/219]	Time  0.399 ( 0.624)	Data  0.001 ( 0.226)	Loss 5.8784e-01 (6.2313e-01)	Mean-P   0.02 (  0.09)	Mean-N   0.00 (  0.08)
+Epoch: [2][ 60/219]	Time  0.407 ( 0.587)	Data  0.001 ( 0.189)	Loss 6.4221e-01 (6.1764e-01)	Mean-P   0.04 (  0.08)	Mean-N   0.02 (  0.07)
+Epoch: [2][ 70/219]	Time  0.401 ( 0.561)	Data  0.001 ( 0.163)	Loss 6.5086e-01 (6.1681e-01)	Mean-P   0.11 (  0.08)	Mean-N   0.11 (  0.07)
+Epoch: [2][ 80/219]	Time  0.402 ( 0.541)	Data  0.001 ( 0.143)	Loss 5.7084e-01 (6.1487e-01)	Mean-P   0.15 (  0.09)	Mean-N   0.13 (  0.08)
+Epoch: [2][ 90/219]	Time  0.412 ( 0.526)	Data  0.002 ( 0.127)	Loss 6.0369e-01 (6.1366e-01)	Mean-P   0.15 (  0.10)	Mean-N   0.13 (  0.08)
+Epoch: [2][100/219]	Time  0.411 ( 0.513)	Data  0.001 ( 0.115)	Loss 6.4465e-01 (6.1078e-01)	Mean-P   0.12 (  0.10)	Mean-N   0.11 (  0.09)
+Epoch: [2][110/219]	Time  0.404 ( 0.504)	Data  0.002 ( 0.105)	Loss 6.4001e-01 (6.1219e-01)	Mean-P   0.07 (  0.10)	Mean-N   0.06 (  0.09)
+Epoch: [2][120/219]	Time  0.409 ( 0.495)	Data  0.002 ( 0.096)	Loss 5.8695e-01 (6.1227e-01)	Mean-P   0.06 (  0.10)	Mean-N   0.05 (  0.09)
+Epoch: [2][130/219]	Time  0.409 ( 0.488)	Data  0.001 ( 0.089)	Loss 5.9884e-01 (6.0979e-01)	Mean-P   0.08 (  0.10)	Mean-N   0.07 (  0.08)
+Epoch: [2][140/219]	Time  0.405 ( 0.482)	Data  0.001 ( 0.083)	Loss 5.7109e-01 (6.0674e-01)	Mean-P   0.14 (  0.10)	Mean-N   0.11 (  0.08)
+Epoch: [2][150/219]	Time  0.402 ( 0.477)	Data  0.001 ( 0.077)	Loss 5.7777e-01 (6.0355e-01)	Mean-P   0.16 (  0.10)	Mean-N   0.15 (  0.09)
+Epoch: [2][160/219]	Time  0.395 ( 0.472)	Data  0.001 ( 0.072)	Loss 5.8654e-01 (6.0262e-01)	Mean-P   0.17 (  0.10)	Mean-N   0.15 (  0.09)
+Epoch: [2][170/219]	Time  0.396 ( 0.468)	Data  0.002 ( 0.068)	Loss 6.6099e-01 (6.0075e-01)	Mean-P   0.16 (  0.11)	Mean-N   0.15 (  0.09)
+Epoch: [2][180/219]	Time  0.394 ( 0.464)	Data  0.001 ( 0.065)	Loss 5.8347e-01 (6.0021e-01)	Mean-P   0.19 (  0.11)	Mean-N   0.17 (  0.10)
+Epoch: [2][190/219]	Time  0.417 ( 0.461)	Data  0.001 ( 0.061)	Loss 5.5076e-01 (5.9825e-01)	Mean-P   0.19 (  0.12)	Mean-N   0.17 (  0.10)
+Epoch: [2][200/219]	Time  0.407 ( 0.458)	Data  0.001 ( 0.058)	Loss 5.6623e-01 (5.9658e-01)	Mean-P   0.17 (  0.12)	Mean-N   0.15 (  0.10)
+Epoch: [2][210/219]	Time  0.403 ( 0.455)	Data  0.001 ( 0.056)	Loss 5.1938e-01 (5.9424e-01)	Mean-P   0.17 (  0.12)	Mean-N   0.14 (  0.11)
+model validate on cuda 0
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Test_reference: [ 0/28]	Time 10.784 (10.784)
+Test_reference: [10/28]	Time  0.323 ( 1.190)
+Test_reference: [20/28]	Time  0.449 ( 0.735)
+Test_query: [ 0/55]	Time 11.397 ( 0.975)
+Test_query: [10/55]	Time  0.054 ( 0.914)
+Test_query: [20/55]	Time  0.056 ( 0.835)
+Test_query: [30/55]	Time  0.054 ( 0.781)
+Test_query: [40/55]	Time  0.056 ( 0.731)
+Test_query: [50/55]	Time  0.616 ( 0.709)
+Percentage-top1:0.3986332574031891, top5:1.082004555808656, top10:2.2209567198177673, top1%:4.271070615034168, time:0.20095324516296387
+start epoch:3, date:2026-07-16 03:08:12.914832
+Epoch: [3][  0/219]	Time 11.430 (11.430)	Data 11.064 (11.064)	Loss 5.3654e-01 (5.3654e-01)	Mean-P   0.16 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][ 10/219]	Time  0.400 ( 1.401)	Data  0.001 ( 1.007)	Loss 5.1149e-01 (5.3879e-01)	Mean-P   0.16 (  0.16)	Mean-N   0.12 (  0.13)
+Epoch: [3][ 20/219]	Time  0.396 ( 0.925)	Data  0.001 ( 0.529)	Loss 5.3701e-01 (5.3797e-01)	Mean-P   0.17 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][ 30/219]	Time  0.410 ( 0.758)	Data  0.001 ( 0.359)	Loss 5.2747e-01 (5.2975e-01)	Mean-P   0.17 (  0.16)	Mean-N   0.14 (  0.13)
+Epoch: [3][ 40/219]	Time  0.398 ( 0.670)	Data  0.002 ( 0.272)	Loss 4.8849e-01 (5.2567e-01)	Mean-P   0.18 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][ 50/219]	Time  0.400 ( 0.617)	Data  0.002 ( 0.219)	Loss 5.1958e-01 (5.2643e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.14 (  0.13)
+Epoch: [3][ 60/219]	Time  0.424 ( 0.582)	Data  0.001 ( 0.183)	Loss 4.7474e-01 (5.2549e-01)	Mean-P   0.19 (  0.17)	Mean-N   0.15 (  0.14)
+Epoch: [3][ 70/219]	Time  0.389 ( 0.557)	Data  0.002 ( 0.157)	Loss 5.3093e-01 (5.2807e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.15 (  0.14)
+Epoch: [3][ 80/219]	Time  0.390 ( 0.538)	Data  0.001 ( 0.138)	Loss 5.4730e-01 (5.3229e-01)	Mean-P   0.16 (  0.17)	Mean-N   0.13 (  0.14)
+Epoch: [3][ 90/219]	Time  0.387 ( 0.523)	Data  0.001 ( 0.123)	Loss 4.8245e-01 (5.3248e-01)	Mean-P   0.14 (  0.17)	Mean-N   0.10 (  0.14)
+Epoch: [3][100/219]	Time  0.401 ( 0.510)	Data  0.001 ( 0.111)	Loss 5.8617e-01 (5.3517e-01)	Mean-P   0.11 (  0.16)	Mean-N   0.09 (  0.13)
+Epoch: [3][110/219]	Time  0.399 ( 0.500)	Data  0.001 ( 0.101)	Loss 6.6028e-01 (5.3597e-01)	Mean-P   0.12 (  0.16)	Mean-N   0.10 (  0.13)
+Epoch: [3][120/219]	Time  0.401 ( 0.492)	Data  0.002 ( 0.093)	Loss 4.2384e-01 (5.3428e-01)	Mean-P   0.16 (  0.16)	Mean-N   0.11 (  0.13)
+Epoch: [3][130/219]	Time  0.403 ( 0.485)	Data  0.001 ( 0.086)	Loss 5.0419e-01 (5.3277e-01)	Mean-P   0.17 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][140/219]	Time  0.404 ( 0.479)	Data  0.001 ( 0.080)	Loss 5.0158e-01 (5.3093e-01)	Mean-P   0.17 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][150/219]	Time  0.399 ( 0.474)	Data  0.001 ( 0.075)	Loss 4.9261e-01 (5.3054e-01)	Mean-P   0.16 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][160/219]	Time  0.413 ( 0.470)	Data  0.001 ( 0.070)	Loss 4.3199e-01 (5.2971e-01)	Mean-P   0.16 (  0.16)	Mean-N   0.11 (  0.13)
+Epoch: [3][170/219]	Time  0.388 ( 0.466)	Data  0.002 ( 0.066)	Loss 5.4631e-01 (5.2953e-01)	Mean-P   0.15 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][180/219]	Time  0.388 ( 0.462)	Data  0.001 ( 0.063)	Loss 5.7011e-01 (5.3021e-01)	Mean-P   0.15 (  0.16)	Mean-N   0.13 (  0.13)
+Epoch: [3][190/219]	Time  0.396 ( 0.459)	Data  0.001 ( 0.059)	Loss 4.2947e-01 (5.2955e-01)	Mean-P   0.18 (  0.16)	Mean-N   0.12 (  0.13)
+Epoch: [3][200/219]	Time  0.394 ( 0.456)	Data  0.002 ( 0.056)	Loss 4.6075e-01 (5.2858e-01)	Mean-P   0.19 (  0.16)	Mean-N   0.15 (  0.13)
+Epoch: [3][210/219]	Time  0.390 ( 0.454)	Data  0.001 ( 0.054)	Loss 5.0505e-01 (5.2778e-01)	Mean-P   0.18 (  0.16)	Mean-N   0.14 (  0.13)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.930 (10.930)
+Test_reference: [10/28]	Time  0.293 ( 1.193)
+Test_reference: [20/28]	Time  0.366 ( 0.732)
+Test_query: [ 0/55]	Time 11.378 ( 0.972)
+Test_query: [10/55]	Time  0.054 ( 0.907)
+Test_query: [20/55]	Time  0.054 ( 0.833)
+Test_query: [30/55]	Time  0.054 ( 0.778)
+Test_query: [40/55]	Time  0.054 ( 0.724)
+Test_query: [50/55]	Time  0.329 ( 0.698)
+Percentage-top1:0.3416856492027335, top5:1.6514806378132119, top10:3.644646924829157, top1%:6.150341685649203, time:0.19274210929870605
+start epoch:4, date:2026-07-16 03:10:53.002679
+Epoch: [4][  0/219]	Time 11.715 (11.715)	Data 11.362 (11.362)	Loss 3.9322e-01 (3.9322e-01)	Mean-P   0.19 (  0.19)	Mean-N   0.14 (  0.14)
+Epoch: [4][ 10/219]	Time  0.417 ( 1.433)	Data  0.001 ( 1.034)	Loss 4.2070e-01 (4.9587e-01)	Mean-P   0.20 (  0.18)	Mean-N   0.14 (  0.14)
+Epoch: [4][ 20/219]	Time  0.411 ( 0.945)	Data  0.001 ( 0.542)	Loss 4.9150e-01 (4.6338e-01)	Mean-P   0.20 (  0.19)	Mean-N   0.15 (  0.15)
+Epoch: [4][ 30/219]	Time  0.399 ( 0.770)	Data  0.001 ( 0.368)	Loss 5.4747e-01 (4.5892e-01)	Mean-P   0.18 (  0.20)	Mean-N   0.14 (  0.15)
+Epoch: [4][ 40/219]	Time  0.400 ( 0.680)	Data  0.001 ( 0.278)	Loss 4.5604e-01 (4.5385e-01)	Mean-P   0.19 (  0.19)	Mean-N   0.14 (  0.14)
+Epoch: [4][ 50/219]	Time  0.393 ( 0.626)	Data  0.001 ( 0.224)	Loss 5.2673e-01 (4.5082e-01)	Mean-P   0.18 (  0.19)	Mean-N   0.15 (  0.14)
+Epoch: [4][ 60/219]	Time  0.390 ( 0.589)	Data  0.001 ( 0.188)	Loss 3.7284e-01 (4.5226e-01)	Mean-P   0.16 (  0.19)	Mean-N   0.09 (  0.14)
+Epoch: [4][ 70/219]	Time  0.391 ( 0.563)	Data  0.001 ( 0.161)	Loss 6.1987e-01 (4.5534e-01)	Mean-P   0.14 (  0.18)	Mean-N   0.09 (  0.13)
+Epoch: [4][ 80/219]	Time  0.395 ( 0.543)	Data  0.002 ( 0.142)	Loss 6.2364e-01 (4.5673e-01)	Mean-P   0.13 (  0.18)	Mean-N   0.11 (  0.13)
+Epoch: [4][ 90/219]	Time  0.402 ( 0.528)	Data  0.001 ( 0.126)	Loss 4.2794e-01 (4.5727e-01)	Mean-P   0.17 (  0.18)	Mean-N   0.11 (  0.13)
+Epoch: [4][100/219]	Time  0.395 ( 0.516)	Data  0.001 ( 0.114)	Loss 4.3605e-01 (4.5510e-01)	Mean-P   0.16 (  0.17)	Mean-N   0.10 (  0.12)
+Epoch: [4][110/219]	Time  0.398 ( 0.506)	Data  0.001 ( 0.104)	Loss 3.9057e-01 (4.5427e-01)	Mean-P   0.18 (  0.17)	Mean-N   0.11 (  0.12)
+Epoch: [4][120/219]	Time  0.404 ( 0.497)	Data  0.002 ( 0.095)	Loss 5.3868e-01 (4.5598e-01)	Mean-P   0.16 (  0.17)	Mean-N   0.13 (  0.12)
+Epoch: [4][130/219]	Time  0.398 ( 0.491)	Data  0.001 ( 0.088)	Loss 5.7533e-01 (4.5543e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.12 (  0.12)
+Epoch: [4][140/219]	Time  0.406 ( 0.484)	Data  0.001 ( 0.082)	Loss 3.8876e-01 (4.5515e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.11 (  0.12)
+Epoch: [4][150/219]	Time  0.401 ( 0.479)	Data  0.001 ( 0.077)	Loss 4.8233e-01 (4.5445e-01)	Mean-P   0.15 (  0.17)	Mean-N   0.11 (  0.12)
+Epoch: [4][160/219]	Time  0.402 ( 0.474)	Data  0.001 ( 0.072)	Loss 4.5778e-01 (4.5343e-01)	Mean-P   0.15 (  0.17)	Mean-N   0.11 (  0.12)
+Epoch: [4][170/219]	Time  0.404 ( 0.469)	Data  0.001 ( 0.068)	Loss 4.3623e-01 (4.5534e-01)	Mean-P   0.17 (  0.17)	Mean-N   0.13 (  0.12)
+Epoch: [4][180/219]	Time  0.400 ( 0.466)	Data  0.001 ( 0.064)	Loss 4.9630e-01 (4.5502e-01)	Mean-P   0.18 (  0.17)	Mean-N   0.12 (  0.12)
+Epoch: [4][190/219]	Time  0.408 ( 0.463)	Data  0.001 ( 0.061)	Loss 4.0263e-01 (4.5390e-01)	Mean-P   0.19 (  0.17)	Mean-N   0.13 (  0.12)
+Epoch: [4][200/219]	Time  0.398 ( 0.460)	Data  0.001 ( 0.058)	Loss 3.5645e-01 (4.5442e-01)	Mean-P   0.19 (  0.17)	Mean-N   0.13 (  0.12)
+Epoch: [4][210/219]	Time  0.400 ( 0.457)	Data  0.001 ( 0.055)	Loss 4.7493e-01 (4.5398e-01)	Mean-P   0.18 (  0.17)	Mean-N   0.14 (  0.12)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.853 (10.853)
+Test_reference: [10/28]	Time  0.336 ( 1.185)
+Test_reference: [20/28]	Time  0.319 ( 0.728)
+Test_query: [ 0/55]	Time 11.356 ( 0.970)
+Test_query: [10/55]	Time  0.054 ( 0.912)
+Test_query: [20/55]	Time  0.054 ( 0.835)
+Test_query: [30/55]	Time  0.054 ( 0.782)
+Test_query: [40/55]	Time  0.054 ( 0.732)
+Test_query: [50/55]	Time  0.609 ( 0.709)
+Percentage-top1:0.5694760820045558, top5:2.9612756264236904, top10:5.239179954441914, top1%:8.143507972665148, time:0.23336386680603027
+start epoch:5, date:2026-07-16 03:13:35.363178
+Epoch: [5][  0/219]	Time 11.774 (11.774)	Data 11.416 (11.416)	Loss 4.2893e-01 (4.2893e-01)	Mean-P   0.22 (  0.22)	Mean-N   0.15 (  0.15)
+Epoch: [5][ 10/219]	Time  0.394 ( 1.433)	Data  0.001 ( 1.039)	Loss 3.0786e-01 (3.6911e-01)	Mean-P   0.25 (  0.23)	Mean-N   0.17 (  0.16)
+Epoch: [5][ 20/219]	Time  0.379 ( 0.942)	Data  0.001 ( 0.545)	Loss 3.3488e-01 (3.7179e-01)	Mean-P   0.25 (  0.24)	Mean-N   0.15 (  0.16)
+Epoch: [5][ 30/219]	Time  0.397 ( 0.767)	Data  0.001 ( 0.370)	Loss 3.0887e-01 (3.7829e-01)	Mean-P   0.26 (  0.24)	Mean-N   0.17 (  0.16)
+Epoch: [5][ 40/219]	Time  0.402 ( 0.677)	Data  0.001 ( 0.280)	Loss 3.4692e-01 (3.6822e-01)	Mean-P   0.24 (  0.24)	Mean-N   0.17 (  0.16)
+Epoch: [5][ 50/219]	Time  0.398 ( 0.624)	Data  0.002 ( 0.225)	Loss 4.3049e-01 (3.6701e-01)	Mean-P   0.24 (  0.24)	Mean-N   0.17 (  0.16)
+Epoch: [5][ 60/219]	Time  0.393 ( 0.586)	Data  0.001 ( 0.188)	Loss 4.1994e-01 (3.6690e-01)	Mean-P   0.23 (  0.24)	Mean-N   0.17 (  0.16)
+Epoch: [5][ 70/219]	Time  0.404 ( 0.560)	Data  0.001 ( 0.162)	Loss 3.6076e-01 (3.6887e-01)	Mean-P   0.22 (  0.24)	Mean-N   0.15 (  0.16)
+Epoch: [5][ 80/219]	Time  0.406 ( 0.542)	Data  0.002 ( 0.142)	Loss 3.6896e-01 (3.6723e-01)	Mean-P   0.24 (  0.24)	Mean-N   0.15 (  0.16)
+Epoch: [5][ 90/219]	Time  0.402 ( 0.527)	Data  0.001 ( 0.127)	Loss 3.0255e-01 (3.6759e-01)	Mean-P   0.24 (  0.24)	Mean-N   0.16 (  0.16)
+Epoch: [5][100/219]	Time  0.416 ( 0.514)	Data  0.001 ( 0.114)	Loss 2.9831e-01 (3.6719e-01)	Mean-P   0.26 (  0.24)	Mean-N   0.16 (  0.16)
+Epoch: [5][110/219]	Time  0.406 ( 0.505)	Data  0.001 ( 0.104)	Loss 3.9219e-01 (3.6583e-01)	Mean-P   0.26 (  0.24)	Mean-N   0.20 (  0.16)
+Epoch: [5][120/219]	Time  0.410 ( 0.496)	Data  0.002 ( 0.096)	Loss 3.1327e-01 (3.6395e-01)	Mean-P   0.25 (  0.24)	Mean-N   0.17 (  0.16)
+Epoch: [5][130/219]	Time  0.399 ( 0.489)	Data  0.002 ( 0.088)	Loss 3.3022e-01 (3.5961e-01)	Mean-P   0.26 (  0.24)	Mean-N   0.16 (  0.16)
+Epoch: [5][140/219]	Time  0.404 ( 0.483)	Data  0.002 ( 0.082)	Loss 2.8263e-01 (3.5791e-01)	Mean-P   0.26 (  0.24)	Mean-N   0.16 (  0.16)
+Epoch: [5][150/219]	Time  0.412 ( 0.477)	Data  0.001 ( 0.077)	Loss 3.0788e-01 (3.5921e-01)	Mean-P   0.25 (  0.24)	Mean-N   0.17 (  0.16)
+Epoch: [5][160/219]	Time  0.395 ( 0.472)	Data  0.002 ( 0.072)	Loss 3.6279e-01 (3.6150e-01)	Mean-P   0.24 (  0.24)	Mean-N   0.17 (  0.16)
+Epoch: [5][170/219]	Time  0.406 ( 0.468)	Data  0.001 ( 0.068)	Loss 3.1078e-01 (3.6003e-01)	Mean-P   0.27 (  0.24)	Mean-N   0.16 (  0.16)
+Epoch: [5][180/219]	Time  0.400 ( 0.464)	Data  0.001 ( 0.064)	Loss 3.6321e-01 (3.6153e-01)	Mean-P   0.25 (  0.25)	Mean-N   0.18 (  0.17)
+Epoch: [5][190/219]	Time  0.392 ( 0.461)	Data  0.001 ( 0.061)	Loss 2.6417e-01 (3.5982e-01)	Mean-P   0.30 (  0.25)	Mean-N   0.19 (  0.17)
+Epoch: [5][200/219]	Time  0.398 ( 0.458)	Data  0.001 ( 0.058)	Loss 3.2048e-01 (3.5808e-01)	Mean-P   0.28 (  0.25)	Mean-N   0.19 (  0.17)
+Epoch: [5][210/219]	Time  0.404 ( 0.455)	Data  0.001 ( 0.055)	Loss 3.7044e-01 (3.5933e-01)	Mean-P   0.28 (  0.25)	Mean-N   0.20 (  0.17)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.911 (10.911)
+Test_reference: [10/28]	Time  0.331 ( 1.199)
+Test_reference: [20/28]	Time  0.375 ( 0.737)
+Test_query: [ 0/55]	Time 11.281 ( 0.972)
+Test_query: [10/55]	Time  0.054 ( 0.905)
+Test_query: [20/55]	Time  0.054 ( 0.829)
+Test_query: [30/55]	Time  0.054 ( 0.776)
+Test_query: [40/55]	Time  0.053 ( 0.728)
+Test_query: [50/55]	Time  0.463 ( 0.703)
+Percentage-top1:1.1958997722095672, top5:3.644646924829157, top10:7.004555808656036, top1%:10.535307517084282, time:0.2043914794921875
+start epoch:6, date:2026-07-16 03:16:16.355366
+Epoch: [6][  0/219]	Time 11.665 (11.665)	Data 11.307 (11.307)	Loss 3.0616e-01 (3.0616e-01)	Mean-P   0.28 (  0.28)	Mean-N   0.19 (  0.19)
+Epoch: [6][ 10/219]	Time  0.401 ( 1.430)	Data  0.001 ( 1.047)	Loss 2.3814e-01 (2.5496e-01)	Mean-P   0.33 (  0.31)	Mean-N   0.20 (  0.18)
+Epoch: [6][ 20/219]	Time  0.402 ( 0.942)	Data  0.001 ( 0.549)	Loss 3.0829e-01 (2.4580e-01)	Mean-P   0.33 (  0.32)	Mean-N   0.19 (  0.19)
+Epoch: [6][ 30/219]	Time  0.419 ( 0.769)	Data  0.002 ( 0.372)	Loss 2.2932e-01 (2.5204e-01)	Mean-P   0.33 (  0.32)	Mean-N   0.20 (  0.19)
+Epoch: [6][ 40/219]	Time  0.416 ( 0.680)	Data  0.002 ( 0.282)	Loss 2.3209e-01 (2.4016e-01)	Mean-P   0.34 (  0.33)	Mean-N   0.21 (  0.20)
+Epoch: [6][ 50/219]	Time  0.395 ( 0.625)	Data  0.001 ( 0.227)	Loss 3.0575e-01 (2.4055e-01)	Mean-P   0.34 (  0.33)	Mean-N   0.20 (  0.19)
+Epoch: [6][ 60/219]	Time  0.397 ( 0.589)	Data  0.001 ( 0.190)	Loss 2.0166e-01 (2.4360e-01)	Mean-P   0.34 (  0.33)	Mean-N   0.19 (  0.20)
+Epoch: [6][ 70/219]	Time  0.398 ( 0.563)	Data  0.001 ( 0.163)	Loss 2.2665e-01 (2.4516e-01)	Mean-P   0.34 (  0.33)	Mean-N   0.20 (  0.20)
+Epoch: [6][ 80/219]	Time  0.398 ( 0.543)	Data  0.001 ( 0.143)	Loss 1.5997e-01 (2.4475e-01)	Mean-P   0.36 (  0.33)	Mean-N   0.19 (  0.20)
+Epoch: [6][ 90/219]	Time  0.414 ( 0.528)	Data  0.002 ( 0.128)	Loss 1.9341e-01 (2.4814e-01)	Mean-P   0.35 (  0.33)	Mean-N   0.19 (  0.20)
+Epoch: [6][100/219]	Time  0.402 ( 0.515)	Data  0.001 ( 0.115)	Loss 2.2807e-01 (2.4784e-01)	Mean-P   0.34 (  0.33)	Mean-N   0.23 (  0.20)
+Epoch: [6][110/219]	Time  0.390 ( 0.505)	Data  0.001 ( 0.105)	Loss 2.2488e-01 (2.4825e-01)	Mean-P   0.35 (  0.34)	Mean-N   0.23 (  0.21)
+Epoch: [6][120/219]	Time  0.389 ( 0.496)	Data  0.001 ( 0.096)	Loss 3.3283e-01 (2.4943e-01)	Mean-P   0.34 (  0.34)	Mean-N   0.25 (  0.21)
+Epoch: [6][130/219]	Time  0.396 ( 0.489)	Data  0.001 ( 0.089)	Loss 2.4267e-01 (2.4967e-01)	Mean-P   0.34 (  0.34)	Mean-N   0.20 (  0.21)
+Epoch: [6][140/219]	Time  0.406 ( 0.483)	Data  0.001 ( 0.083)	Loss 2.4443e-01 (2.5049e-01)	Mean-P   0.34 (  0.34)	Mean-N   0.22 (  0.21)
+Epoch: [6][150/219]	Time  0.415 ( 0.478)	Data  0.002 ( 0.077)	Loss 2.0697e-01 (2.4888e-01)	Mean-P   0.33 (  0.34)	Mean-N   0.19 (  0.21)
+Epoch: [6][160/219]	Time  0.396 ( 0.473)	Data  0.002 ( 0.073)	Loss 3.0239e-01 (2.4987e-01)	Mean-P   0.29 (  0.33)	Mean-N   0.19 (  0.21)
+Epoch: [6][170/219]	Time  0.408 ( 0.469)	Data  0.001 ( 0.069)	Loss 2.5399e-01 (2.5130e-01)	Mean-P   0.32 (  0.33)	Mean-N   0.22 (  0.21)
+Epoch: [6][180/219]	Time  0.387 ( 0.465)	Data  0.001 ( 0.065)	Loss 2.7356e-01 (2.5074e-01)	Mean-P   0.32 (  0.33)	Mean-N   0.21 (  0.21)
+Epoch: [6][190/219]	Time  0.394 ( 0.462)	Data  0.001 ( 0.062)	Loss 4.0411e-01 (2.5146e-01)	Mean-P   0.32 (  0.33)	Mean-N   0.23 (  0.21)
+Epoch: [6][200/219]	Time  0.394 ( 0.459)	Data  0.001 ( 0.059)	Loss 2.5703e-01 (2.5250e-01)	Mean-P   0.33 (  0.33)	Mean-N   0.22 (  0.21)
+Epoch: [6][210/219]	Time  0.393 ( 0.456)	Data  0.001 ( 0.056)	Loss 1.4464e-01 (2.5124e-01)	Mean-P   0.37 (  0.33)	Mean-N   0.19 (  0.21)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.524 (10.524)
+Test_reference: [10/28]	Time  0.359 ( 1.162)
+Test_reference: [20/28]	Time  0.382 ( 0.721)
+Test_query: [ 0/55]	Time 11.635 ( 0.973)
+Test_query: [10/55]	Time  0.054 ( 0.906)
+Test_query: [20/55]	Time  0.054 ( 0.826)
+Test_query: [30/55]	Time  0.054 ( 0.773)
+Test_query: [40/55]	Time  0.054 ( 0.725)
+Test_query: [50/55]	Time  0.110 ( 0.696)
+Percentage-top1:1.082004555808656, top5:4.783599088838269, top10:8.143507972665148, top1%:12.699316628701595, time:0.22120952606201172
+start epoch:7, date:2026-07-16 03:18:57.189708
+Epoch: [7][  0/219]	Time 11.633 (11.633)	Data 11.275 (11.275)	Loss 1.9240e-01 (1.9240e-01)	Mean-P   0.35 (  0.35)	Mean-N   0.22 (  0.22)
+Epoch: [7][ 10/219]	Time  0.401 ( 1.423)	Data  0.001 ( 1.030)	Loss 1.0708e-01 (1.6866e-01)	Mean-P   0.41 (  0.37)	Mean-N   0.17 (  0.21)
+Epoch: [7][ 20/219]	Time  0.405 ( 0.936)	Data  0.001 ( 0.540)	Loss 8.9501e-02 (1.4767e-01)	Mean-P   0.42 (  0.39)	Mean-N   0.18 (  0.20)
+Epoch: [7][ 30/219]	Time  0.409 ( 0.763)	Data  0.001 ( 0.366)	Loss 1.0332e-01 (1.4146e-01)	Mean-P   0.41 (  0.39)	Mean-N   0.18 (  0.19)
+Epoch: [7][ 40/219]	Time  0.404 ( 0.675)	Data  0.002 ( 0.277)	Loss 1.2620e-01 (1.4852e-01)	Mean-P   0.40 (  0.39)	Mean-N   0.23 (  0.20)
+Epoch: [7][ 50/219]	Time  0.403 ( 0.622)	Data  0.001 ( 0.223)	Loss 1.4781e-01 (1.4831e-01)	Mean-P   0.43 (  0.40)	Mean-N   0.19 (  0.20)
+Epoch: [7][ 60/219]	Time  0.390 ( 0.585)	Data  0.001 ( 0.187)	Loss 9.6166e-02 (1.4274e-01)	Mean-P   0.43 (  0.40)	Mean-N   0.18 (  0.20)
+Epoch: [7][ 70/219]	Time  0.405 ( 0.560)	Data  0.001 ( 0.161)	Loss 1.6138e-01 (1.4122e-01)	Mean-P   0.41 (  0.40)	Mean-N   0.19 (  0.20)
+Epoch: [7][ 80/219]	Time  0.386 ( 0.540)	Data  0.001 ( 0.141)	Loss 1.2323e-01 (1.4258e-01)	Mean-P   0.42 (  0.40)	Mean-N   0.22 (  0.20)
+Epoch: [7][ 90/219]	Time  0.406 ( 0.524)	Data  0.001 ( 0.126)	Loss 1.0202e-01 (1.4015e-01)	Mean-P   0.45 (  0.40)	Mean-N   0.19 (  0.20)
+Epoch: [7][100/219]	Time  0.402 ( 0.512)	Data  0.001 ( 0.113)	Loss 1.6657e-01 (1.4247e-01)	Mean-P   0.39 (  0.40)	Mean-N   0.24 (  0.20)
+Epoch: [7][110/219]	Time  0.388 ( 0.502)	Data  0.001 ( 0.103)	Loss 1.3431e-01 (1.4304e-01)	Mean-P   0.41 (  0.40)	Mean-N   0.24 (  0.21)
+Epoch: [7][120/219]	Time  0.410 ( 0.494)	Data  0.001 ( 0.095)	Loss 1.6631e-01 (1.4149e-01)	Mean-P   0.40 (  0.41)	Mean-N   0.20 (  0.21)
+Epoch: [7][130/219]	Time  0.407 ( 0.487)	Data  0.001 ( 0.088)	Loss 1.2616e-01 (1.4277e-01)	Mean-P   0.42 (  0.41)	Mean-N   0.20 (  0.21)
+Epoch: [7][140/219]	Time  0.413 ( 0.481)	Data  0.001 ( 0.082)	Loss 1.2280e-01 (1.4402e-01)	Mean-P   0.40 (  0.41)	Mean-N   0.21 (  0.21)
+Epoch: [7][150/219]	Time  0.407 ( 0.476)	Data  0.001 ( 0.076)	Loss 1.4678e-01 (1.4386e-01)	Mean-P   0.41 (  0.41)	Mean-N   0.20 (  0.21)
+Epoch: [7][160/219]	Time  0.405 ( 0.471)	Data  0.002 ( 0.072)	Loss 1.4727e-01 (1.4329e-01)	Mean-P   0.45 (  0.41)	Mean-N   0.22 (  0.21)
+Epoch: [7][170/219]	Time  0.401 ( 0.467)	Data  0.002 ( 0.067)	Loss 1.5163e-01 (1.4256e-01)	Mean-P   0.44 (  0.41)	Mean-N   0.22 (  0.21)
+Epoch: [7][180/219]	Time  0.423 ( 0.464)	Data  0.001 ( 0.064)	Loss 1.7880e-01 (1.4332e-01)	Mean-P   0.40 (  0.41)	Mean-N   0.19 (  0.21)
+Epoch: [7][190/219]	Time  0.409 ( 0.460)	Data  0.001 ( 0.061)	Loss 2.0980e-01 (1.4394e-01)	Mean-P   0.41 (  0.41)	Mean-N   0.26 (  0.21)
+Epoch: [7][200/219]	Time  0.730 ( 0.459)	Data  0.382 ( 0.059)	Loss 1.1071e-01 (1.4453e-01)	Mean-P   0.45 (  0.41)	Mean-N   0.21 (  0.21)
+Epoch: [7][210/219]	Time  0.406 ( 0.457)	Data  0.001 ( 0.057)	Loss 1.8992e-01 (1.4551e-01)	Mean-P   0.42 (  0.41)	Mean-N   0.27 (  0.21)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.002 (11.002)
+Test_reference: [10/28]	Time  0.291 ( 1.204)
+Test_reference: [20/28]	Time  0.198 ( 0.736)
+Test_query: [ 0/55]	Time 11.358 ( 0.974)
+Test_query: [10/55]	Time  0.054 ( 0.910)
+Test_query: [20/55]	Time  0.054 ( 0.834)
+Test_query: [30/55]	Time  0.054 ( 0.775)
+Test_query: [40/55]	Time  0.053 ( 0.721)
+Test_query: [50/55]	Time  0.267 ( 0.696)
+Percentage-top1:1.3097949886104785, top5:4.89749430523918, top10:7.687927107061504, top1%:12.24373576309795, time:0.1864619255065918
+start epoch:8, date:2026-07-16 03:21:38.367542
+Epoch: [8][  0/219]	Time 11.859 (11.859)	Data 11.502 (11.502)	Loss 1.2394e-01 (1.2394e-01)	Mean-P   0.44 (  0.44)	Mean-N   0.24 (  0.24)
+Epoch: [8][ 10/219]	Time  0.413 ( 1.444)	Data  0.002 ( 1.047)	Loss 3.1337e-02 (9.0659e-02)	Mean-P   0.49 (  0.46)	Mean-N   0.15 (  0.22)
+Epoch: [8][ 20/219]	Time  0.395 ( 0.945)	Data  0.001 ( 0.549)	Loss 7.6294e-02 (8.1496e-02)	Mean-P   0.47 (  0.47)	Mean-N   0.20 (  0.20)
+Epoch: [8][ 30/219]	Time  0.404 ( 0.771)	Data  0.001 ( 0.372)	Loss 1.0680e-01 (7.7290e-02)	Mean-P   0.47 (  0.47)	Mean-N   0.21 (  0.19)
+Epoch: [8][ 40/219]	Time  0.412 ( 0.682)	Data  0.001 ( 0.282)	Loss 5.8312e-02 (7.2914e-02)	Mean-P   0.50 (  0.48)	Mean-N   0.19 (  0.19)
+Epoch: [8][ 50/219]	Time  0.392 ( 0.627)	Data  0.001 ( 0.227)	Loss 6.9854e-02 (7.2027e-02)	Mean-P   0.50 (  0.48)	Mean-N   0.21 (  0.19)
+Epoch: [8][ 60/219]	Time  0.416 ( 0.591)	Data  0.001 ( 0.190)	Loss 8.4487e-02 (7.0636e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.22 (  0.19)
+Epoch: [8][ 70/219]	Time  0.390 ( 0.564)	Data  0.001 ( 0.163)	Loss 1.1329e-01 (7.2391e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.24 (  0.19)
+Epoch: [8][ 80/219]	Time  0.396 ( 0.544)	Data  0.002 ( 0.144)	Loss 8.0205e-02 (7.2767e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.18 (  0.19)
+Epoch: [8][ 90/219]	Time  0.383 ( 0.529)	Data  0.002 ( 0.129)	Loss 7.1592e-02 (7.2286e-02)	Mean-P   0.49 (  0.48)	Mean-N   0.21 (  0.19)
+Epoch: [8][100/219]	Time  0.409 ( 0.516)	Data  0.002 ( 0.116)	Loss 5.6572e-02 (7.2101e-02)	Mean-P   0.49 (  0.48)	Mean-N   0.20 (  0.19)
+Epoch: [8][110/219]	Time  0.401 ( 0.506)	Data  0.001 ( 0.106)	Loss 1.0473e-01 (7.2790e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.22 (  0.20)
+Epoch: [8][120/219]	Time  0.406 ( 0.497)	Data  0.001 ( 0.097)	Loss 8.1169e-02 (7.2744e-02)	Mean-P   0.49 (  0.48)	Mean-N   0.24 (  0.20)
+Epoch: [8][130/219]	Time  0.416 ( 0.490)	Data  0.002 ( 0.090)	Loss 4.9573e-02 (7.3877e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.20 (  0.20)
+Epoch: [8][140/219]	Time  0.407 ( 0.484)	Data  0.001 ( 0.084)	Loss 9.6856e-02 (7.4277e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.19 (  0.20)
+Epoch: [8][150/219]	Time  0.404 ( 0.479)	Data  0.001 ( 0.078)	Loss 8.1697e-02 (7.5330e-02)	Mean-P   0.47 (  0.48)	Mean-N   0.21 (  0.20)
+Epoch: [8][160/219]	Time  0.401 ( 0.474)	Data  0.001 ( 0.073)	Loss 9.3013e-02 (7.6103e-02)	Mean-P   0.47 (  0.48)	Mean-N   0.21 (  0.20)
+Epoch: [8][170/219]	Time  0.396 ( 0.470)	Data  0.003 ( 0.069)	Loss 7.9452e-02 (7.6358e-02)	Mean-P   0.47 (  0.48)	Mean-N   0.18 (  0.20)
+Epoch: [8][180/219]	Time  0.400 ( 0.466)	Data  0.001 ( 0.065)	Loss 6.8301e-02 (7.6117e-02)	Mean-P   0.47 (  0.48)	Mean-N   0.18 (  0.20)
+Epoch: [8][190/219]	Time  0.429 ( 0.463)	Data  0.001 ( 0.062)	Loss 1.0036e-01 (7.6163e-02)	Mean-P   0.45 (  0.48)	Mean-N   0.23 (  0.20)
+Epoch: [8][200/219]	Time  0.402 ( 0.460)	Data  0.001 ( 0.059)	Loss 7.4164e-02 (7.5990e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.20 (  0.20)
+Epoch: [8][210/219]	Time  0.396 ( 0.457)	Data  0.002 ( 0.056)	Loss 1.0413e-01 (7.6402e-02)	Mean-P   0.48 (  0.48)	Mean-N   0.24 (  0.20)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.814 (10.814)
+Test_reference: [10/28]	Time  0.308 ( 1.182)
+Test_reference: [20/28]	Time  0.375 ( 0.731)
+Test_query: [ 0/55]	Time 11.381 ( 0.974)
+Test_query: [10/55]	Time  0.054 ( 0.911)
+Test_query: [20/55]	Time  0.054 ( 0.833)
+Test_query: [30/55]	Time  0.054 ( 0.777)
+Test_query: [40/55]	Time  0.054 ( 0.728)
+Test_query: [50/55]	Time  0.580 ( 0.705)
+Percentage-top1:1.5945330296127564, top5:5.922551252847381, top10:10.535307517084282, top1%:15.432801822323464, time:0.2407217025756836
+start epoch:9, date:2026-07-16 03:24:20.109745
+Epoch: [9][  0/219]	Time 11.653 (11.653)	Data 11.303 (11.303)	Loss 6.3779e-02 (6.3779e-02)	Mean-P   0.50 (  0.50)	Mean-N   0.20 (  0.20)
+Epoch: [9][ 10/219]	Time  0.395 ( 1.425)	Data  0.001 ( 1.029)	Loss 4.0898e-02 (4.5084e-02)	Mean-P   0.54 (  0.52)	Mean-N   0.20 (  0.19)
+Epoch: [9][ 20/219]	Time  0.397 ( 0.938)	Data  0.001 ( 0.540)	Loss 3.7910e-02 (4.4461e-02)	Mean-P   0.54 (  0.52)	Mean-N   0.17 (  0.19)
+Epoch: [9][ 30/219]	Time  0.410 ( 0.766)	Data  0.001 ( 0.366)	Loss 5.7550e-02 (4.4888e-02)	Mean-P   0.53 (  0.53)	Mean-N   0.19 (  0.18)
+Epoch: [9][ 40/219]	Time  0.390 ( 0.676)	Data  0.037 ( 0.278)	Loss 2.6297e-02 (4.3899e-02)	Mean-P   0.54 (  0.53)	Mean-N   0.18 (  0.18)
+Epoch: [9][ 50/219]	Time  0.397 ( 0.623)	Data  0.002 ( 0.224)	Loss 5.7077e-02 (4.3069e-02)	Mean-P   0.51 (  0.53)	Mean-N   0.18 (  0.18)
+Epoch: [9][ 60/219]	Time  0.391 ( 0.587)	Data  0.001 ( 0.187)	Loss 5.1043e-02 (4.3534e-02)	Mean-P   0.53 (  0.53)	Mean-N   0.22 (  0.18)
+Epoch: [9][ 70/219]	Time  0.399 ( 0.561)	Data  0.001 ( 0.161)	Loss 4.9450e-02 (4.2992e-02)	Mean-P   0.53 (  0.53)	Mean-N   0.18 (  0.18)
+Epoch: [9][ 80/219]	Time  0.404 ( 0.541)	Data  0.002 ( 0.141)	Loss 3.3120e-02 (4.2221e-02)	Mean-P   0.54 (  0.53)	Mean-N   0.15 (  0.18)
+Epoch: [9][ 90/219]	Time  0.394 ( 0.526)	Data  0.001 ( 0.126)	Loss 4.4010e-02 (4.1791e-02)	Mean-P   0.53 (  0.53)	Mean-N   0.21 (  0.18)
+Epoch: [9][100/219]	Time  0.384 ( 0.513)	Data  0.001 ( 0.114)	Loss 2.4998e-02 (4.0912e-02)	Mean-P   0.56 (  0.53)	Mean-N   0.15 (  0.18)
+Epoch: [9][110/219]	Time  0.410 ( 0.503)	Data  0.001 ( 0.104)	Loss 4.9313e-02 (4.0776e-02)	Mean-P   0.55 (  0.53)	Mean-N   0.24 (  0.18)
+Epoch: [9][120/219]	Time  0.407 ( 0.494)	Data  0.001 ( 0.095)	Loss 4.4415e-02 (4.0702e-02)	Mean-P   0.55 (  0.54)	Mean-N   0.20 (  0.18)
+Epoch: [9][130/219]	Time  0.406 ( 0.488)	Data  0.001 ( 0.088)	Loss 3.6893e-02 (4.0628e-02)	Mean-P   0.56 (  0.54)	Mean-N   0.21 (  0.18)
+Epoch: [9][140/219]	Time  0.428 ( 0.482)	Data  0.001 ( 0.082)	Loss 6.7697e-02 (4.0828e-02)	Mean-P   0.53 (  0.54)	Mean-N   0.17 (  0.18)
+Epoch: [9][150/219]	Time  0.394 ( 0.476)	Data  0.001 ( 0.077)	Loss 2.9594e-02 (4.0970e-02)	Mean-P   0.54 (  0.54)	Mean-N   0.20 (  0.18)
+Epoch: [9][160/219]	Time  0.392 ( 0.472)	Data  0.001 ( 0.072)	Loss 6.7183e-02 (4.1266e-02)	Mean-P   0.52 (  0.54)	Mean-N   0.17 (  0.18)
+Epoch: [9][170/219]	Time  0.399 ( 0.468)	Data  0.001 ( 0.068)	Loss 5.3677e-02 (4.1495e-02)	Mean-P   0.54 (  0.54)	Mean-N   0.22 (  0.18)
+Epoch: [9][180/219]	Time  0.398 ( 0.465)	Data  0.001 ( 0.064)	Loss 5.2888e-02 (4.1678e-02)	Mean-P   0.54 (  0.54)	Mean-N   0.20 (  0.18)
+Epoch: [9][190/219]	Time  0.405 ( 0.461)	Data  0.001 ( 0.061)	Loss 2.1643e-02 (4.2034e-02)	Mean-P   0.57 (  0.54)	Mean-N   0.18 (  0.18)
+Epoch: [9][200/219]	Time  0.406 ( 0.459)	Data  0.001 ( 0.058)	Loss 3.3403e-02 (4.2405e-02)	Mean-P   0.55 (  0.54)	Mean-N   0.21 (  0.18)
+Epoch: [9][210/219]	Time  0.403 ( 0.456)	Data  0.001 ( 0.055)	Loss 6.6422e-02 (4.2520e-02)	Mean-P   0.54 (  0.54)	Mean-N   0.19 (  0.18)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.227 (11.227)
+Test_reference: [10/28]	Time  0.339 ( 1.227)
+Test_reference: [20/28]	Time  0.324 ( 0.742)
+Test_query: [ 0/55]	Time 11.371 ( 0.976)
+Test_query: [10/55]	Time  0.054 ( 0.908)
+Test_query: [20/55]	Time  0.054 ( 0.830)
+Test_query: [30/55]	Time  0.054 ( 0.779)
+Test_query: [40/55]	Time  0.054 ( 0.728)
+Test_query: [50/55]	Time  0.330 ( 0.699)
+Percentage-top1:1.8223234624145785, top5:6.662870159453303, top10:10.876993166287017, top1%:16.173120728929387, time:0.20602154731750488
+start epoch:10, date:2026-07-16 03:27:01.327547
+Epoch: [10][  0/219]	Time 11.386 (11.386)	Data 10.942 (10.942)	Loss 3.8790e-02 (3.8790e-02)	Mean-P   0.56 (  0.56)	Mean-N   0.22 (  0.22)
+Epoch: [10][ 10/219]	Time  0.398 ( 1.414)	Data  0.001 ( 1.011)	Loss 4.1894e-02 (3.1669e-02)	Mean-P   0.57 (  0.56)	Mean-N   0.19 (  0.19)
+Epoch: [10][ 20/219]	Time  0.407 ( 0.933)	Data  0.002 ( 0.530)	Loss 2.0894e-02 (3.0293e-02)	Mean-P   0.59 (  0.57)	Mean-N   0.16 (  0.19)
+Epoch: [10][ 30/219]	Time  0.398 ( 0.762)	Data  0.001 ( 0.360)	Loss 2.9340e-02 (2.9547e-02)	Mean-P   0.58 (  0.57)	Mean-N   0.12 (  0.18)
+Epoch: [10][ 40/219]	Time  0.393 ( 0.673)	Data  0.001 ( 0.272)	Loss 2.1608e-02 (2.8989e-02)	Mean-P   0.58 (  0.58)	Mean-N   0.19 (  0.18)
+Epoch: [10][ 50/219]	Time  0.402 ( 0.621)	Data  0.001 ( 0.219)	Loss 1.6901e-02 (2.7121e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.17 (  0.18)
+Epoch: [10][ 60/219]	Time  0.399 ( 0.585)	Data  0.002 ( 0.183)	Loss 2.4802e-02 (2.7120e-02)	Mean-P   0.61 (  0.58)	Mean-N   0.15 (  0.17)
+Epoch: [10][ 70/219]	Time  0.392 ( 0.559)	Data  0.001 ( 0.158)	Loss 3.5315e-02 (2.7591e-02)	Mean-P   0.58 (  0.58)	Mean-N   0.22 (  0.17)
+Epoch: [10][ 80/219]	Time  0.394 ( 0.540)	Data  0.001 ( 0.138)	Loss 2.3973e-02 (2.7976e-02)	Mean-P   0.60 (  0.58)	Mean-N   0.20 (  0.17)
+Epoch: [10][ 90/219]	Time  0.421 ( 0.524)	Data  0.001 ( 0.123)	Loss 1.6429e-02 (2.7808e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.13 (  0.17)
+Epoch: [10][100/219]	Time  0.399 ( 0.513)	Data  0.002 ( 0.111)	Loss 1.9568e-02 (2.7678e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.17 (  0.17)
+Epoch: [10][110/219]	Time  0.393 ( 0.502)	Data  0.001 ( 0.101)	Loss 2.0408e-02 (2.7048e-02)	Mean-P   0.57 (  0.58)	Mean-N   0.17 (  0.17)
+Epoch: [10][120/219]	Time  0.397 ( 0.494)	Data  0.001 ( 0.093)	Loss 3.5088e-02 (2.7192e-02)	Mean-P   0.60 (  0.58)	Mean-N   0.22 (  0.17)
+Epoch: [10][130/219]	Time  0.410 ( 0.487)	Data  0.001 ( 0.087)	Loss 2.5274e-02 (2.6983e-02)	Mean-P   0.60 (  0.58)	Mean-N   0.16 (  0.17)
+Epoch: [10][140/219]	Time  0.402 ( 0.481)	Data  0.001 ( 0.081)	Loss 2.7841e-02 (2.6774e-02)	Mean-P   0.58 (  0.58)	Mean-N   0.16 (  0.17)
+Epoch: [10][150/219]	Time  0.395 ( 0.476)	Data  0.001 ( 0.075)	Loss 3.9457e-02 (2.6888e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.18 (  0.17)
+Epoch: [10][160/219]	Time  0.398 ( 0.471)	Data  0.001 ( 0.071)	Loss 2.2398e-02 (2.7051e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.14 (  0.17)
+Epoch: [10][170/219]	Time  0.416 ( 0.467)	Data  0.001 ( 0.067)	Loss 3.0371e-02 (2.7055e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.24 (  0.17)
+Epoch: [10][180/219]	Time  0.390 ( 0.464)	Data  0.001 ( 0.063)	Loss 1.9432e-02 (2.6958e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.16 (  0.17)
+Epoch: [10][190/219]	Time  0.402 ( 0.460)	Data  0.001 ( 0.060)	Loss 1.4061e-02 (2.6954e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.14 (  0.17)
+Epoch: [10][200/219]	Time  0.397 ( 0.457)	Data  0.001 ( 0.057)	Loss 1.8150e-02 (2.6944e-02)	Mean-P   0.59 (  0.58)	Mean-N   0.15 (  0.17)
+Epoch: [10][210/219]	Time  0.399 ( 0.455)	Data  0.001 ( 0.054)	Loss 2.8417e-02 (2.6833e-02)	Mean-P   0.57 (  0.58)	Mean-N   0.22 (  0.17)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.998 (10.998)
+Test_reference: [10/28]	Time  0.323 ( 1.204)
+Test_reference: [20/28]	Time  0.369 ( 0.738)
+Test_query: [ 0/55]	Time 11.299 ( 0.971)
+Test_query: [10/55]	Time  0.055 ( 0.904)
+Test_query: [20/55]	Time  0.054 ( 0.828)
+Test_query: [30/55]	Time  0.054 ( 0.773)
+Test_query: [40/55]	Time  0.063 ( 0.722)
+Test_query: [50/55]	Time  0.764 ( 0.701)
+Percentage-top1:1.9362186788154898, top5:7.915717539863326, top10:13.211845102505695, top1%:17.425968109339408, time:0.21301817893981934
+start epoch:11, date:2026-07-16 03:29:42.384232
+Epoch: [11][  0/219]	Time 11.300 (11.300)	Data 10.952 (10.952)	Loss 1.0606e-02 (1.0606e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.16 (  0.16)
+Epoch: [11][ 10/219]	Time  0.389 ( 1.403)	Data  0.001 ( 0.997)	Loss 2.4539e-02 (2.1018e-02)	Mean-P   0.61 (  0.61)	Mean-N   0.15 (  0.16)
+Epoch: [11][ 20/219]	Time  0.422 ( 0.929)	Data  0.001 ( 0.523)	Loss 1.2835e-02 (1.9570e-02)	Mean-P   0.62 (  0.61)	Mean-N   0.15 (  0.16)
+Epoch: [11][ 30/219]	Time  0.401 ( 0.758)	Data  0.001 ( 0.355)	Loss 2.0157e-02 (1.8172e-02)	Mean-P   0.61 (  0.61)	Mean-N   0.14 (  0.16)
+Epoch: [11][ 40/219]	Time  0.386 ( 0.673)	Data  0.002 ( 0.271)	Loss 7.7444e-03 (1.7869e-02)	Mean-P   0.62 (  0.61)	Mean-N   0.17 (  0.16)
+Epoch: [11][ 50/219]	Time  0.408 ( 0.620)	Data  0.001 ( 0.218)	Loss 1.5732e-02 (1.8020e-02)	Mean-P   0.62 (  0.61)	Mean-N   0.16 (  0.16)
+Epoch: [11][ 60/219]	Time  0.399 ( 0.585)	Data  0.001 ( 0.183)	Loss 2.9688e-02 (1.8264e-02)	Mean-P   0.61 (  0.61)	Mean-N   0.15 (  0.16)
+Epoch: [11][ 70/219]	Time  0.396 ( 0.559)	Data  0.001 ( 0.157)	Loss 2.4995e-02 (1.7663e-02)	Mean-P   0.63 (  0.61)	Mean-N   0.16 (  0.16)
+Epoch: [11][ 80/219]	Time  0.408 ( 0.540)	Data  0.002 ( 0.138)	Loss 1.6855e-02 (1.7510e-02)	Mean-P   0.63 (  0.62)	Mean-N   0.16 (  0.16)
+Epoch: [11][ 90/219]	Time  0.397 ( 0.525)	Data  0.002 ( 0.123)	Loss 9.7496e-03 (1.7818e-02)	Mean-P   0.63 (  0.62)	Mean-N   0.16 (  0.16)
+Epoch: [11][100/219]	Time  0.401 ( 0.512)	Data  0.001 ( 0.111)	Loss 1.1770e-02 (1.7351e-02)	Mean-P   0.63 (  0.62)	Mean-N   0.15 (  0.16)
+Epoch: [11][110/219]	Time  0.391 ( 0.502)	Data  0.001 ( 0.101)	Loss 1.3710e-02 (1.7792e-02)	Mean-P   0.63 (  0.62)	Mean-N   0.16 (  0.16)
+Epoch: [11][120/219]	Time  0.392 ( 0.494)	Data  0.001 ( 0.093)	Loss 1.9358e-02 (1.8053e-02)	Mean-P   0.62 (  0.62)	Mean-N   0.10 (  0.15)
+Epoch: [11][130/219]	Time  0.406 ( 0.487)	Data  0.001 ( 0.086)	Loss 3.7303e-02 (1.8097e-02)	Mean-P   0.62 (  0.62)	Mean-N   0.18 (  0.15)
+Epoch: [11][140/219]	Time  0.409 ( 0.481)	Data  0.001 ( 0.080)	Loss 2.4718e-02 (1.8281e-02)	Mean-P   0.63 (  0.62)	Mean-N   0.14 (  0.15)
+Epoch: [11][150/219]	Time  0.405 ( 0.476)	Data  0.001 ( 0.075)	Loss 2.1226e-02 (1.8174e-02)	Mean-P   0.60 (  0.62)	Mean-N   0.13 (  0.15)
+Epoch: [11][160/219]	Time  0.422 ( 0.471)	Data  0.002 ( 0.070)	Loss 1.9809e-02 (1.8365e-02)	Mean-P   0.63 (  0.62)	Mean-N   0.16 (  0.15)
+Epoch: [11][170/219]	Time  0.410 ( 0.467)	Data  0.001 ( 0.066)	Loss 1.9792e-02 (1.8300e-02)	Mean-P   0.62 (  0.62)	Mean-N   0.16 (  0.15)
+Epoch: [11][180/219]	Time  0.394 ( 0.464)	Data  0.001 ( 0.062)	Loss 2.3776e-02 (1.8139e-02)	Mean-P   0.62 (  0.62)	Mean-N   0.18 (  0.15)
+Epoch: [11][190/219]	Time  0.408 ( 0.461)	Data  0.001 ( 0.059)	Loss 1.1867e-02 (1.8161e-02)	Mean-P   0.62 (  0.62)	Mean-N   0.11 (  0.15)
+Epoch: [11][200/219]	Time  0.405 ( 0.457)	Data  0.001 ( 0.056)	Loss 2.8361e-02 (1.8168e-02)	Mean-P   0.61 (  0.62)	Mean-N   0.11 (  0.15)
+Epoch: [11][210/219]	Time  0.397 ( 0.455)	Data  0.001 ( 0.054)	Loss 1.3407e-02 (1.8217e-02)	Mean-P   0.62 (  0.62)	Mean-N   0.14 (  0.15)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.869 (10.869)
+Test_reference: [10/28]	Time  0.412 ( 1.203)
+Test_reference: [20/28]	Time  0.310 ( 0.737)
+Test_query: [ 0/55]	Time 11.447 ( 0.977)
+Test_query: [10/55]	Time  0.054 ( 0.922)
+Test_query: [20/55]	Time  0.054 ( 0.847)
+Test_query: [30/55]	Time  0.054 ( 0.795)
+Test_query: [40/55]	Time  0.055 ( 0.742)
+Test_query: [50/55]	Time  0.700 ( 0.719)
+Percentage-top1:2.164009111617312, top5:7.858769931662871, top10:13.268792710706151, top1%:19.191343963553532, time:0.1885204315185547
+start epoch:12, date:2026-07-16 03:32:24.832401
+Epoch: [12][  0/219]	Time 11.617 (11.617)	Data 11.257 (11.257)	Loss 9.9877e-03 (9.9877e-03)	Mean-P   0.63 (  0.63)	Mean-N   0.13 (  0.13)
+Epoch: [12][ 10/219]	Time  0.400 ( 1.422)	Data  0.001 ( 1.026)	Loss 8.5910e-03 (1.5240e-02)	Mean-P   0.62 (  0.63)	Mean-N   0.16 (  0.15)
+Epoch: [12][ 20/219]	Time  0.394 ( 0.935)	Data  0.001 ( 0.538)	Loss 7.4726e-03 (1.4182e-02)	Mean-P   0.65 (  0.63)	Mean-N   0.17 (  0.15)
+Epoch: [12][ 30/219]	Time  0.395 ( 0.763)	Data  0.002 ( 0.365)	Loss 6.9679e-03 (1.3419e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.15 (  0.14)
+Epoch: [12][ 40/219]	Time  0.397 ( 0.675)	Data  0.001 ( 0.276)	Loss 1.1143e-02 (1.3061e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.09 (  0.14)
+Epoch: [12][ 50/219]	Time  0.401 ( 0.621)	Data  0.001 ( 0.222)	Loss 1.5890e-02 (1.3274e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.10 (  0.14)
+Epoch: [12][ 60/219]	Time  0.403 ( 0.585)	Data  0.001 ( 0.186)	Loss 2.5377e-02 (1.2934e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.14 (  0.14)
+Epoch: [12][ 70/219]	Time  0.401 ( 0.559)	Data  0.001 ( 0.160)	Loss 8.5219e-03 (1.3141e-02)	Mean-P   0.66 (  0.64)	Mean-N   0.11 (  0.14)
+Epoch: [12][ 80/219]	Time  0.399 ( 0.539)	Data  0.001 ( 0.141)	Loss 6.1693e-03 (1.3005e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.14 (  0.14)
+Epoch: [12][ 90/219]	Time  0.420 ( 0.524)	Data  0.001 ( 0.125)	Loss 6.7481e-03 (1.2771e-02)	Mean-P   0.65 (  0.64)	Mean-N   0.14 (  0.14)
+Epoch: [12][100/219]	Time  0.395 ( 0.513)	Data  0.001 ( 0.113)	Loss 9.0998e-03 (1.2747e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.14 (  0.14)
+Epoch: [12][110/219]	Time  0.405 ( 0.503)	Data  0.001 ( 0.103)	Loss 1.2495e-02 (1.2718e-02)	Mean-P   0.65 (  0.64)	Mean-N   0.10 (  0.13)
+Epoch: [12][120/219]	Time  0.406 ( 0.495)	Data  0.001 ( 0.095)	Loss 2.0661e-02 (1.2778e-02)	Mean-P   0.63 (  0.64)	Mean-N   0.16 (  0.13)
+Epoch: [12][130/219]	Time  0.398 ( 0.488)	Data  0.001 ( 0.087)	Loss 7.9755e-03 (1.2601e-02)	Mean-P   0.67 (  0.64)	Mean-N   0.14 (  0.13)
+Epoch: [12][140/219]	Time  0.404 ( 0.481)	Data  0.001 ( 0.081)	Loss 1.4916e-02 (1.2359e-02)	Mean-P   0.63 (  0.64)	Mean-N   0.12 (  0.13)
+Epoch: [12][150/219]	Time  0.420 ( 0.476)	Data  0.001 ( 0.076)	Loss 1.4302e-02 (1.2529e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.08 (  0.13)
+Epoch: [12][160/219]	Time  0.400 ( 0.472)	Data  0.001 ( 0.071)	Loss 1.7322e-02 (1.2623e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.14 (  0.13)
+Epoch: [12][170/219]	Time  0.398 ( 0.467)	Data  0.001 ( 0.067)	Loss 5.4348e-03 (1.2607e-02)	Mean-P   0.65 (  0.64)	Mean-N   0.11 (  0.13)
+Epoch: [12][180/219]	Time  0.398 ( 0.464)	Data  0.001 ( 0.064)	Loss 1.1168e-02 (1.2757e-02)	Mean-P   0.65 (  0.64)	Mean-N   0.16 (  0.13)
+Epoch: [12][190/219]	Time  0.411 ( 0.461)	Data  0.001 ( 0.060)	Loss 1.4046e-02 (1.2817e-02)	Mean-P   0.65 (  0.64)	Mean-N   0.15 (  0.13)
+Epoch: [12][200/219]	Time  0.407 ( 0.458)	Data  0.001 ( 0.057)	Loss 1.7475e-02 (1.2693e-02)	Mean-P   0.65 (  0.64)	Mean-N   0.11 (  0.13)
+Epoch: [12][210/219]	Time  0.397 ( 0.455)	Data  0.001 ( 0.055)	Loss 1.1264e-02 (1.2724e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.16 (  0.13)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.697 (10.697)
+Test_reference: [10/28]	Time  0.303 ( 1.178)
+Test_reference: [20/28]	Time  0.406 ( 0.725)
+Test_query: [ 0/55]	Time 11.363 ( 0.966)
+Test_query: [10/55]	Time  0.054 ( 0.904)
+Test_query: [20/55]	Time  0.054 ( 0.828)
+Test_query: [30/55]	Time  0.054 ( 0.776)
+Test_query: [40/55]	Time  0.054 ( 0.725)
+Test_query: [50/55]	Time  0.411 ( 0.701)
+Percentage-top1:2.164009111617312, top5:8.257403189066059, top10:13.268792710706151, top1%:18.96355353075171, time:0.19159197807312012
+start epoch:13, date:2026-07-16 03:35:05.670993
+Epoch: [13][  0/219]	Time 11.521 (11.521)	Data 11.162 (11.162)	Loss 1.3644e-02 (1.3644e-02)	Mean-P   0.64 (  0.64)	Mean-N   0.14 (  0.14)
+Epoch: [13][ 10/219]	Time  0.395 ( 1.433)	Data  0.001 ( 1.043)	Loss 2.9524e-03 (8.9999e-03)	Mean-P   0.67 (  0.66)	Mean-N   0.10 (  0.12)
+Epoch: [13][ 20/219]	Time  0.405 ( 0.942)	Data  0.002 ( 0.547)	Loss 1.1695e-02 (7.6817e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.08 (  0.12)
+Epoch: [13][ 30/219]	Time  0.392 ( 0.769)	Data  0.001 ( 0.371)	Loss 6.9037e-03 (8.1159e-03)	Mean-P   0.67 (  0.66)	Mean-N   0.11 (  0.12)
+Epoch: [13][ 40/219]	Time  0.398 ( 0.679)	Data  0.001 ( 0.281)	Loss 1.5595e-02 (8.8434e-03)	Mean-P   0.65 (  0.66)	Mean-N   0.14 (  0.12)
+Epoch: [13][ 50/219]	Time  0.403 ( 0.625)	Data  0.001 ( 0.226)	Loss 1.7932e-02 (9.3500e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.12 (  0.12)
+Epoch: [13][ 60/219]	Time  0.412 ( 0.589)	Data  0.001 ( 0.189)	Loss 1.0236e-02 (9.1181e-03)	Mean-P   0.65 (  0.66)	Mean-N   0.16 (  0.12)
+Epoch: [13][ 70/219]	Time  0.422 ( 0.562)	Data  0.001 ( 0.163)	Loss 1.0732e-02 (9.3482e-03)	Mean-P   0.65 (  0.66)	Mean-N   0.13 (  0.12)
+Epoch: [13][ 80/219]	Time  0.403 ( 0.542)	Data  0.001 ( 0.143)	Loss 5.1045e-03 (9.4098e-03)	Mean-P   0.68 (  0.66)	Mean-N   0.11 (  0.12)
+Epoch: [13][ 90/219]	Time  0.423 ( 0.527)	Data  0.002 ( 0.127)	Loss 5.8734e-03 (9.4106e-03)	Mean-P   0.65 (  0.66)	Mean-N   0.12 (  0.12)
+Epoch: [13][100/219]	Time  0.394 ( 0.514)	Data  0.001 ( 0.115)	Loss 1.1277e-02 (9.4563e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.14 (  0.12)
+Epoch: [13][110/219]	Time  0.421 ( 0.504)	Data  0.001 ( 0.105)	Loss 9.0709e-03 (9.3872e-03)	Mean-P   0.64 (  0.66)	Mean-N   0.18 (  0.12)
+Epoch: [13][120/219]	Time  0.409 ( 0.496)	Data  0.001 ( 0.096)	Loss 9.2498e-03 (9.4604e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.12 (  0.12)
+Epoch: [13][130/219]	Time  0.437 ( 0.489)	Data  0.001 ( 0.089)	Loss 5.1437e-03 (9.5656e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.12 (  0.12)
+Epoch: [13][140/219]	Time  0.397 ( 0.483)	Data  0.001 ( 0.083)	Loss 8.6088e-03 (9.8005e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.12 (  0.12)
+Epoch: [13][150/219]	Time  0.396 ( 0.477)	Data  0.001 ( 0.077)	Loss 9.0883e-03 (9.8255e-03)	Mean-P   0.65 (  0.66)	Mean-N   0.15 (  0.13)
+Epoch: [13][160/219]	Time  0.399 ( 0.473)	Data  0.002 ( 0.073)	Loss 6.8609e-03 (9.8161e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.11 (  0.13)
+Epoch: [13][170/219]	Time  0.404 ( 0.468)	Data  0.001 ( 0.068)	Loss 9.4557e-03 (9.9084e-03)	Mean-P   0.65 (  0.66)	Mean-N   0.15 (  0.13)
+Epoch: [13][180/219]	Time  0.408 ( 0.465)	Data  0.001 ( 0.065)	Loss 3.7218e-03 (9.9541e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.11 (  0.13)
+Epoch: [13][190/219]	Time  0.399 ( 0.462)	Data  0.001 ( 0.061)	Loss 4.5511e-03 (1.0031e-02)	Mean-P   0.67 (  0.66)	Mean-N   0.11 (  0.13)
+Epoch: [13][200/219]	Time  0.402 ( 0.459)	Data  0.001 ( 0.058)	Loss 5.0562e-03 (1.0021e-02)	Mean-P   0.67 (  0.66)	Mean-N   0.15 (  0.13)
+Epoch: [13][210/219]	Time  0.394 ( 0.457)	Data  0.001 ( 0.056)	Loss 9.2938e-03 (9.9205e-03)	Mean-P   0.66 (  0.66)	Mean-N   0.12 (  0.13)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.163 (11.163)
+Test_reference: [10/28]	Time  0.318 ( 1.231)
+Test_reference: [20/28]	Time  0.375 ( 0.760)
+Test_query: [ 0/55]	Time 11.339 ( 0.994)
+Test_query: [10/55]	Time  0.054 ( 0.930)
+Test_query: [20/55]	Time  0.054 ( 0.848)
+Test_query: [30/55]	Time  0.054 ( 0.792)
+Test_query: [40/55]	Time  0.054 ( 0.739)
+Test_query: [50/55]	Time  0.505 ( 0.714)
+Percentage-top1:2.733485193621868, top5:8.542141230068337, top10:13.496583143507973, top1%:18.223234624145785, time:0.2222905158996582
+start epoch:14, date:2026-07-16 03:37:48.062748
+Epoch: [14][  0/219]	Time 11.249 (11.249)	Data 10.903 (10.903)	Loss 1.6332e-02 (1.6332e-02)	Mean-P   0.65 (  0.65)	Mean-N   0.13 (  0.13)
+Epoch: [14][ 10/219]	Time  0.410 ( 1.390)	Data  0.001 ( 0.993)	Loss 6.1492e-03 (7.1842e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.14 (  0.13)
+Epoch: [14][ 20/219]	Time  0.409 ( 0.920)	Data  0.001 ( 0.523)	Loss 8.1272e-03 (7.4131e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.12 (  0.12)
+Epoch: [14][ 30/219]	Time  0.397 ( 0.753)	Data  0.001 ( 0.355)	Loss 6.3852e-03 (6.4641e-03)	Mean-P   0.68 (  0.67)	Mean-N   0.10 (  0.12)
+Epoch: [14][ 40/219]	Time  0.389 ( 0.667)	Data  0.001 ( 0.269)	Loss 9.7216e-03 (7.2326e-03)	Mean-P   0.65 (  0.67)	Mean-N   0.11 (  0.12)
+Epoch: [14][ 50/219]	Time  0.406 ( 0.615)	Data  0.001 ( 0.216)	Loss 4.8223e-03 (6.9547e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.12 (  0.12)
+Epoch: [14][ 60/219]	Time  0.413 ( 0.581)	Data  0.002 ( 0.181)	Loss 1.3528e-02 (7.2374e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.09 (  0.12)
+Epoch: [14][ 70/219]	Time  0.407 ( 0.556)	Data  0.001 ( 0.156)	Loss 8.5445e-03 (7.2299e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.13 (  0.12)
+Epoch: [14][ 80/219]	Time  0.408 ( 0.537)	Data  0.002 ( 0.137)	Loss 7.8389e-03 (7.5583e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.09 (  0.12)
+Epoch: [14][ 90/219]	Time  0.401 ( 0.523)	Data  0.001 ( 0.122)	Loss 5.4079e-03 (7.5674e-03)	Mean-P   0.68 (  0.67)	Mean-N   0.12 (  0.12)
+Epoch: [14][100/219]	Time  0.418 ( 0.511)	Data  0.002 ( 0.110)	Loss 1.0138e-02 (7.6490e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.11 (  0.12)
+Epoch: [14][110/219]	Time  0.394 ( 0.502)	Data  0.001 ( 0.100)	Loss 9.5730e-03 (7.5599e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.16 (  0.12)
+Epoch: [14][120/219]	Time  0.411 ( 0.494)	Data  0.001 ( 0.092)	Loss 3.1236e-03 (7.6351e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.14 (  0.12)
+Epoch: [14][130/219]	Time  0.401 ( 0.487)	Data  0.001 ( 0.085)	Loss 1.5218e-02 (7.6749e-03)	Mean-P   0.65 (  0.67)	Mean-N   0.15 (  0.12)
+Epoch: [14][140/219]	Time  0.397 ( 0.481)	Data  0.001 ( 0.079)	Loss 6.3909e-03 (7.7790e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.11 (  0.12)
+Epoch: [14][150/219]	Time  0.405 ( 0.475)	Data  0.001 ( 0.074)	Loss 5.5071e-03 (7.8487e-03)	Mean-P   0.68 (  0.67)	Mean-N   0.10 (  0.12)
+Epoch: [14][160/219]	Time  0.409 ( 0.471)	Data  0.002 ( 0.069)	Loss 4.7957e-03 (7.9281e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.09 (  0.12)
+Epoch: [14][170/219]	Time  0.399 ( 0.467)	Data  0.001 ( 0.065)	Loss 7.3472e-03 (7.9787e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.12 (  0.12)
+Epoch: [14][180/219]	Time  0.398 ( 0.463)	Data  0.002 ( 0.062)	Loss 6.2343e-03 (7.9895e-03)	Mean-P   0.65 (  0.67)	Mean-N   0.11 (  0.12)
+Epoch: [14][190/219]	Time  0.400 ( 0.460)	Data  0.001 ( 0.059)	Loss 6.6669e-03 (8.0306e-03)	Mean-P   0.64 (  0.67)	Mean-N   0.09 (  0.12)
+Epoch: [14][200/219]	Time  0.405 ( 0.457)	Data  0.002 ( 0.056)	Loss 9.0854e-03 (8.0882e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.12 (  0.12)
+Epoch: [14][210/219]	Time  0.402 ( 0.454)	Data  0.001 ( 0.053)	Loss 5.2052e-03 (8.0655e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.13 (  0.12)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.802 (10.802)
+Test_reference: [10/28]	Time  0.334 ( 1.165)
+Test_reference: [20/28]	Time  0.103 ( 0.719)
+Test_query: [ 0/55]	Time 11.903 ( 0.982)
+Test_query: [10/55]	Time  0.053 ( 0.914)
+Test_query: [20/55]	Time  0.054 ( 0.835)
+Test_query: [30/55]	Time  0.054 ( 0.782)
+Test_query: [40/55]	Time  0.054 ( 0.731)
+Test_query: [50/55]	Time  0.534 ( 0.707)
+Percentage-top1:2.847380410022779, top5:8.769931662870158, top10:13.55353075170843, top1%:17.88154897494305, time:0.19496464729309082
+start epoch:15, date:2026-07-16 03:40:29.481615
+Epoch: [15][  0/219]	Time 11.453 (11.453)	Data 11.097 (11.097)	Loss 6.4211e-03 (6.4211e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.08 (  0.08)
+Epoch: [15][ 10/219]	Time  0.388 ( 1.421)	Data  0.001 ( 1.028)	Loss 1.9733e-02 (8.0052e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.17 (  0.11)
+Epoch: [15][ 20/219]	Time  0.395 ( 0.934)	Data  0.001 ( 0.539)	Loss 4.8507e-03 (6.9303e-03)	Mean-P   0.66 (  0.67)	Mean-N   0.11 (  0.11)
+Epoch: [15][ 30/219]	Time  0.403 ( 0.763)	Data  0.002 ( 0.366)	Loss 4.3874e-03 (6.3973e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.10 (  0.11)
+Epoch: [15][ 40/219]	Time  0.397 ( 0.675)	Data  0.003 ( 0.277)	Loss 5.7197e-03 (6.6499e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.14 (  0.11)
+Epoch: [15][ 50/219]	Time  0.416 ( 0.622)	Data  0.002 ( 0.223)	Loss 5.6972e-03 (6.2949e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.09 (  0.10)
+Epoch: [15][ 60/219]	Time  0.403 ( 0.586)	Data  0.001 ( 0.187)	Loss 6.2656e-03 (6.5390e-03)	Mean-P   0.67 (  0.67)	Mean-N   0.13 (  0.11)
+Epoch: [15][ 70/219]	Time  0.401 ( 0.560)	Data  0.001 ( 0.160)	Loss 1.1029e-02 (6.7795e-03)	Mean-P   0.68 (  0.67)	Mean-N   0.15 (  0.11)
+Epoch: [15][ 80/219]	Time  0.406 ( 0.540)	Data  0.001 ( 0.141)	Loss 5.4964e-03 (6.5779e-03)	Mean-P   0.68 (  0.67)	Mean-N   0.07 (  0.11)
+Epoch: [15][ 90/219]	Time  0.398 ( 0.525)	Data  0.001 ( 0.125)	Loss 9.1833e-03 (6.7410e-03)	Mean-P   0.69 (  0.68)	Mean-N   0.09 (  0.10)
+Epoch: [15][100/219]	Time  0.396 ( 0.513)	Data  0.001 ( 0.113)	Loss 1.5673e-02 (6.8254e-03)	Mean-P   0.67 (  0.68)	Mean-N   0.09 (  0.10)
+Epoch: [15][110/219]	Time  0.391 ( 0.502)	Data  0.001 ( 0.103)	Loss 7.4772e-03 (6.7617e-03)	Mean-P   0.67 (  0.68)	Mean-N   0.12 (  0.10)
+Epoch: [15][120/219]	Time  0.399 ( 0.494)	Data  0.001 ( 0.095)	Loss 2.8893e-03 (6.5439e-03)	Mean-P   0.68 (  0.68)	Mean-N   0.12 (  0.10)
+Epoch: [15][130/219]	Time  0.403 ( 0.487)	Data  0.001 ( 0.088)	Loss 1.4826e-02 (6.7155e-03)	Mean-P   0.68 (  0.68)	Mean-N   0.10 (  0.10)
+Epoch: [15][140/219]	Time  0.389 ( 0.481)	Data  0.002 ( 0.081)	Loss 3.7045e-03 (6.6480e-03)	Mean-P   0.69 (  0.68)	Mean-N   0.07 (  0.10)
+Epoch: [15][150/219]	Time  0.397 ( 0.476)	Data  0.001 ( 0.076)	Loss 9.4033e-03 (6.6695e-03)	Mean-P   0.69 (  0.68)	Mean-N   0.09 (  0.11)
+Epoch: [15][160/219]	Time  0.413 ( 0.471)	Data  0.001 ( 0.072)	Loss 3.5770e-03 (6.5642e-03)	Mean-P   0.68 (  0.68)	Mean-N   0.09 (  0.10)
+Epoch: [15][170/219]	Time  0.405 ( 0.467)	Data  0.001 ( 0.067)	Loss 4.2126e-03 (6.5075e-03)	Mean-P   0.68 (  0.68)	Mean-N   0.11 (  0.10)
+Epoch: [15][180/219]	Time  0.402 ( 0.463)	Data  0.001 ( 0.064)	Loss 2.5112e-03 (6.4066e-03)	Mean-P   0.69 (  0.68)	Mean-N   0.11 (  0.11)
+Epoch: [15][190/219]	Time  0.391 ( 0.460)	Data  0.001 ( 0.060)	Loss 3.5087e-03 (6.3914e-03)	Mean-P   0.67 (  0.68)	Mean-N   0.12 (  0.11)
+Epoch: [15][200/219]	Time  0.413 ( 0.458)	Data  0.001 ( 0.058)	Loss 8.9712e-03 (6.4067e-03)	Mean-P   0.69 (  0.68)	Mean-N   0.12 (  0.11)
+Epoch: [15][210/219]	Time  0.406 ( 0.455)	Data  0.001 ( 0.055)	Loss 1.4796e-02 (6.4840e-03)	Mean-P   0.67 (  0.68)	Mean-N   0.14 (  0.11)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.000 (11.000)
+Test_reference: [10/28]	Time  0.333 ( 1.197)
+Test_reference: [20/28]	Time  0.308 ( 0.732)
+Test_query: [ 0/55]	Time 11.483 ( 0.973)
+Test_query: [10/55]	Time  0.056 ( 0.910)
+Test_query: [20/55]	Time  0.054 ( 0.836)
+Test_query: [30/55]	Time  0.054 ( 0.783)
+Test_query: [40/55]	Time  0.054 ( 0.731)
+Test_query: [50/55]	Time  0.476 ( 0.704)
+Percentage-top1:3.0182232346241458, top5:9.624145785876994, top10:14.236902050113894, top1%:19.874715261958997, time:0.20160746574401855
+start epoch:16, date:2026-07-16 03:43:10.837382
+Epoch: [16][  0/219]	Time 11.981 (11.981)	Data 11.628 (11.628)	Loss 3.0847e-03 (3.0847e-03)	Mean-P   0.68 (  0.68)	Mean-N   0.08 (  0.08)
+Epoch: [16][ 10/219]	Time  0.388 ( 1.460)	Data  0.001 ( 1.071)	Loss 4.6958e-03 (6.9503e-03)	Mean-P   0.69 (  0.69)	Mean-N   0.10 (  0.11)
+Epoch: [16][ 20/219]	Time  0.420 ( 0.954)	Data  0.002 ( 0.562)	Loss 1.6699e-02 (6.9418e-03)	Mean-P   0.70 (  0.69)	Mean-N   0.08 (  0.10)
+Epoch: [16][ 30/219]	Time  0.399 ( 0.778)	Data  0.002 ( 0.381)	Loss 8.8907e-03 (6.3985e-03)	Mean-P   0.70 (  0.69)	Mean-N   0.10 (  0.10)
+Epoch: [16][ 40/219]	Time  0.405 ( 0.685)	Data  0.001 ( 0.288)	Loss 4.1401e-03 (5.7515e-03)	Mean-P   0.69 (  0.69)	Mean-N   0.10 (  0.11)
+Epoch: [16][ 50/219]	Time  0.414 ( 0.630)	Data  0.001 ( 0.232)	Loss 5.4156e-03 (5.4348e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.06 (  0.10)
+Epoch: [16][ 60/219]	Time  0.399 ( 0.592)	Data  0.001 ( 0.194)	Loss 3.9461e-03 (5.5380e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.11 (  0.10)
+Epoch: [16][ 70/219]	Time  0.387 ( 0.565)	Data  0.001 ( 0.167)	Loss 6.3066e-03 (5.5413e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.14 (  0.10)
+Epoch: [16][ 80/219]	Time  0.413 ( 0.545)	Data  0.001 ( 0.147)	Loss 3.1101e-03 (5.6114e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.13 (  0.10)
+Epoch: [16][ 90/219]	Time  0.381 ( 0.529)	Data  0.001 ( 0.131)	Loss 3.2943e-03 (5.5220e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.08 (  0.10)
+Epoch: [16][100/219]	Time  0.402 ( 0.516)	Data  0.001 ( 0.118)	Loss 2.2176e-03 (5.4377e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.08 (  0.10)
+Epoch: [16][110/219]	Time  0.404 ( 0.506)	Data  0.001 ( 0.107)	Loss 4.4824e-03 (5.3620e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.08 (  0.10)
+Epoch: [16][120/219]	Time  0.410 ( 0.498)	Data  0.001 ( 0.099)	Loss 1.1654e-02 (5.4108e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.12 (  0.10)
+Epoch: [16][130/219]	Time  0.400 ( 0.491)	Data  0.001 ( 0.091)	Loss 1.0563e-03 (5.2639e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.10 (  0.10)
+Epoch: [16][140/219]	Time  0.394 ( 0.485)	Data  0.002 ( 0.085)	Loss 4.8107e-03 (5.2930e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.08 (  0.10)
+Epoch: [16][150/219]	Time  0.393 ( 0.479)	Data  0.001 ( 0.079)	Loss 1.0847e-02 (5.2739e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.07 (  0.10)
+Epoch: [16][160/219]	Time  0.421 ( 0.474)	Data  0.001 ( 0.074)	Loss 8.1066e-03 (5.2129e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.12 (  0.10)
+Epoch: [16][170/219]	Time  0.416 ( 0.470)	Data  0.001 ( 0.070)	Loss 3.7334e-03 (5.1963e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.07 (  0.10)
+Epoch: [16][180/219]	Time  0.401 ( 0.467)	Data  0.001 ( 0.066)	Loss 7.6942e-03 (5.1605e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.15 (  0.10)
+Epoch: [16][190/219]	Time  0.397 ( 0.463)	Data  0.001 ( 0.063)	Loss 1.7845e-02 (5.2442e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.10 (  0.10)
+Epoch: [16][200/219]	Time  0.400 ( 0.460)	Data  0.002 ( 0.060)	Loss 3.2352e-03 (5.3128e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.10 (  0.10)
+Epoch: [16][210/219]	Time  0.383 ( 0.457)	Data  0.001 ( 0.057)	Loss 6.4154e-03 (5.3073e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.10 (  0.10)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.793 (10.793)
+Test_reference: [10/28]	Time  0.329 ( 1.195)
+Test_reference: [20/28]	Time  0.387 ( 0.738)
+Test_query: [ 0/55]	Time 11.374 ( 0.975)
+Test_query: [10/55]	Time  0.054 ( 0.914)
+Test_query: [20/55]	Time  0.054 ( 0.835)
+Test_query: [30/55]	Time  0.054 ( 0.782)
+Test_query: [40/55]	Time  0.053 ( 0.730)
+Test_query: [50/55]	Time  0.319 ( 0.703)
+Percentage-top1:3.3599088838268796, top5:9.738041002277905, top10:14.29384965831435, top1%:20.273348519362187, time:0.19405603408813477
+start epoch:17, date:2026-07-16 03:45:52.550907
+Epoch: [17][  0/219]	Time 11.542 (11.542)	Data 11.193 (11.193)	Loss 3.7105e-03 (3.7105e-03)	Mean-P   0.69 (  0.69)	Mean-N   0.14 (  0.14)
+Epoch: [17][ 10/219]	Time  0.398 ( 1.411)	Data  0.001 ( 1.019)	Loss 3.8859e-03 (4.4094e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.10 (  0.11)
+Epoch: [17][ 20/219]	Time  0.411 ( 0.929)	Data  0.001 ( 0.534)	Loss 3.6566e-03 (4.5522e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.09 (  0.10)
+Epoch: [17][ 30/219]	Time  0.410 ( 0.760)	Data  0.001 ( 0.362)	Loss 2.0065e-03 (5.0653e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.07 (  0.10)
+Epoch: [17][ 40/219]	Time  0.412 ( 0.673)	Data  0.001 ( 0.274)	Loss 8.6180e-03 (4.9578e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.10 (  0.10)
+Epoch: [17][ 50/219]	Time  0.414 ( 0.621)	Data  0.001 ( 0.221)	Loss 3.0537e-03 (4.8264e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.08 (  0.10)
+Epoch: [17][ 60/219]	Time  0.396 ( 0.585)	Data  0.001 ( 0.185)	Loss 8.0203e-03 (4.7239e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.08 (  0.10)
+Epoch: [17][ 70/219]	Time  0.405 ( 0.559)	Data  0.002 ( 0.159)	Loss 5.2654e-03 (4.5579e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.06 (  0.09)
+Epoch: [17][ 80/219]	Time  0.396 ( 0.539)	Data  0.002 ( 0.139)	Loss 3.6229e-03 (4.3726e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.10 (  0.09)
+Epoch: [17][ 90/219]	Time  0.400 ( 0.525)	Data  0.001 ( 0.124)	Loss 4.5960e-03 (4.4118e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.09 (  0.09)
+Epoch: [17][100/219]	Time  0.400 ( 0.513)	Data  0.002 ( 0.112)	Loss 6.4300e-03 (4.4463e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.11 (  0.09)
+Epoch: [17][110/219]	Time  0.401 ( 0.503)	Data  0.001 ( 0.102)	Loss 3.9946e-03 (4.3480e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.07 (  0.09)
+Epoch: [17][120/219]	Time  0.395 ( 0.494)	Data  0.001 ( 0.094)	Loss 8.7967e-04 (4.3597e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.12 (  0.09)
+Epoch: [17][130/219]	Time  0.398 ( 0.487)	Data  0.001 ( 0.087)	Loss 1.7994e-03 (4.3398e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.09 (  0.09)
+Epoch: [17][140/219]	Time  0.396 ( 0.481)	Data  0.001 ( 0.081)	Loss 3.9906e-03 (4.2815e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.08 (  0.09)
+Epoch: [17][150/219]	Time  0.401 ( 0.476)	Data  0.001 ( 0.075)	Loss 6.0877e-03 (4.2497e-03)	Mean-P   0.69 (  0.70)	Mean-N   0.06 (  0.09)
+Epoch: [17][160/219]	Time  0.390 ( 0.471)	Data  0.001 ( 0.071)	Loss 3.1287e-03 (4.1768e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.07 (  0.09)
+Epoch: [17][170/219]	Time  0.399 ( 0.467)	Data  0.001 ( 0.067)	Loss 6.3972e-03 (4.2110e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.10 (  0.09)
+Epoch: [17][180/219]	Time  0.395 ( 0.463)	Data  0.001 ( 0.063)	Loss 1.7453e-03 (4.1550e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.09 (  0.09)
+Epoch: [17][190/219]	Time  0.402 ( 0.460)	Data  0.001 ( 0.060)	Loss 1.2488e-02 (4.1437e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.10 (  0.09)
+Epoch: [17][200/219]	Time  0.405 ( 0.457)	Data  0.001 ( 0.057)	Loss 2.9398e-03 (4.0820e-03)	Mean-P   0.71 (  0.70)	Mean-N   0.08 (  0.09)
+Epoch: [17][210/219]	Time  0.531 ( 0.456)	Data  0.001 ( 0.054)	Loss 8.4980e-03 (4.1010e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.06 (  0.09)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.983 (10.983)
+Test_reference: [10/28]	Time  0.209 ( 1.199)
+Test_reference: [20/28]	Time  0.105 ( 0.734)
+Test_query: [ 0/55]	Time 11.297 ( 0.969)
+Test_query: [10/55]	Time  0.054 ( 0.912)
+Test_query: [20/55]	Time  0.054 ( 0.835)
+Test_query: [30/55]	Time  0.054 ( 0.778)
+Test_query: [40/55]	Time  0.144 ( 0.729)
+Test_query: [50/55]	Time  0.779 ( 0.708)
+Percentage-top1:3.2460136674259683, top5:9.681093394077449, top10:15.375854214123008, top1%:20.33029612756264, time:0.23883271217346191
+start epoch:18, date:2026-07-16 03:48:33.970437
+Epoch: [18][  0/219]	Time 11.405 (11.405)	Data 11.044 (11.044)	Loss 7.0253e-03 (7.0253e-03)	Mean-P   0.69 (  0.69)	Mean-N   0.10 (  0.10)
+Epoch: [18][ 10/219]	Time  0.403 ( 1.403)	Data  0.001 ( 1.005)	Loss 1.5987e-03 (3.9497e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.10 (  0.09)
+Epoch: [18][ 20/219]	Time  0.374 ( 0.924)	Data  0.002 ( 0.527)	Loss 2.4412e-03 (4.3592e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.10 (  0.09)
+Epoch: [18][ 30/219]	Time  0.402 ( 0.755)	Data  0.001 ( 0.358)	Loss 2.8643e-03 (3.6700e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.07 (  0.09)
+Epoch: [18][ 40/219]	Time  0.427 ( 0.670)	Data  0.001 ( 0.271)	Loss 3.4202e-03 (3.6106e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.10 (  0.09)
+Epoch: [18][ 50/219]	Time  0.399 ( 0.617)	Data  0.001 ( 0.218)	Loss 2.0734e-03 (3.5622e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.08 (  0.09)
+Epoch: [18][ 60/219]	Time  0.399 ( 0.582)	Data  0.001 ( 0.182)	Loss 3.9126e-03 (3.5959e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.07 (  0.09)
+Epoch: [18][ 70/219]	Time  0.416 ( 0.557)	Data  0.001 ( 0.157)	Loss 7.0285e-03 (3.5829e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.13 (  0.09)
+Epoch: [18][ 80/219]	Time  0.410 ( 0.538)	Data  0.001 ( 0.138)	Loss 5.1266e-03 (3.5440e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.11 (  0.09)
+Epoch: [18][ 90/219]	Time  0.402 ( 0.523)	Data  0.001 ( 0.123)	Loss 4.1143e-03 (3.7179e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.08 (  0.09)
+Epoch: [18][100/219]	Time  0.409 ( 0.511)	Data  0.001 ( 0.111)	Loss 6.1606e-04 (3.6486e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.09 (  0.09)
+Epoch: [18][110/219]	Time  0.387 ( 0.501)	Data  0.001 ( 0.101)	Loss 4.7986e-03 (3.6311e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.09 (  0.09)
+Epoch: [18][120/219]	Time  0.389 ( 0.492)	Data  0.001 ( 0.093)	Loss 3.4888e-03 (3.6406e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.06 (  0.09)
+Epoch: [18][130/219]	Time  0.489 ( 0.486)	Data  0.001 ( 0.086)	Loss 5.4422e-03 (3.5985e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.06 (  0.09)
+Epoch: [18][140/219]	Time  0.395 ( 0.480)	Data  0.001 ( 0.080)	Loss 1.7072e-03 (3.5490e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.12 (  0.09)
+Epoch: [18][150/219]	Time  0.404 ( 0.475)	Data  0.001 ( 0.074)	Loss 2.2805e-03 (3.4902e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.08 (  0.09)
+Epoch: [18][160/219]	Time  0.395 ( 0.470)	Data  0.001 ( 0.070)	Loss 1.1368e-03 (3.4708e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.05 (  0.09)
+Epoch: [18][170/219]	Time  0.404 ( 0.466)	Data  0.002 ( 0.066)	Loss 1.0192e-02 (3.6055e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.11 (  0.09)
+Epoch: [18][180/219]	Time  0.398 ( 0.463)	Data  0.001 ( 0.062)	Loss 1.1467e-03 (3.5949e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.05 (  0.09)
+Epoch: [18][190/219]	Time  0.401 ( 0.459)	Data  0.001 ( 0.059)	Loss 2.6364e-03 (3.6886e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.08 (  0.09)
+Epoch: [18][200/219]	Time  0.412 ( 0.456)	Data  0.001 ( 0.056)	Loss 2.0413e-03 (3.7426e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.13 (  0.09)
+Epoch: [18][210/219]	Time  0.400 ( 0.454)	Data  0.002 ( 0.054)	Loss 4.4464e-03 (3.7511e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.06 (  0.09)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.296 (10.296)
+Test_reference: [10/28]	Time  0.267 ( 1.112)
+Test_reference: [20/28]	Time  0.323 ( 0.685)
+Test_query: [ 0/55]	Time 11.269 ( 0.933)
+Test_query: [10/55]	Time  0.054 ( 0.882)
+Test_query: [20/55]	Time  0.054 ( 0.809)
+Test_query: [30/55]	Time  0.054 ( 0.762)
+Test_query: [40/55]	Time  0.054 ( 0.716)
+Test_query: [50/55]	Time  0.162 ( 0.690)
+Percentage-top1:3.1321184510250575, top5:10.079726651480637, top10:14.635535307517083, top1%:20.273348519362187, time:0.23087096214294434
+start epoch:19, date:2026-07-16 03:51:13.678218
+Epoch: [19][  0/219]	Time 11.408 (11.408)	Data 11.049 (11.049)	Loss 1.5890e-03 (1.5890e-03)	Mean-P   0.70 (  0.70)	Mean-N   0.07 (  0.07)
+Epoch: [19][ 10/219]	Time  0.399 ( 1.400)	Data  0.001 ( 1.006)	Loss 2.6244e-03 (2.7669e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.05 (  0.08)
+Epoch: [19][ 20/219]	Time  0.422 ( 0.928)	Data  0.002 ( 0.527)	Loss 3.8118e-03 (2.9415e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.11 (  0.08)
+Epoch: [19][ 30/219]	Time  0.404 ( 0.761)	Data  0.001 ( 0.358)	Loss 3.6083e-03 (3.0237e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.05 (  0.08)
+Epoch: [19][ 40/219]	Time  0.400 ( 0.674)	Data  0.002 ( 0.271)	Loss 2.1579e-03 (2.9858e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.04 (  0.08)
+Epoch: [19][ 50/219]	Time  0.399 ( 0.621)	Data  0.001 ( 0.218)	Loss 7.4546e-04 (2.8849e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.03 (  0.08)
+Epoch: [19][ 60/219]	Time  0.402 ( 0.585)	Data  0.001 ( 0.182)	Loss 1.3057e-03 (3.0221e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.08 (  0.08)
+Epoch: [19][ 70/219]	Time  0.402 ( 0.559)	Data  0.001 ( 0.157)	Loss 2.2264e-03 (3.0601e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.06 (  0.08)
+Epoch: [19][ 80/219]	Time  0.392 ( 0.540)	Data  0.002 ( 0.138)	Loss 4.0915e-03 (3.0758e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.11 (  0.08)
+Epoch: [19][ 90/219]	Time  0.409 ( 0.525)	Data  0.001 ( 0.123)	Loss 2.9426e-03 (3.0731e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.13 (  0.08)
+Epoch: [19][100/219]	Time  0.411 ( 0.513)	Data  0.001 ( 0.111)	Loss 1.3336e-02 (3.1943e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.09 (  0.08)
+Epoch: [19][110/219]	Time  0.400 ( 0.502)	Data  0.001 ( 0.101)	Loss 4.8966e-03 (3.2034e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.07 (  0.08)
+Epoch: [19][120/219]	Time  0.405 ( 0.494)	Data  0.001 ( 0.093)	Loss 1.7148e-03 (3.1560e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.06 (  0.08)
+Epoch: [19][130/219]	Time  0.400 ( 0.487)	Data  0.001 ( 0.086)	Loss 2.0255e-03 (3.0840e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.08 (  0.08)
+Epoch: [19][140/219]	Time  0.397 ( 0.481)	Data  0.002 ( 0.080)	Loss 8.9397e-03 (3.1093e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.08 (  0.08)
+Epoch: [19][150/219]	Time  0.394 ( 0.475)	Data  0.001 ( 0.075)	Loss 6.2777e-04 (3.1778e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.04 (  0.08)
+Epoch: [19][160/219]	Time  0.384 ( 0.471)	Data  0.001 ( 0.070)	Loss 1.3304e-03 (3.1201e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.08 (  0.08)
+Epoch: [19][170/219]	Time  0.406 ( 0.467)	Data  0.002 ( 0.066)	Loss 5.2894e-03 (3.1230e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.07 (  0.08)
+Epoch: [19][180/219]	Time  0.400 ( 0.463)	Data  0.001 ( 0.062)	Loss 1.4148e-03 (3.0836e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.07 (  0.08)
+Epoch: [19][190/219]	Time  0.395 ( 0.460)	Data  0.001 ( 0.059)	Loss 1.2308e-03 (3.1059e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.06 (  0.08)
+Epoch: [19][200/219]	Time  0.400 ( 0.457)	Data  0.001 ( 0.056)	Loss 1.6373e-03 (3.1030e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.10 (  0.08)
+Epoch: [19][210/219]	Time  0.418 ( 0.455)	Data  0.001 ( 0.054)	Loss 1.5091e-03 (3.0962e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.10 (  0.08)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.042 (11.042)
+Test_reference: [10/28]	Time  0.302 ( 1.201)
+Test_reference: [20/28]	Time  0.320 ( 0.736)
+Test_query: [ 0/55]	Time 11.445 ( 0.978)
+Test_query: [10/55]	Time  0.054 ( 0.913)
+Test_query: [20/55]	Time  0.054 ( 0.833)
+Test_query: [30/55]	Time  0.054 ( 0.777)
+Test_query: [40/55]	Time  0.056 ( 0.726)
+Test_query: [50/55]	Time  0.704 ( 0.704)
+Percentage-top1:2.44874715261959, top5:9.90888382687927, top10:15.489749430523919, top1%:21.241457858769934, time:0.23194122314453125
+start epoch:20, date:2026-07-16 03:53:54.566984
+Epoch: [20][  0/219]	Time 11.944 (11.944)	Data 11.588 (11.588)	Loss 3.6381e-03 (3.6381e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.11 (  0.11)
+Epoch: [20][ 10/219]	Time  0.405 ( 1.460)	Data  0.002 ( 1.073)	Loss 4.9780e-03 (2.5462e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.15 (  0.10)
+Epoch: [20][ 20/219]	Time  0.397 ( 0.958)	Data  0.001 ( 0.563)	Loss 1.4495e-03 (2.7997e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.09 (  0.09)
+Epoch: [20][ 30/219]	Time  0.393 ( 0.778)	Data  0.001 ( 0.382)	Loss 1.4802e-03 (2.6021e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.10 (  0.09)
+Epoch: [20][ 40/219]	Time  0.413 ( 0.687)	Data  0.001 ( 0.289)	Loss 4.8559e-03 (2.8048e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.10 (  0.08)
+Epoch: [20][ 50/219]	Time  0.392 ( 0.631)	Data  0.001 ( 0.232)	Loss 2.5481e-03 (2.8111e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.09 (  0.08)
+Epoch: [20][ 60/219]	Time  0.402 ( 0.594)	Data  0.004 ( 0.195)	Loss 3.0821e-03 (2.7514e-03)	Mean-P   0.69 (  0.72)	Mean-N   0.08 (  0.08)
+Epoch: [20][ 70/219]	Time  0.394 ( 0.567)	Data  0.001 ( 0.167)	Loss 1.3316e-03 (2.7778e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.09 (  0.09)
+Epoch: [20][ 80/219]	Time  0.410 ( 0.546)	Data  0.001 ( 0.147)	Loss 1.9647e-03 (2.7746e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.09 (  0.09)
+Epoch: [20][ 90/219]	Time  0.413 ( 0.531)	Data  0.001 ( 0.131)	Loss 7.3845e-03 (2.8614e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.14 (  0.09)
+Epoch: [20][100/219]	Time  0.396 ( 0.518)	Data  0.001 ( 0.118)	Loss 1.7490e-03 (2.8259e-03)	Mean-P   0.70 (  0.72)	Mean-N   0.06 (  0.09)
+Epoch: [20][110/219]	Time  0.397 ( 0.508)	Data  0.002 ( 0.108)	Loss 1.7852e-03 (2.8384e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.08 (  0.09)
+Epoch: [20][120/219]	Time  0.394 ( 0.499)	Data  0.001 ( 0.099)	Loss 3.9939e-03 (2.9004e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.11 (  0.09)
+Epoch: [20][130/219]	Time  0.398 ( 0.491)	Data  0.001 ( 0.091)	Loss 2.7793e-03 (2.8797e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.05 (  0.09)
+Epoch: [20][140/219]	Time  0.411 ( 0.485)	Data  0.001 ( 0.085)	Loss 4.5611e-03 (2.8898e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.13 (  0.09)
+Epoch: [20][150/219]	Time  0.409 ( 0.480)	Data  0.002 ( 0.079)	Loss 5.5578e-03 (2.9052e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.08 (  0.08)
+Epoch: [20][160/219]	Time  0.403 ( 0.475)	Data  0.001 ( 0.075)	Loss 2.8579e-03 (2.8594e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.09 (  0.08)
+Epoch: [20][170/219]	Time  0.403 ( 0.472)	Data  0.001 ( 0.070)	Loss 3.8049e-03 (2.8068e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.06 (  0.08)
+Epoch: [20][180/219]	Time  0.401 ( 0.469)	Data  0.001 ( 0.068)	Loss 3.2522e-03 (2.8245e-03)	Mean-P   0.70 (  0.71)	Mean-N   0.07 (  0.08)
+Epoch: [20][190/219]	Time  0.404 ( 0.466)	Data  0.001 ( 0.064)	Loss 5.7865e-03 (2.8278e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.04 (  0.08)
+Epoch: [20][200/219]	Time  0.408 ( 0.463)	Data  0.002 ( 0.061)	Loss 1.0059e-03 (2.7996e-03)	Mean-P   0.69 (  0.71)	Mean-N   0.09 (  0.08)
+Epoch: [20][210/219]	Time  0.393 ( 0.460)	Data  0.001 ( 0.058)	Loss 1.1116e-03 (2.8232e-03)	Mean-P   0.72 (  0.71)	Mean-N   0.08 (  0.08)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.132 (11.132)
+Test_reference: [10/28]	Time  0.303 ( 1.199)
+Test_reference: [20/28]	Time  0.358 ( 0.734)
+Test_query: [ 0/55]	Time 11.725 ( 0.985)
+Test_query: [10/55]	Time  0.054 ( 0.916)
+Test_query: [20/55]	Time  0.054 ( 0.835)
+Test_query: [30/55]	Time  0.054 ( 0.783)
+Test_query: [40/55]	Time  0.054 ( 0.733)
+Test_query: [50/55]	Time  0.503 ( 0.706)
+Percentage-top1:3.1321184510250575, top5:10.022779043280181, top10:14.578587699316628, top1%:20.671981776765374, time:0.21154522895812988
+start epoch:21, date:2026-07-16 03:56:36.735661
+Epoch: [21][  0/219]	Time 11.553 (11.553)	Data 10.990 (10.990)	Loss 8.0664e-03 (8.0664e-03)	Mean-P   0.71 (  0.71)	Mean-N   0.06 (  0.06)
+Epoch: [21][ 10/219]	Time  0.406 ( 1.415)	Data  0.001 ( 1.000)	Loss 1.0280e-03 (2.8168e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.11 (  0.07)
+Epoch: [21][ 20/219]	Time  0.386 ( 0.932)	Data  0.001 ( 0.525)	Loss 3.1082e-03 (2.7019e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.08 (  0.07)
+Epoch: [21][ 30/219]	Time  0.399 ( 0.761)	Data  0.001 ( 0.356)	Loss 9.9963e-04 (2.7982e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [21][ 40/219]	Time  0.419 ( 0.674)	Data  0.002 ( 0.269)	Loss 1.3299e-03 (2.8222e-03)	Mean-P   0.74 (  0.72)	Mean-N   0.08 (  0.08)
+Epoch: [21][ 50/219]	Time  0.413 ( 0.621)	Data  0.001 ( 0.217)	Loss 1.9555e-03 (2.6656e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.07 (  0.08)
+Epoch: [21][ 60/219]	Time  0.409 ( 0.585)	Data  0.001 ( 0.182)	Loss 3.4142e-03 (2.5895e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.09 (  0.08)
+Epoch: [21][ 70/219]	Time  0.399 ( 0.559)	Data  0.001 ( 0.156)	Loss 8.7236e-04 (2.5397e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.05 (  0.08)
+Epoch: [21][ 80/219]	Time  0.402 ( 0.540)	Data  0.001 ( 0.137)	Loss 3.8935e-03 (2.6248e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.06 (  0.08)
+Epoch: [21][ 90/219]	Time  0.393 ( 0.525)	Data  0.001 ( 0.122)	Loss 1.3766e-03 (2.5983e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.07 (  0.08)
+Epoch: [21][100/219]	Time  0.410 ( 0.512)	Data  0.001 ( 0.110)	Loss 1.0662e-03 (2.5865e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.08 (  0.07)
+Epoch: [21][110/219]	Time  0.392 ( 0.502)	Data  0.001 ( 0.100)	Loss 1.6444e-03 (2.5120e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.06 (  0.07)
+Epoch: [21][120/219]	Time  0.395 ( 0.494)	Data  0.001 ( 0.092)	Loss 8.6602e-04 (2.4411e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.06 (  0.07)
+Epoch: [21][130/219]	Time  0.417 ( 0.486)	Data  0.001 ( 0.085)	Loss 2.2489e-03 (2.4785e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [21][140/219]	Time  0.412 ( 0.481)	Data  0.001 ( 0.079)	Loss 7.9201e-03 (2.4984e-03)	Mean-P   0.70 (  0.72)	Mean-N   0.09 (  0.07)
+Epoch: [21][150/219]	Time  0.398 ( 0.476)	Data  0.001 ( 0.074)	Loss 4.0530e-03 (2.5028e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.08 (  0.07)
+Epoch: [21][160/219]	Time  0.408 ( 0.471)	Data  0.002 ( 0.070)	Loss 4.1190e-03 (2.5013e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.09 (  0.07)
+Epoch: [21][170/219]	Time  0.397 ( 0.467)	Data  0.001 ( 0.066)	Loss 1.1132e-02 (2.5541e-03)	Mean-P   0.70 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [21][180/219]	Time  0.395 ( 0.463)	Data  0.001 ( 0.062)	Loss 3.3639e-03 (2.5510e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [21][190/219]	Time  0.412 ( 0.460)	Data  0.002 ( 0.059)	Loss 2.3868e-03 (2.5090e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.12 (  0.07)
+Epoch: [21][200/219]	Time  0.403 ( 0.457)	Data  0.001 ( 0.056)	Loss 2.7919e-03 (2.5279e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.08 (  0.07)
+Epoch: [21][210/219]	Time  0.395 ( 0.454)	Data  0.001 ( 0.054)	Loss 1.4305e-03 (2.5656e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.05 (  0.07)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 11.075 (11.075)
+Test_reference: [10/28]	Time  0.323 ( 1.219)
+Test_reference: [20/28]	Time  0.385 ( 0.747)
+Test_query: [ 0/55]	Time 11.379 ( 0.988)
+Test_query: [10/55]	Time  0.054 ( 0.919)
+Test_query: [20/55]	Time  0.054 ( 0.839)
+Test_query: [30/55]	Time  0.054 ( 0.785)
+Test_query: [40/55]	Time  0.054 ( 0.733)
+Test_query: [50/55]	Time  0.610 ( 0.710)
+Percentage-top1:3.530751708428246, top5:9.624145785876994, top10:14.464692482915718, top1%:20.387243735763096, time:0.20241308212280273
+start epoch:22, date:2026-07-16 03:59:18.306146
+Epoch: [22][  0/219]	Time 11.575 (11.575)	Data 11.227 (11.227)	Loss 4.3572e-03 (4.3572e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.11 (  0.11)
+Epoch: [22][ 10/219]	Time  0.407 ( 1.416)	Data  0.001 ( 1.022)	Loss 5.4625e-04 (2.3851e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.06 (  0.09)
+Epoch: [22][ 20/219]	Time  0.395 ( 0.929)	Data  0.001 ( 0.536)	Loss 6.2641e-03 (2.2296e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.06 (  0.08)
+Epoch: [22][ 30/219]	Time  0.416 ( 0.759)	Data  0.001 ( 0.363)	Loss 2.0517e-03 (2.1488e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.10 (  0.08)
+Epoch: [22][ 40/219]	Time  0.393 ( 0.673)	Data  0.001 ( 0.275)	Loss 1.5881e-03 (2.2752e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.07 (  0.08)
+Epoch: [22][ 50/219]	Time  0.400 ( 0.620)	Data  0.001 ( 0.221)	Loss 5.9917e-03 (2.3098e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.05 (  0.08)
+Epoch: [22][ 60/219]	Time  0.400 ( 0.584)	Data  0.001 ( 0.185)	Loss 4.8465e-03 (2.3206e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.10 (  0.08)
+Epoch: [22][ 70/219]	Time  0.402 ( 0.558)	Data  0.001 ( 0.159)	Loss 9.0503e-03 (2.4558e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.13 (  0.08)
+Epoch: [22][ 80/219]	Time  0.404 ( 0.539)	Data  0.001 ( 0.140)	Loss 9.4130e-04 (2.3469e-03)	Mean-P   0.74 (  0.72)	Mean-N   0.08 (  0.08)
+Epoch: [22][ 90/219]	Time  0.390 ( 0.524)	Data  0.001 ( 0.125)	Loss 2.0998e-03 (2.2967e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.07 (  0.08)
+Epoch: [22][100/219]	Time  0.409 ( 0.512)	Data  0.001 ( 0.113)	Loss 2.9018e-03 (2.2724e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.05 (  0.07)
+Epoch: [22][110/219]	Time  0.399 ( 0.503)	Data  0.002 ( 0.103)	Loss 9.8007e-04 (2.2667e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.04 (  0.07)
+Epoch: [22][120/219]	Time  0.390 ( 0.494)	Data  0.002 ( 0.094)	Loss 1.7438e-03 (2.3071e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.11 (  0.07)
+Epoch: [22][130/219]	Time  0.401 ( 0.487)	Data  0.002 ( 0.087)	Loss 1.7560e-03 (2.3156e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [22][140/219]	Time  0.400 ( 0.481)	Data  0.001 ( 0.081)	Loss 1.3032e-03 (2.3258e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.09 (  0.07)
+Epoch: [22][150/219]	Time  0.398 ( 0.475)	Data  0.001 ( 0.076)	Loss 1.0400e-03 (2.2997e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.03 (  0.07)
+Epoch: [22][160/219]	Time  0.406 ( 0.471)	Data  0.001 ( 0.071)	Loss 3.7787e-03 (2.2819e-03)	Mean-P   0.71 (  0.72)	Mean-N   0.02 (  0.07)
+Epoch: [22][170/219]	Time  0.403 ( 0.467)	Data  0.002 ( 0.067)	Loss 1.2409e-03 (2.3326e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.08 (  0.07)
+Epoch: [22][180/219]	Time  0.400 ( 0.463)	Data  0.001 ( 0.063)	Loss 2.0773e-03 (2.3736e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [22][190/219]	Time  0.392 ( 0.460)	Data  0.001 ( 0.060)	Loss 2.1182e-03 (2.3426e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.09 (  0.07)
+Epoch: [22][200/219]	Time  0.396 ( 0.457)	Data  0.001 ( 0.057)	Loss 1.0090e-03 (2.3561e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.07 (  0.07)
+Epoch: [22][210/219]	Time  0.389 ( 0.454)	Data  0.001 ( 0.055)	Loss 1.8519e-03 (2.3256e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.02 (  0.07)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.973 (10.973)
+Test_reference: [10/28]	Time  0.292 ( 1.207)
+Test_reference: [20/28]	Time  0.332 ( 0.735)
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Exception ignored in: <Finalize object, dead>
+Traceback (most recent call last):
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/util.py", line 295, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/synchronize.py", line 87, in _cleanup
+    sem_unlink(name)
+FileNotFoundError: [Errno 2] No such file or directory
+Test_query: [ 0/55]	Time 11.007 ( 0.962)
+Test_query: [10/55]	Time  0.054 ( 0.898)
+Test_query: [20/55]	Time  0.054 ( 0.826)
+Test_query: [30/55]	Time  0.054 ( 0.772)
+Test_query: [40/55]	Time  0.054 ( 0.723)
+Test_query: [50/55]	Time  0.303 ( 0.697)
+Percentage-top1:3.189066059225513, top5:9.339407744874716, top10:15.034168564920272, top1%:20.273348519362187, time:0.21225643157958984
+start epoch:23, date:2026-07-16 04:01:58.804130
+Epoch: [23][  0/219]	Time 11.740 (11.740)	Data 11.395 (11.395)	Loss 8.6853e-04 (8.6853e-04)	Mean-P   0.72 (  0.72)	Mean-N   0.03 (  0.03)
+Epoch: [23][ 10/219]	Time  0.405 ( 1.432)	Data  0.001 ( 1.037)	Loss 2.6038e-03 (2.2148e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.03 (  0.06)
+Epoch: [23][ 20/219]	Time  0.396 ( 0.941)	Data  0.001 ( 0.544)	Loss 7.4355e-04 (2.1576e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.07 (  0.07)
+Epoch: [23][ 30/219]	Time  0.406 ( 0.767)	Data  0.002 ( 0.369)	Loss 2.4797e-03 (2.0574e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [23][ 40/219]	Time  0.401 ( 0.678)	Data  0.001 ( 0.279)	Loss 1.2985e-03 (2.0200e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.05 (  0.07)
+Epoch: [23][ 50/219]	Time  0.408 ( 0.624)	Data  0.001 ( 0.225)	Loss 7.3315e-03 (2.0552e-03)	Mean-P   0.72 (  0.72)	Mean-N   0.02 (  0.07)
+Epoch: [23][ 60/219]	Time  0.400 ( 0.588)	Data  0.048 ( 0.189)	Loss 1.6866e-03 (2.1465e-03)	Mean-P   0.73 (  0.72)	Mean-N   0.09 (  0.07)
+Epoch: [23][ 70/219]	Time  0.396 ( 0.564)	Data  0.002 ( 0.168)	Loss 1.8220e-03 (2.1384e-03)	Mean-P   0.74 (  0.72)	Mean-N   0.10 (  0.07)
+Epoch: [23][ 80/219]	Time  0.394 ( 0.544)	Data  0.001 ( 0.147)	Loss 2.8219e-03 (2.2019e-03)	Mean-P   0.72 (  0.73)	Mean-N   0.08 (  0.07)
+Epoch: [23][ 90/219]	Time  0.395 ( 0.532)	Data  0.001 ( 0.135)	Loss 3.6375e-03 (2.1986e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.05 (  0.07)
+Epoch: [23][100/219]	Time  0.386 ( 0.518)	Data  0.001 ( 0.122)	Loss 3.0621e-03 (2.1792e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.06 (  0.07)
+Epoch: [23][110/219]	Time  0.412 ( 0.508)	Data  0.001 ( 0.111)	Loss 1.4259e-03 (2.1279e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.09 (  0.07)
+Epoch: [23][120/219]	Time  0.399 ( 0.499)	Data  0.001 ( 0.102)	Loss 2.2322e-03 (2.0835e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.08 (  0.07)
+Epoch: [23][130/219]	Time  0.457 ( 0.492)	Data  0.001 ( 0.094)	Loss 2.7216e-03 (2.0676e-03)	Mean-P   0.72 (  0.73)	Mean-N   0.06 (  0.07)
+Epoch: [23][140/219]	Time  0.403 ( 0.486)	Data  0.001 ( 0.088)	Loss 1.2236e-03 (2.0585e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.07 (  0.07)
+Epoch: [23][150/219]	Time  0.400 ( 0.480)	Data  0.001 ( 0.082)	Loss 8.5052e-04 (2.0337e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.05 (  0.07)
+Epoch: [23][160/219]	Time  0.398 ( 0.476)	Data  0.001 ( 0.077)	Loss 1.3659e-03 (2.0146e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.05 (  0.07)
+Epoch: [23][170/219]	Time  0.398 ( 0.471)	Data  0.001 ( 0.073)	Loss 3.5826e-03 (2.0049e-03)	Mean-P   0.72 (  0.73)	Mean-N   0.05 (  0.07)
+Epoch: [23][180/219]	Time  0.394 ( 0.467)	Data  0.001 ( 0.069)	Loss 1.9189e-03 (1.9718e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.03 (  0.07)
+Epoch: [23][190/219]	Time  0.399 ( 0.464)	Data  0.001 ( 0.065)	Loss 3.8647e-03 (1.9889e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.07 (  0.07)
+Epoch: [23][200/219]	Time  0.394 ( 0.460)	Data  0.001 ( 0.062)	Loss 1.1564e-03 (1.9718e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.02 (  0.07)
+Epoch: [23][210/219]	Time  0.395 ( 0.457)	Data  0.001 ( 0.059)	Loss 2.4922e-03 (1.9645e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.05 (  0.07)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.448 (10.448)
+Test_reference: [10/28]	Time  0.300 ( 1.140)
+Test_reference: [20/28]	Time  0.314 ( 0.694)
+Test_query: [ 0/55]	Time 10.895 ( 0.924)
+Test_query: [10/55]	Time  0.054 ( 0.872)
+Test_query: [20/55]	Time  0.054 ( 0.798)
+Test_query: [30/55]	Time  0.054 ( 0.747)
+Test_query: [40/55]	Time  0.054 ( 0.698)
+Test_query: [50/55]	Time  0.727 ( 0.680)
+Percentage-top1:2.9043280182232345, top5:10.364464692482915, top10:16.40091116173121, top1%:21.184510250569478, time:0.2033238410949707
+start epoch:24, date:2026-07-16 04:04:37.951065
+Epoch: [24][  0/219]	Time 10.544 (10.544)	Data 10.201 (10.201)	Loss 6.4498e-04 (6.4498e-04)	Mean-P   0.72 (  0.72)	Mean-N   0.05 (  0.05)
+Epoch: [24][ 10/219]	Time  0.386 ( 1.320)	Data  0.001 ( 0.929)	Loss 3.5604e-03 (1.5980e-03)	Mean-P   0.72 (  0.73)	Mean-N   0.07 (  0.06)
+Epoch: [24][ 20/219]	Time  0.401 ( 0.882)	Data  0.001 ( 0.487)	Loss 1.4356e-03 (1.4622e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [24][ 30/219]	Time  0.409 ( 0.726)	Data  0.001 ( 0.330)	Loss 2.2838e-03 (1.4583e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.04 (  0.06)
+Epoch: [24][ 40/219]	Time  0.397 ( 0.654)	Data  0.001 ( 0.250)	Loss 4.0609e-04 (1.4936e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.08 (  0.06)
+Epoch: [24][ 50/219]	Time  0.421 ( 0.604)	Data  0.078 ( 0.203)	Loss 1.1201e-03 (1.5723e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.11 (  0.06)
+Epoch: [24][ 60/219]	Time  0.384 ( 0.570)	Data  0.001 ( 0.170)	Loss 3.4043e-03 (1.5276e-03)	Mean-P   0.72 (  0.73)	Mean-N   0.06 (  0.06)
+Epoch: [24][ 70/219]	Time  0.403 ( 0.546)	Data  0.001 ( 0.146)	Loss 1.1957e-03 (1.5794e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [24][ 80/219]	Time  0.408 ( 0.528)	Data  0.001 ( 0.128)	Loss 1.8503e-03 (1.5389e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [24][ 90/219]	Time  0.411 ( 0.514)	Data  0.001 ( 0.114)	Loss 9.0652e-04 (1.6125e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.03 (  0.06)
+Epoch: [24][100/219]	Time  0.394 ( 0.502)	Data  0.001 ( 0.103)	Loss 1.1761e-03 (1.5654e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.03 (  0.06)
+Epoch: [24][110/219]	Time  0.390 ( 0.493)	Data  0.001 ( 0.094)	Loss 1.3107e-03 (1.5493e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.08 (  0.06)
+Epoch: [24][120/219]	Time  0.400 ( 0.486)	Data  0.001 ( 0.086)	Loss 3.4614e-04 (1.5163e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [24][130/219]	Time  0.387 ( 0.479)	Data  0.001 ( 0.080)	Loss 9.8688e-04 (1.5656e-03)	Mean-P   0.72 (  0.73)	Mean-N   0.04 (  0.06)
+Epoch: [24][140/219]	Time  0.403 ( 0.473)	Data  0.001 ( 0.074)	Loss 2.0218e-03 (1.5513e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.03 (  0.06)
+Epoch: [24][150/219]	Time  0.392 ( 0.468)	Data  0.001 ( 0.069)	Loss 1.1716e-03 (1.5078e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.11 (  0.06)
+Epoch: [24][160/219]	Time  0.403 ( 0.463)	Data  0.001 ( 0.065)	Loss 2.2948e-03 (1.5565e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.06 (  0.06)
+Epoch: [24][170/219]	Time  0.401 ( 0.460)	Data  0.001 ( 0.061)	Loss 5.3582e-04 (1.5886e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.06 (  0.06)
+Epoch: [24][180/219]	Time  0.405 ( 0.456)	Data  0.001 ( 0.058)	Loss 2.7643e-03 (1.6068e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.04 (  0.06)
+Epoch: [24][190/219]	Time  0.403 ( 0.453)	Data  0.001 ( 0.055)	Loss 2.4645e-03 (1.6353e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.03 (  0.06)
+Epoch: [24][200/219]	Time  0.405 ( 0.451)	Data  0.001 ( 0.052)	Loss 1.1599e-03 (1.6461e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [24][210/219]	Time  0.402 ( 0.448)	Data  0.001 ( 0.050)	Loss 4.3975e-03 (1.6706e-03)	Mean-P   0.72 (  0.73)	Mean-N   0.07 (  0.06)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.626 (10.626)
+Test_reference: [10/28]	Time  0.289 ( 1.153)
+Test_reference: [20/28]	Time  0.295 ( 0.703)
+Test_query: [ 0/55]	Time 10.845 ( 0.928)
+Test_query: [10/55]	Time  0.054 ( 0.861)
+Test_query: [20/55]	Time  0.054 ( 0.790)
+Test_query: [30/55]	Time  0.054 ( 0.740)
+Test_query: [40/55]	Time  0.054 ( 0.694)
+Test_query: [50/55]	Time  0.470 ( 0.674)
+Percentage-top1:2.9612756264236904, top5:9.624145785876994, top10:14.92027334851936, top1%:20.615034168564918, time:0.2269604206085205
+start epoch:25, date:2026-07-16 04:07:14.708381
+Epoch: [25][  0/219]	Time 11.143 (11.143)	Data 10.807 (10.807)	Loss 1.6106e-03 (1.6106e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.03 (  0.03)
+Epoch: [25][ 10/219]	Time  0.398 ( 1.387)	Data  0.001 ( 0.998)	Loss 1.0411e-03 (1.4991e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.04 (  0.06)
+Epoch: [25][ 20/219]	Time  0.401 ( 0.915)	Data  0.001 ( 0.523)	Loss 9.6555e-04 (1.6535e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [25][ 30/219]	Time  0.400 ( 0.748)	Data  0.001 ( 0.355)	Loss 1.6548e-03 (1.7523e-03)	Mean-P   0.75 (  0.73)	Mean-N   0.06 (  0.06)
+Epoch: [25][ 40/219]	Time  0.393 ( 0.663)	Data  0.001 ( 0.269)	Loss 4.1920e-04 (1.7035e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.03 (  0.06)
+Epoch: [25][ 50/219]	Time  0.393 ( 0.611)	Data  0.001 ( 0.216)	Loss 3.0424e-03 (1.6788e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.06 (  0.06)
+Epoch: [25][ 60/219]	Time  0.390 ( 0.576)	Data  0.002 ( 0.181)	Loss 6.9505e-04 (1.6211e-03)	Mean-P   0.75 (  0.73)	Mean-N   0.10 (  0.06)
+Epoch: [25][ 70/219]	Time  0.394 ( 0.551)	Data  0.001 ( 0.156)	Loss 1.2671e-03 (1.6222e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.08 (  0.06)
+Epoch: [25][ 80/219]	Time  0.391 ( 0.532)	Data  0.002 ( 0.137)	Loss 6.6201e-04 (1.5547e-03)	Mean-P   0.75 (  0.73)	Mean-N   0.14 (  0.06)
+Epoch: [25][ 90/219]	Time  0.405 ( 0.517)	Data  0.001 ( 0.122)	Loss 4.4178e-03 (1.5914e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.07 (  0.06)
+Epoch: [25][100/219]	Time  0.401 ( 0.505)	Data  0.001 ( 0.110)	Loss 2.6906e-03 (1.5755e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [25][110/219]	Time  0.399 ( 0.495)	Data  0.001 ( 0.100)	Loss 3.1440e-04 (1.5771e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.04 (  0.06)
+Epoch: [25][120/219]	Time  0.404 ( 0.487)	Data  0.001 ( 0.092)	Loss 4.4575e-04 (1.5624e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.06 (  0.06)
+Epoch: [25][130/219]	Time  0.393 ( 0.481)	Data  0.002 ( 0.085)	Loss 2.1338e-03 (1.5973e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [25][140/219]	Time  0.399 ( 0.475)	Data  0.001 ( 0.079)	Loss 2.4872e-03 (1.6284e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.04 (  0.06)
+Epoch: [25][150/219]	Time  0.404 ( 0.470)	Data  0.002 ( 0.074)	Loss 7.1325e-04 (1.5979e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [25][160/219]	Time  0.401 ( 0.465)	Data  0.001 ( 0.069)	Loss 4.9142e-03 (1.6249e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.14 (  0.06)
+Epoch: [25][170/219]	Time  0.394 ( 0.461)	Data  0.001 ( 0.065)	Loss 2.4307e-03 (1.6046e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.12 (  0.06)
+Epoch: [25][180/219]	Time  0.394 ( 0.458)	Data  0.001 ( 0.062)	Loss 1.3908e-03 (1.6088e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.06 (  0.06)
+Epoch: [25][190/219]	Time  0.394 ( 0.455)	Data  0.001 ( 0.059)	Loss 1.0510e-03 (1.5991e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.03 (  0.06)
+Epoch: [25][200/219]	Time  0.384 ( 0.452)	Data  0.001 ( 0.056)	Loss 3.8939e-04 (1.5886e-03)	Mean-P   0.74 (  0.73)	Mean-N   0.05 (  0.06)
+Epoch: [25][210/219]	Time  0.390 ( 0.449)	Data  0.002 ( 0.053)	Loss 1.3364e-03 (1.5660e-03)	Mean-P   0.73 (  0.73)	Mean-N   0.05 (  0.06)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.301 (10.301)
+Test_reference: [10/28]	Time  0.315 ( 1.130)
+Test_reference: [20/28]	Time  0.345 ( 0.700)
+Test_query: [ 0/55]	Time 10.763 ( 0.930)
+Test_query: [10/55]	Time  0.054 ( 0.874)
+Test_query: [20/55]	Time  0.054 ( 0.800)
+Test_query: [30/55]	Time  0.054 ( 0.750)
+Test_query: [40/55]	Time  0.054 ( 0.703)
+Test_query: [50/55]	Time  0.280 ( 0.681)
+Percentage-top1:3.1321184510250575, top5:10.421412300683372, top10:15.546697038724375, top1%:20.8997722095672, time:0.20657110214233398
+start epoch:26, date:2026-07-16 04:09:52.386879
+Epoch: [26][  0/219]	Time 10.807 (10.807)	Data 10.420 (10.420)	Loss 2.3477e-03 (2.3477e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.10 (  0.10)
+Epoch: [26][ 10/219]	Time  0.403 ( 1.346)	Data  0.002 ( 0.949)	Loss 4.8886e-04 (9.2161e-04)	Mean-P   0.73 (  0.74)	Mean-N   0.06 (  0.06)
+Epoch: [26][ 20/219]	Time  0.402 ( 0.895)	Data  0.001 ( 0.497)	Loss 2.4219e-04 (9.7681e-04)	Mean-P   0.74 (  0.74)	Mean-N   0.01 (  0.05)
+Epoch: [26][ 30/219]	Time  0.415 ( 0.734)	Data  0.002 ( 0.337)	Loss 2.4620e-03 (1.2033e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.03 (  0.05)
+Epoch: [26][ 40/219]	Time  0.408 ( 0.652)	Data  0.002 ( 0.255)	Loss 2.3586e-03 (1.1823e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.06 (  0.05)
+Epoch: [26][ 50/219]	Time  0.397 ( 0.602)	Data  0.001 ( 0.206)	Loss 9.4104e-04 (1.1729e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.02 (  0.05)
+Epoch: [26][ 60/219]	Time  0.402 ( 0.569)	Data  0.001 ( 0.172)	Loss 4.4377e-03 (1.2370e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.04 (  0.05)
+Epoch: [26][ 70/219]	Time  0.397 ( 0.544)	Data  0.001 ( 0.148)	Loss 1.0116e-03 (1.3253e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.13 (  0.05)
+Epoch: [26][ 80/219]	Time  0.398 ( 0.526)	Data  0.001 ( 0.130)	Loss 7.4063e-04 (1.3215e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.00 (  0.05)
+Epoch: [26][ 90/219]	Time  0.394 ( 0.512)	Data  0.001 ( 0.116)	Loss 2.0783e-03 (1.4085e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.05 (  0.05)
+Epoch: [26][100/219]	Time  0.399 ( 0.501)	Data  0.001 ( 0.104)	Loss 1.2771e-03 (1.3923e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.08 (  0.05)
+Epoch: [26][110/219]	Time  0.393 ( 0.492)	Data  0.001 ( 0.095)	Loss 6.9565e-04 (1.3716e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.09 (  0.05)
+Epoch: [26][120/219]	Time  0.393 ( 0.484)	Data  0.002 ( 0.087)	Loss 7.8368e-04 (1.3828e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.06 (  0.05)
+Epoch: [26][130/219]	Time  0.391 ( 0.477)	Data  0.001 ( 0.081)	Loss 8.8163e-04 (1.3883e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.09 (  0.05)
+Epoch: [26][140/219]	Time  0.404 ( 0.472)	Data  0.001 ( 0.075)	Loss 1.0567e-03 (1.3499e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.08 (  0.06)
+Epoch: [26][150/219]	Time  0.388 ( 0.467)	Data  0.002 ( 0.070)	Loss 3.1184e-03 (1.3754e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.04 (  0.06)
+Epoch: [26][160/219]	Time  0.388 ( 0.462)	Data  0.001 ( 0.066)	Loss 2.0911e-03 (1.3805e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.06 (  0.05)
+Epoch: [26][170/219]	Time  0.400 ( 0.459)	Data  0.001 ( 0.062)	Loss 2.7010e-03 (1.4101e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.08 (  0.06)
+Epoch: [26][180/219]	Time  0.402 ( 0.455)	Data  0.001 ( 0.059)	Loss 4.7409e-04 (1.4036e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.09 (  0.06)
+Epoch: [26][190/219]	Time  0.397 ( 0.452)	Data  0.001 ( 0.056)	Loss 2.3149e-04 (1.3851e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.06 (  0.06)
+Epoch: [26][200/219]	Time  0.402 ( 0.450)	Data  0.001 ( 0.053)	Loss 4.4989e-03 (1.3846e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.07 (  0.06)
+Epoch: [26][210/219]	Time  0.389 ( 0.447)	Data  0.001 ( 0.051)	Loss 2.6713e-03 (1.3912e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.04 (  0.06)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.337 (10.337)
+Test_reference: [10/28]	Time  0.289 ( 1.141)
+Test_reference: [20/28]	Time  0.355 ( 0.701)
+Test_query: [ 0/55]	Time 10.506 ( 0.915)
+Test_query: [10/55]	Time  0.054 ( 0.848)
+Test_query: [20/55]	Time  0.054 ( 0.781)
+Test_query: [30/55]	Time  0.054 ( 0.734)
+Test_query: [40/55]	Time  0.054 ( 0.684)
+Test_query: [50/55]	Time  0.472 ( 0.657)
+Percentage-top1:2.847380410022779, top5:10.763097949886106, top10:15.432801822323464, top1%:21.241457858769934, time:0.1994786262512207
+start epoch:27, date:2026-07-16 04:12:27.161320
+Epoch: [27][  0/219]	Time 10.077 (10.077)	Data  9.701 ( 9.701)	Loss 2.0479e-03 (2.0479e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.04 (  0.04)
+Epoch: [27][ 10/219]	Time  0.404 ( 1.284)	Data  0.013 ( 0.889)	Loss 1.1227e-03 (1.0940e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.04 (  0.05)
+Epoch: [27][ 20/219]	Time  0.391 ( 0.874)	Data  0.001 ( 0.466)	Loss 6.6593e-04 (1.1991e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.05 (  0.04)
+Epoch: [27][ 30/219]	Time  0.399 ( 0.721)	Data  0.001 ( 0.316)	Loss 3.5388e-03 (1.1710e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.07 (  0.05)
+Epoch: [27][ 40/219]	Time  0.389 ( 0.641)	Data  0.001 ( 0.239)	Loss 1.8218e-04 (1.1885e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.03 (  0.05)
+Epoch: [27][ 50/219]	Time  0.391 ( 0.592)	Data  0.002 ( 0.193)	Loss 8.5733e-04 (1.2442e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.10 (  0.05)
+Epoch: [27][ 60/219]	Time  0.392 ( 0.560)	Data  0.001 ( 0.161)	Loss 2.6655e-04 (1.1671e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.05 (  0.05)
+Epoch: [27][ 70/219]	Time  0.402 ( 0.537)	Data  0.002 ( 0.139)	Loss 2.5142e-03 (1.2068e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.02 (  0.05)
+Epoch: [27][ 80/219]	Time  0.399 ( 0.520)	Data  0.001 ( 0.122)	Loss 6.8623e-04 (1.2243e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.02 (  0.05)
+Epoch: [27][ 90/219]	Time  0.402 ( 0.507)	Data  0.001 ( 0.109)	Loss 4.7245e-04 (1.2276e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.08 (  0.05)
+Epoch: [27][100/219]	Time  0.394 ( 0.496)	Data  0.001 ( 0.098)	Loss 8.8850e-04 (1.2389e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.03 (  0.05)
+Epoch: [27][110/219]	Time  0.405 ( 0.488)	Data  0.001 ( 0.089)	Loss 1.1920e-03 (1.2362e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.03 (  0.05)
+Epoch: [27][120/219]	Time  0.393 ( 0.480)	Data  0.002 ( 0.082)	Loss 7.5703e-04 (1.2266e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.05 (  0.05)
+Epoch: [27][130/219]	Time  0.401 ( 0.474)	Data  0.001 ( 0.076)	Loss 3.8774e-04 (1.2438e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.01 (  0.05)
+Epoch: [27][140/219]	Time  0.397 ( 0.469)	Data  0.002 ( 0.071)	Loss 6.7897e-04 (1.2610e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.13 (  0.05)
+Epoch: [27][150/219]	Time  0.411 ( 0.464)	Data  0.001 ( 0.066)	Loss 2.4709e-03 (1.2615e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.05 (  0.05)
+Epoch: [27][160/219]	Time  0.402 ( 0.460)	Data  0.002 ( 0.062)	Loss 1.0996e-03 (1.2909e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.04 (  0.05)
+Epoch: [27][170/219]	Time  0.416 ( 0.456)	Data  0.001 ( 0.058)	Loss 3.9766e-04 (1.2963e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.04 (  0.05)
+Epoch: [27][180/219]	Time  0.387 ( 0.453)	Data  0.002 ( 0.055)	Loss 6.3562e-04 (1.3043e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.04 (  0.05)
+Epoch: [27][190/219]	Time  0.393 ( 0.450)	Data  0.001 ( 0.052)	Loss 4.2048e-04 (1.3318e-03)	Mean-P   0.75 (  0.74)	Mean-N   0.03 (  0.05)
+Epoch: [27][200/219]	Time  0.437 ( 0.448)	Data  0.002 ( 0.050)	Loss 1.0301e-03 (1.3392e-03)	Mean-P   0.73 (  0.74)	Mean-N   0.07 (  0.05)
+Epoch: [27][210/219]	Time  0.397 ( 0.446)	Data  0.002 ( 0.048)	Loss 1.5521e-03 (1.3419e-03)	Mean-P   0.76 (  0.74)	Mean-N   0.03 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.648 (10.648)
+Test_reference: [10/28]	Time  0.300 ( 1.158)
+Test_reference: [20/28]	Time  0.323 ( 0.706)
+Test_query: [ 0/55]	Time 10.825 ( 0.929)
+Test_query: [10/55]	Time  0.054 ( 0.870)
+Test_query: [20/55]	Time  0.054 ( 0.803)
+Test_query: [30/55]	Time  0.054 ( 0.750)
+Test_query: [40/55]	Time  0.054 ( 0.702)
+Test_query: [50/55]	Time  0.731 ( 0.683)
+Percentage-top1:3.3029612756264237, top5:10.079726651480637, top10:15.489749430523919, top1%:21.583143507972665, time:0.19240593910217285
+start epoch:28, date:2026-07-16 04:15:04.148902
+Epoch: [28][  0/219]	Time 11.142 (11.142)	Data 10.797 (10.797)	Loss 3.1483e-03 (3.1483e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.07 (  0.07)
+Epoch: [28][ 10/219]	Time  0.398 ( 1.377)	Data  0.002 ( 0.983)	Loss 3.7782e-03 (1.6346e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.02 (  0.05)
+Epoch: [28][ 20/219]	Time  0.398 ( 0.911)	Data  0.002 ( 0.516)	Loss 1.0272e-03 (1.3896e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.04 (  0.05)
+Epoch: [28][ 30/219]	Time  0.399 ( 0.746)	Data  0.001 ( 0.350)	Loss 4.1193e-03 (1.3662e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [28][ 40/219]	Time  0.397 ( 0.662)	Data  0.001 ( 0.265)	Loss 1.7580e-03 (1.3748e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.06 (  0.06)
+Epoch: [28][ 50/219]	Time  0.395 ( 0.610)	Data  0.001 ( 0.213)	Loss 1.4874e-03 (1.3457e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.13 (  0.06)
+Epoch: [28][ 60/219]	Time  0.393 ( 0.576)	Data  0.001 ( 0.178)	Loss 1.2616e-03 (1.3431e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.06)
+Epoch: [28][ 70/219]	Time  0.392 ( 0.550)	Data  0.001 ( 0.153)	Loss 3.5146e-04 (1.2909e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.06)
+Epoch: [28][ 80/219]	Time  0.414 ( 0.532)	Data  0.001 ( 0.135)	Loss 5.5265e-04 (1.2366e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.08 (  0.05)
+Epoch: [28][ 90/219]	Time  0.394 ( 0.517)	Data  0.001 ( 0.120)	Loss 4.9509e-04 (1.1870e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [28][100/219]	Time  0.393 ( 0.505)	Data  0.001 ( 0.108)	Loss 2.4183e-04 (1.1819e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.07 (  0.05)
+Epoch: [28][110/219]	Time  0.395 ( 0.495)	Data  0.001 ( 0.099)	Loss 1.2045e-03 (1.1601e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [28][120/219]	Time  0.393 ( 0.487)	Data  0.001 ( 0.091)	Loss 1.2003e-03 (1.1509e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [28][130/219]	Time  0.413 ( 0.480)	Data  0.001 ( 0.084)	Loss 4.0073e-04 (1.1338e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.05 (  0.05)
+Epoch: [28][140/219]	Time  0.425 ( 0.475)	Data  0.001 ( 0.078)	Loss 3.2720e-04 (1.1330e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.02 (  0.06)
+Epoch: [28][150/219]	Time  0.391 ( 0.470)	Data  0.001 ( 0.073)	Loss 4.0536e-04 (1.1267e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.08 (  0.06)
+Epoch: [28][160/219]	Time  0.391 ( 0.465)	Data  0.002 ( 0.068)	Loss 9.6882e-04 (1.1305e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.06)
+Epoch: [28][170/219]	Time  0.394 ( 0.461)	Data  0.001 ( 0.064)	Loss 6.4072e-04 (1.1254e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.10 (  0.06)
+Epoch: [28][180/219]	Time  0.398 ( 0.458)	Data  0.001 ( 0.061)	Loss 6.1714e-04 (1.1213e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.06 (  0.06)
+Epoch: [28][190/219]	Time  0.402 ( 0.455)	Data  0.001 ( 0.058)	Loss 1.3476e-03 (1.1043e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.08 (  0.06)
+Epoch: [28][200/219]	Time  0.411 ( 0.452)	Data  0.001 ( 0.055)	Loss 7.0259e-04 (1.0987e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.07 (  0.06)
+Epoch: [28][210/219]	Time  0.392 ( 0.449)	Data  0.002 ( 0.052)	Loss 1.5461e-03 (1.1049e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.06)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.321 (10.321)
+Test_reference: [10/28]	Time  0.285 ( 1.130)
+Test_reference: [20/28]	Time  0.309 ( 0.695)
+Test_query: [ 0/55]	Time 11.028 ( 0.934)
+Test_query: [10/55]	Time  0.054 ( 0.877)
+Test_query: [20/55]	Time  0.054 ( 0.805)
+Test_query: [30/55]	Time  0.054 ( 0.753)
+Test_query: [40/55]	Time  0.055 ( 0.705)
+Test_query: [50/55]	Time  0.188 ( 0.681)
+Percentage-top1:3.1321184510250575, top5:10.193621867881548, top10:15.945330296127564, top1%:22.15261958997722, time:0.1980421543121338
+start epoch:29, date:2026-07-16 04:17:41.935139
+Epoch: [29][  0/219]	Time 11.000 (11.000)	Data 10.650 (10.650)	Loss 1.1690e-03 (1.1690e-03)	Mean-P   0.74 (  0.74)	Mean-N   0.07 (  0.07)
+Epoch: [29][ 10/219]	Time  0.394 ( 1.362)	Data  0.001 ( 0.969)	Loss 1.0296e-03 (1.0630e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.06 (  0.06)
+Epoch: [29][ 20/219]	Time  0.393 ( 0.900)	Data  0.001 ( 0.508)	Loss 1.5302e-04 (1.1594e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.03 (  0.06)
+Epoch: [29][ 30/219]	Time  0.400 ( 0.737)	Data  0.001 ( 0.345)	Loss 1.1876e-03 (1.0534e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.09 (  0.06)
+Epoch: [29][ 40/219]	Time  0.402 ( 0.655)	Data  0.001 ( 0.261)	Loss 1.3920e-03 (1.0582e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.06)
+Epoch: [29][ 50/219]	Time  0.399 ( 0.605)	Data  0.001 ( 0.210)	Loss 9.6497e-04 (1.0251e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.02 (  0.06)
+Epoch: [29][ 60/219]	Time  0.397 ( 0.571)	Data  0.001 ( 0.176)	Loss 2.0909e-04 (1.0019e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.06)
+Epoch: [29][ 70/219]	Time  0.397 ( 0.547)	Data  0.001 ( 0.151)	Loss 1.1727e-03 (9.9318e-04)	Mean-P   0.74 (  0.75)	Mean-N   0.01 (  0.05)
+Epoch: [29][ 80/219]	Time  0.407 ( 0.529)	Data  0.002 ( 0.133)	Loss 1.4841e-03 (1.0020e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.09 (  0.05)
+Epoch: [29][ 90/219]	Time  0.406 ( 0.515)	Data  0.001 ( 0.118)	Loss 4.3457e-04 (1.0725e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.08 (  0.05)
+Epoch: [29][100/219]	Time  0.387 ( 0.504)	Data  0.001 ( 0.107)	Loss 2.8850e-03 (1.0675e-03)	Mean-P   0.75 (  0.75)	Mean-N  -0.01 (  0.05)
+Epoch: [29][110/219]	Time  0.405 ( 0.495)	Data  0.002 ( 0.097)	Loss 7.6133e-04 (1.0421e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [29][120/219]	Time  0.394 ( 0.487)	Data  0.001 ( 0.089)	Loss 1.3422e-03 (1.0556e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [29][130/219]	Time  0.399 ( 0.480)	Data  0.001 ( 0.083)	Loss 8.8986e-04 (1.0450e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.09 (  0.05)
+Epoch: [29][140/219]	Time  0.398 ( 0.474)	Data  0.001 ( 0.077)	Loss 9.1611e-04 (1.0386e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.02 (  0.05)
+Epoch: [29][150/219]	Time  0.406 ( 0.469)	Data  0.001 ( 0.072)	Loss 4.4437e-03 (1.0428e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [29][160/219]	Time  0.395 ( 0.465)	Data  0.001 ( 0.067)	Loss 9.2593e-04 (1.0481e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.07 (  0.05)
+Epoch: [29][170/219]	Time  0.392 ( 0.461)	Data  0.001 ( 0.064)	Loss 1.6964e-03 (1.0734e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [29][180/219]	Time  0.402 ( 0.457)	Data  0.001 ( 0.060)	Loss 6.0527e-04 (1.0991e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [29][190/219]	Time  0.395 ( 0.454)	Data  0.002 ( 0.057)	Loss 1.2344e-03 (1.0787e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [29][200/219]	Time  0.396 ( 0.451)	Data  0.001 ( 0.054)	Loss 3.2162e-03 (1.1051e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [29][210/219]	Time  0.404 ( 0.449)	Data  0.002 ( 0.052)	Loss 4.0712e-04 (1.1110e-03)	Mean-P   0.74 (  0.75)	Mean-N   0.04 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.963 (10.963)
+Test_reference: [10/28]	Time  0.307 ( 1.194)
+Test_reference: [20/28]	Time  0.338 ( 0.724)
+Test_query: [ 0/55]	Time 10.011 ( 0.915)
+Test_query: [10/55]	Time  0.054 ( 0.861)
+Test_query: [20/55]	Time  0.054 ( 0.796)
+Test_query: [30/55]	Time  0.054 ( 0.742)
+Test_query: [40/55]	Time  0.054 ( 0.693)
+Test_query: [50/55]	Time  0.571 ( 0.673)
+Percentage-top1:3.4738041002277904, top5:10.022779043280181, top10:16.11617312072893, top1%:21.4123006833713, time:0.19812607765197754
+start epoch:30, date:2026-07-16 04:20:18.585023
+Epoch: [30][  0/219]	Time 10.835 (10.835)	Data 10.459 (10.459)	Loss 2.0575e-03 (2.0575e-03)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.03)
+Epoch: [30][ 10/219]	Time  0.400 ( 1.367)	Data  0.001 ( 0.952)	Loss 9.7818e-04 (1.1462e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [30][ 20/219]	Time  0.395 ( 0.906)	Data  0.001 ( 0.499)	Loss 4.3079e-04 (1.0833e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.07 (  0.05)
+Epoch: [30][ 30/219]	Time  0.399 ( 0.743)	Data  0.001 ( 0.339)	Loss 9.7806e-04 (1.1618e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.12 (  0.05)
+Epoch: [30][ 40/219]	Time  0.404 ( 0.660)	Data  0.002 ( 0.256)	Loss 1.0819e-03 (1.1500e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [30][ 50/219]	Time  0.391 ( 0.609)	Data  0.001 ( 0.206)	Loss 1.0316e-03 (1.1001e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.07 (  0.05)
+Epoch: [30][ 60/219]	Time  0.385 ( 0.574)	Data  0.001 ( 0.173)	Loss 2.1668e-04 (1.1545e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.02 (  0.05)
+Epoch: [30][ 70/219]	Time  0.398 ( 0.549)	Data  0.002 ( 0.149)	Loss 7.9940e-04 (1.1850e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [30][ 80/219]	Time  0.401 ( 0.531)	Data  0.001 ( 0.130)	Loss 1.8133e-03 (1.1541e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [30][ 90/219]	Time  0.406 ( 0.516)	Data  0.001 ( 0.116)	Loss 1.7825e-03 (1.1577e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.02 (  0.05)
+Epoch: [30][100/219]	Time  0.387 ( 0.504)	Data  0.001 ( 0.105)	Loss 9.6721e-04 (1.1416e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [30][110/219]	Time  0.395 ( 0.495)	Data  0.001 ( 0.095)	Loss 6.0636e-04 (1.1271e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [30][120/219]	Time  0.399 ( 0.487)	Data  0.002 ( 0.088)	Loss 1.0318e-03 (1.0931e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.01 (  0.05)
+Epoch: [30][130/219]	Time  0.406 ( 0.480)	Data  0.001 ( 0.081)	Loss 9.1666e-04 (1.0954e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.05 (  0.05)
+Epoch: [30][140/219]	Time  0.394 ( 0.474)	Data  0.001 ( 0.075)	Loss 7.7632e-04 (1.0845e-03)	Mean-P   0.77 (  0.75)	Mean-N   0.12 (  0.05)
+Epoch: [30][150/219]	Time  0.398 ( 0.469)	Data  0.001 ( 0.071)	Loss 4.4294e-04 (1.1458e-03)	Mean-P   0.73 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [30][160/219]	Time  0.395 ( 0.465)	Data  0.001 ( 0.066)	Loss 2.8637e-03 (1.1287e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [30][170/219]	Time  0.404 ( 0.461)	Data  0.001 ( 0.062)	Loss 3.5344e-04 (1.1061e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [30][180/219]	Time  0.399 ( 0.457)	Data  0.001 ( 0.059)	Loss 2.0798e-04 (1.0832e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.05 (  0.05)
+Epoch: [30][190/219]	Time  0.396 ( 0.454)	Data  0.001 ( 0.056)	Loss 7.3550e-04 (1.0841e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.05 (  0.05)
+Epoch: [30][200/219]	Time  0.401 ( 0.451)	Data  0.001 ( 0.053)	Loss 6.4828e-04 (1.0781e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [30][210/219]	Time  0.389 ( 0.448)	Data  0.001 ( 0.051)	Loss 1.9794e-03 (1.0794e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.371 (10.371)
+Test_reference: [10/28]	Time  0.329 ( 1.140)
+Test_reference: [20/28]	Time  0.301 ( 0.695)
+Test_query: [ 0/55]	Time 10.958 ( 0.927)
+Test_query: [10/55]	Time  0.054 ( 0.865)
+Test_query: [20/55]	Time  0.054 ( 0.794)
+Test_query: [30/55]	Time  0.054 ( 0.747)
+Test_query: [40/55]	Time  0.054 ( 0.701)
+Test_query: [50/55]	Time  0.054 ( 0.673)
+Percentage-top1:3.189066059225513, top5:10.136674259681094, top10:16.059225512528474, top1%:21.4123006833713, time:0.1971282958984375
+start epoch:31, date:2026-07-16 04:22:55.673395
+Epoch: [31][  0/219]	Time 11.016 (11.016)	Data 10.462 (10.462)	Loss 1.9020e-03 (1.9020e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.03)
+Epoch: [31][ 10/219]	Time  0.397 ( 1.363)	Data  0.001 ( 0.952)	Loss 7.4325e-04 (1.0149e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.08 (  0.04)
+Epoch: [31][ 20/219]	Time  0.396 ( 0.902)	Data  0.001 ( 0.499)	Loss 1.2074e-03 (1.1073e-03)	Mean-P   0.76 (  0.75)	Mean-N   0.07 (  0.04)
+Epoch: [31][ 30/219]	Time  0.395 ( 0.739)	Data  0.001 ( 0.339)	Loss 6.7645e-04 (1.1350e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.10 (  0.05)
+Epoch: [31][ 40/219]	Time  0.395 ( 0.656)	Data  0.003 ( 0.256)	Loss 1.9655e-03 (1.0588e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.08 (  0.05)
+Epoch: [31][ 50/219]	Time  0.404 ( 0.607)	Data  0.001 ( 0.206)	Loss 1.6683e-04 (1.0132e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [31][ 60/219]	Time  0.387 ( 0.572)	Data  0.001 ( 0.173)	Loss 4.2652e-04 (9.5976e-04)	Mean-P   0.76 (  0.75)	Mean-N   0.00 (  0.04)
+Epoch: [31][ 70/219]	Time  0.404 ( 0.547)	Data  0.001 ( 0.149)	Loss 4.1757e-04 (1.0182e-03)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.04)
+Epoch: [31][ 80/219]	Time  0.398 ( 0.528)	Data  0.001 ( 0.130)	Loss 6.0976e-04 (9.7401e-04)	Mean-P   0.74 (  0.75)	Mean-N   0.02 (  0.04)
+Epoch: [31][ 90/219]	Time  0.411 ( 0.514)	Data  0.001 ( 0.116)	Loss 8.4788e-04 (9.6285e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.04)
+Epoch: [31][100/219]	Time  0.404 ( 0.503)	Data  0.001 ( 0.105)	Loss 1.9646e-03 (9.5238e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.07 (  0.05)
+Epoch: [31][110/219]	Time  0.398 ( 0.494)	Data  0.001 ( 0.096)	Loss 5.4622e-04 (9.3426e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.07 (  0.05)
+Epoch: [31][120/219]	Time  0.397 ( 0.486)	Data  0.001 ( 0.088)	Loss 1.2758e-03 (9.3576e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [31][130/219]	Time  0.393 ( 0.479)	Data  0.002 ( 0.081)	Loss 3.4457e-03 (9.4803e-04)	Mean-P   0.76 (  0.75)	Mean-N   0.03 (  0.05)
+Epoch: [31][140/219]	Time  0.416 ( 0.474)	Data  0.001 ( 0.075)	Loss 4.1823e-04 (9.3598e-04)	Mean-P   0.76 (  0.75)	Mean-N   0.03 (  0.04)
+Epoch: [31][150/219]	Time  0.388 ( 0.468)	Data  0.001 ( 0.071)	Loss 6.2413e-04 (9.1735e-04)	Mean-P   0.76 (  0.75)	Mean-N   0.03 (  0.04)
+Epoch: [31][160/219]	Time  0.393 ( 0.464)	Data  0.002 ( 0.066)	Loss 7.4255e-04 (9.1799e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.08 (  0.04)
+Epoch: [31][170/219]	Time  0.405 ( 0.460)	Data  0.001 ( 0.062)	Loss 3.1763e-04 (9.1574e-04)	Mean-P   0.74 (  0.75)	Mean-N   0.07 (  0.05)
+Epoch: [31][180/219]	Time  0.387 ( 0.457)	Data  0.001 ( 0.059)	Loss 6.7649e-04 (9.4497e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.06 (  0.05)
+Epoch: [31][190/219]	Time  0.401 ( 0.454)	Data  0.001 ( 0.056)	Loss 3.4094e-04 (9.5268e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [31][200/219]	Time  0.416 ( 0.451)	Data  0.001 ( 0.053)	Loss 5.7569e-04 (9.5299e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.04 (  0.05)
+Epoch: [31][210/219]	Time  0.389 ( 0.449)	Data  0.001 ( 0.051)	Loss 9.2957e-04 (9.5130e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.02 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.590 (10.590)
+Test_reference: [10/28]	Time  0.293 ( 1.163)
+Test_reference: [20/28]	Time  0.313 ( 0.710)
+Test_query: [ 0/55]	Time 10.909 ( 0.938)
+Test_query: [10/55]	Time  0.054 ( 0.877)
+Test_query: [20/55]	Time  0.054 ( 0.793)
+Test_query: [30/55]	Time  0.054 ( 0.744)
+Test_query: [40/55]	Time  0.054 ( 0.699)
+Test_query: [50/55]	Time  0.574 ( 0.677)
+Percentage-top1:3.4738041002277904, top5:10.250569476082005, top10:15.888382687927107, top1%:21.981776765375855, time:0.18506336212158203
+start epoch:32, date:2026-07-16 04:25:32.757332
+Epoch: [32][  0/219]	Time 10.910 (10.910)	Data 10.489 (10.489)	Loss 1.5850e-03 (1.5850e-03)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [32][ 10/219]	Time  0.403 ( 1.358)	Data  0.002 ( 0.961)	Loss 3.7084e-04 (1.0670e-03)	Mean-P   0.75 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [32][ 20/219]	Time  0.396 ( 0.900)	Data  0.001 ( 0.504)	Loss 1.2510e-03 (8.9357e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [32][ 30/219]	Time  0.404 ( 0.738)	Data  0.001 ( 0.342)	Loss 5.1722e-04 (9.2588e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.10 (  0.05)
+Epoch: [32][ 40/219]	Time  0.391 ( 0.655)	Data  0.001 ( 0.259)	Loss 2.6812e-03 (9.4417e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.14 (  0.05)
+Epoch: [32][ 50/219]	Time  0.393 ( 0.604)	Data  0.001 ( 0.208)	Loss 5.8493e-04 (9.8975e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [32][ 60/219]	Time  0.404 ( 0.570)	Data  0.001 ( 0.174)	Loss 4.4971e-04 (1.0247e-03)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.04)
+Epoch: [32][ 70/219]	Time  0.390 ( 0.545)	Data  0.001 ( 0.150)	Loss 6.2422e-04 (9.7601e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [32][ 80/219]	Time  0.399 ( 0.527)	Data  0.002 ( 0.132)	Loss 2.1064e-04 (9.5280e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [32][ 90/219]	Time  0.391 ( 0.513)	Data  0.001 ( 0.117)	Loss 1.1389e-03 (9.7871e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [32][100/219]	Time  0.416 ( 0.501)	Data  0.001 ( 0.106)	Loss 1.3407e-03 (9.5380e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [32][110/219]	Time  0.397 ( 0.492)	Data  0.001 ( 0.096)	Loss 2.0758e-03 (9.7153e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.05)
+Epoch: [32][120/219]	Time  0.391 ( 0.484)	Data  0.001 ( 0.089)	Loss 1.3314e-03 (9.8617e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.12 (  0.05)
+Epoch: [32][130/219]	Time  0.393 ( 0.478)	Data  0.001 ( 0.082)	Loss 1.1092e-03 (9.8407e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [32][140/219]	Time  0.391 ( 0.472)	Data  0.001 ( 0.076)	Loss 1.2283e-03 (9.6167e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [32][150/219]	Time  0.403 ( 0.467)	Data  0.001 ( 0.071)	Loss 3.8997e-04 (9.5461e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [32][160/219]	Time  0.405 ( 0.463)	Data  0.001 ( 0.067)	Loss 7.7623e-04 (9.3297e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [32][170/219]	Time  0.410 ( 0.460)	Data  0.001 ( 0.063)	Loss 2.0736e-04 (9.5364e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [32][180/219]	Time  0.394 ( 0.456)	Data  0.001 ( 0.060)	Loss 1.5585e-03 (9.5598e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [32][190/219]	Time  0.401 ( 0.453)	Data  0.001 ( 0.057)	Loss 1.6096e-03 (9.6600e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [32][200/219]	Time  0.387 ( 0.450)	Data  0.001 ( 0.054)	Loss 4.6123e-04 (9.6341e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [32][210/219]	Time  0.394 ( 0.448)	Data  0.002 ( 0.051)	Loss 4.3283e-04 (9.5369e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.524 (10.524)
+Test_reference: [10/28]	Time  0.303 ( 1.149)
+Test_reference: [20/28]	Time  0.313 ( 0.702)
+Test_query: [ 0/55]	Time 10.924 ( 0.927)
+Test_query: [10/55]	Time  0.054 ( 0.867)
+Test_query: [20/55]	Time  0.053 ( 0.794)
+Test_query: [30/55]	Time  0.054 ( 0.746)
+Test_query: [40/55]	Time  0.054 ( 0.699)
+Test_query: [50/55]	Time  0.515 ( 0.680)
+Percentage-top1:3.2460136674259683, top5:10.592255125284739, top10:16.059225512528474, top1%:21.697038724373577, time:0.2267615795135498
+start epoch:33, date:2026-07-16 04:28:09.822282
+Epoch: [33][  0/219]	Time 11.032 (11.032)	Data 10.691 (10.691)	Loss 2.5813e-03 (2.5813e-03)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.06)
+Epoch: [33][ 10/219]	Time  0.401 ( 1.364)	Data  0.001 ( 0.977)	Loss 3.6857e-04 (8.4817e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.06)
+Epoch: [33][ 20/219]	Time  0.404 ( 0.904)	Data  0.001 ( 0.512)	Loss 1.0049e-03 (8.1445e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [33][ 30/219]	Time  0.403 ( 0.741)	Data  0.001 ( 0.348)	Loss 6.1425e-04 (8.4023e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [33][ 40/219]	Time  0.397 ( 0.658)	Data  0.001 ( 0.263)	Loss 4.7374e-04 (8.6255e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [33][ 50/219]	Time  0.397 ( 0.607)	Data  0.001 ( 0.212)	Loss 7.2161e-04 (8.6534e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.05)
+Epoch: [33][ 60/219]	Time  0.409 ( 0.573)	Data  0.002 ( 0.177)	Loss 5.1322e-04 (8.5878e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.05)
+Epoch: [33][ 70/219]	Time  0.400 ( 0.549)	Data  0.001 ( 0.153)	Loss 9.0503e-04 (8.1170e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.09 (  0.05)
+Epoch: [33][ 80/219]	Time  0.395 ( 0.530)	Data  0.001 ( 0.134)	Loss 6.4610e-04 (8.4853e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [33][ 90/219]	Time  0.396 ( 0.515)	Data  0.001 ( 0.119)	Loss 6.4405e-04 (8.1133e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [33][100/219]	Time  0.399 ( 0.503)	Data  0.001 ( 0.108)	Loss 1.4071e-03 (8.5047e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [33][110/219]	Time  0.390 ( 0.493)	Data  0.003 ( 0.098)	Loss 1.6979e-03 (8.5470e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.01 (  0.05)
+Epoch: [33][120/219]	Time  0.425 ( 0.486)	Data  0.001 ( 0.090)	Loss 1.1157e-03 (8.5267e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.11 (  0.05)
+Epoch: [33][130/219]	Time  0.398 ( 0.479)	Data  0.001 ( 0.083)	Loss 7.9043e-04 (8.4725e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [33][140/219]	Time  0.393 ( 0.474)	Data  0.001 ( 0.077)	Loss 1.7764e-03 (8.5594e-04)	Mean-P   0.76 (  0.76)	Mean-N  -0.00 (  0.05)
+Epoch: [33][150/219]	Time  0.394 ( 0.469)	Data  0.002 ( 0.072)	Loss 4.7707e-04 (8.6889e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [33][160/219]	Time  0.407 ( 0.464)	Data  0.001 ( 0.068)	Loss 5.3771e-04 (8.6394e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [33][170/219]	Time  0.402 ( 0.460)	Data  0.001 ( 0.064)	Loss 1.3130e-03 (8.7468e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [33][180/219]	Time  0.390 ( 0.457)	Data  0.001 ( 0.061)	Loss 1.6377e-03 (8.8263e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [33][190/219]	Time  0.387 ( 0.454)	Data  0.001 ( 0.058)	Loss 1.6839e-04 (8.8216e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [33][200/219]	Time  0.412 ( 0.451)	Data  0.001 ( 0.055)	Loss 7.6988e-04 (8.9540e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [33][210/219]	Time  0.392 ( 0.448)	Data  0.002 ( 0.052)	Loss 3.3874e-04 (8.9075e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.541 (10.541)
+Test_reference: [10/28]	Time  0.300 ( 1.158)
+Test_reference: [20/28]	Time  0.298 ( 0.703)
+Test_query: [ 0/55]	Time 11.473 ( 0.950)
+Test_query: [10/55]	Time  0.054 ( 0.886)
+Test_query: [20/55]	Time  0.054 ( 0.811)
+Test_query: [30/55]	Time  0.054 ( 0.759)
+Test_query: [40/55]	Time  0.182 ( 0.713)
+Test_query: [50/55]	Time  0.628 ( 0.686)
+Percentage-top1:3.5876993166287017, top5:10.82004555808656, top10:16.40091116173121, top1%:21.355353075170843, time:0.20808649063110352
+start epoch:34, date:2026-07-16 04:30:47.886339
+Epoch: [34][  0/219]	Time 11.210 (11.210)	Data 10.867 (10.867)	Loss 4.1031e-04 (4.1031e-04)	Mean-P   0.74 (  0.74)	Mean-N   0.04 (  0.04)
+Epoch: [34][ 10/219]	Time  0.393 ( 1.382)	Data  0.002 ( 0.993)	Loss 8.8031e-04 (7.2987e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.08 (  0.05)
+Epoch: [34][ 20/219]	Time  0.417 ( 0.914)	Data  0.002 ( 0.521)	Loss 8.9924e-04 (6.8262e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [34][ 30/219]	Time  0.406 ( 0.747)	Data  0.001 ( 0.353)	Loss 7.7984e-04 (7.1857e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.05)
+Epoch: [34][ 40/219]	Time  0.392 ( 0.663)	Data  0.002 ( 0.267)	Loss 8.2238e-04 (7.5244e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [34][ 50/219]	Time  0.422 ( 0.612)	Data  0.001 ( 0.215)	Loss 4.5607e-04 (7.1379e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [34][ 60/219]	Time  0.419 ( 0.577)	Data  0.001 ( 0.180)	Loss 3.1552e-04 (7.6776e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [34][ 70/219]	Time  0.391 ( 0.552)	Data  0.001 ( 0.155)	Loss 5.3720e-04 (7.8070e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [34][ 80/219]	Time  0.399 ( 0.534)	Data  0.002 ( 0.136)	Loss 2.4646e-04 (7.6190e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [34][ 90/219]	Time  0.390 ( 0.519)	Data  0.001 ( 0.121)	Loss 2.9570e-04 (8.1785e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [34][100/219]	Time  0.383 ( 0.506)	Data  0.001 ( 0.109)	Loss 3.4862e-04 (8.1455e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [34][110/219]	Time  0.405 ( 0.497)	Data  0.001 ( 0.100)	Loss 7.5782e-04 (8.0071e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [34][120/219]	Time  0.407 ( 0.489)	Data  0.002 ( 0.092)	Loss 1.1769e-03 (8.2154e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [34][130/219]	Time  0.409 ( 0.482)	Data  0.001 ( 0.085)	Loss 1.3659e-03 (8.1595e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [34][140/219]	Time  0.400 ( 0.476)	Data  0.001 ( 0.079)	Loss 1.1617e-03 (8.2436e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [34][150/219]	Time  0.405 ( 0.471)	Data  0.002 ( 0.074)	Loss 5.9208e-04 (8.3633e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [34][160/219]	Time  0.406 ( 0.467)	Data  0.002 ( 0.069)	Loss 2.2095e-04 (8.4711e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [34][170/219]	Time  0.391 ( 0.463)	Data  0.001 ( 0.065)	Loss 8.8121e-04 (8.4473e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.09 (  0.05)
+Epoch: [34][180/219]	Time  0.385 ( 0.459)	Data  0.001 ( 0.062)	Loss 1.9619e-04 (8.2735e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [34][190/219]	Time  0.401 ( 0.456)	Data  0.001 ( 0.059)	Loss 4.7008e-04 (8.3457e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [34][200/219]	Time  0.407 ( 0.453)	Data  0.002 ( 0.056)	Loss 3.1755e-04 (8.2323e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [34][210/219]	Time  0.391 ( 0.450)	Data  0.001 ( 0.053)	Loss 4.4224e-04 (8.2634e-04)	Mean-P   0.76 (  0.76)	Mean-N  -0.00 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.567 (10.567)
+Test_reference: [10/28]	Time  0.207 ( 1.147)
+Test_reference: [20/28]	Time  0.291 ( 0.704)
+Test_query: [ 0/55]	Time 10.868 ( 0.935)
+Test_query: [10/55]	Time  0.054 ( 0.869)
+Test_query: [20/55]	Time  0.054 ( 0.796)
+Test_query: [30/55]	Time  0.054 ( 0.745)
+Test_query: [40/55]	Time  0.054 ( 0.700)
+Test_query: [50/55]	Time  0.409 ( 0.677)
+Percentage-top1:3.7015945330296125, top5:10.535307517084282, top10:16.059225512528474, top1%:21.526195899772212, time:0.20145821571350098
+start epoch:35, date:2026-07-16 04:33:25.666575
+Epoch: [35][  0/219]	Time 10.975 (10.975)	Data 10.626 (10.626)	Loss 3.2662e-04 (3.2662e-04)	Mean-P   0.75 (  0.75)	Mean-N   0.05 (  0.05)
+Epoch: [35][ 10/219]	Time  0.397 ( 1.359)	Data  0.001 ( 0.967)	Loss 8.1619e-04 (9.9232e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [35][ 20/219]	Time  0.387 ( 0.901)	Data  0.002 ( 0.507)	Loss 4.8003e-04 (8.0282e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [35][ 30/219]	Time  0.402 ( 0.739)	Data  0.002 ( 0.344)	Loss 2.2669e-03 (7.8047e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [35][ 40/219]	Time  0.383 ( 0.656)	Data  0.001 ( 0.261)	Loss 4.2487e-04 (7.9517e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [35][ 50/219]	Time  0.418 ( 0.606)	Data  0.001 ( 0.210)	Loss 8.3096e-04 (7.3488e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.11 (  0.04)
+Epoch: [35][ 60/219]	Time  0.402 ( 0.572)	Data  0.002 ( 0.176)	Loss 4.7703e-04 (7.5457e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [35][ 70/219]	Time  0.392 ( 0.547)	Data  0.001 ( 0.151)	Loss 2.1274e-03 (7.8143e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.08 (  0.04)
+Epoch: [35][ 80/219]	Time  0.401 ( 0.528)	Data  0.001 ( 0.133)	Loss 1.3850e-03 (7.7617e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.13 (  0.04)
+Epoch: [35][ 90/219]	Time  0.398 ( 0.514)	Data  0.001 ( 0.118)	Loss 4.2060e-04 (7.5395e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [35][100/219]	Time  0.412 ( 0.502)	Data  0.001 ( 0.107)	Loss 3.9182e-04 (7.7663e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [35][110/219]	Time  0.400 ( 0.493)	Data  0.001 ( 0.097)	Loss 3.0909e-04 (7.9005e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [35][120/219]	Time  0.405 ( 0.486)	Data  0.002 ( 0.089)	Loss 7.4769e-04 (7.9686e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [35][130/219]	Time  0.387 ( 0.479)	Data  0.001 ( 0.083)	Loss 6.2548e-04 (7.8444e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [35][140/219]	Time  0.402 ( 0.473)	Data  0.001 ( 0.077)	Loss 2.1461e-04 (7.7237e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [35][150/219]	Time  0.394 ( 0.468)	Data  0.001 ( 0.072)	Loss 1.0054e-03 (7.5473e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.10 (  0.05)
+Epoch: [35][160/219]	Time  0.395 ( 0.463)	Data  0.001 ( 0.067)	Loss 1.8716e-03 (8.2034e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [35][170/219]	Time  0.393 ( 0.460)	Data  0.002 ( 0.064)	Loss 2.1254e-04 (8.1104e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [35][180/219]	Time  0.414 ( 0.456)	Data  0.001 ( 0.060)	Loss 2.3847e-04 (8.1534e-04)	Mean-P   0.76 (  0.76)	Mean-N  -0.00 (  0.05)
+Epoch: [35][190/219]	Time  0.414 ( 0.453)	Data  0.001 ( 0.057)	Loss 1.1901e-03 (8.4063e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [35][200/219]	Time  0.391 ( 0.451)	Data  0.001 ( 0.054)	Loss 5.3611e-04 (8.4269e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [35][210/219]	Time  0.406 ( 0.448)	Data  0.001 ( 0.052)	Loss 2.0491e-04 (8.3562e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.577 (10.577)
+Test_reference: [10/28]	Time  0.224 ( 1.147)
+Test_reference: [20/28]	Time  0.225 ( 0.703)
+Test_query: [ 0/55]	Time 10.808 ( 0.927)
+Test_query: [10/55]	Time  0.054 ( 0.869)
+Test_query: [20/55]	Time  0.054 ( 0.798)
+Test_query: [30/55]	Time  0.054 ( 0.747)
+Test_query: [40/55]	Time  0.054 ( 0.702)
+Test_query: [50/55]	Time  0.623 ( 0.680)
+Percentage-top1:3.530751708428246, top5:10.70615034168565, top10:16.002277904328018, top1%:21.981776765375855, time:0.2119753360748291
+start epoch:36, date:2026-07-16 04:36:03.013746
+Epoch: [36][  0/219]	Time 10.608 (10.608)	Data 10.273 (10.273)	Loss 1.8515e-03 (1.8515e-03)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.07)
+Epoch: [36][ 10/219]	Time  0.393 ( 1.329)	Data  0.001 ( 0.935)	Loss 2.6612e-04 (8.6701e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [36][ 20/219]	Time  0.402 ( 0.884)	Data  0.001 ( 0.491)	Loss 8.2263e-04 (7.1132e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.10 (  0.05)
+Epoch: [36][ 30/219]	Time  0.390 ( 0.727)	Data  0.001 ( 0.333)	Loss 9.4686e-04 (6.9484e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [36][ 40/219]	Time  0.405 ( 0.647)	Data  0.001 ( 0.252)	Loss 1.1690e-03 (6.6771e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [36][ 50/219]	Time  0.390 ( 0.598)	Data  0.002 ( 0.203)	Loss 2.2110e-03 (6.5888e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [36][ 60/219]	Time  0.397 ( 0.566)	Data  0.001 ( 0.170)	Loss 3.8094e-04 (6.5239e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [36][ 70/219]	Time  0.401 ( 0.543)	Data  0.001 ( 0.146)	Loss 2.0105e-04 (6.9388e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+Epoch: [36][ 80/219]	Time  0.397 ( 0.525)	Data  0.002 ( 0.128)	Loss 6.2696e-04 (6.8704e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.10 (  0.05)
+Epoch: [36][ 90/219]	Time  0.388 ( 0.511)	Data  0.001 ( 0.114)	Loss 3.9128e-04 (6.6847e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [36][100/219]	Time  0.396 ( 0.500)	Data  0.001 ( 0.103)	Loss 2.3414e-04 (6.6324e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [36][110/219]	Time  0.396 ( 0.492)	Data  0.001 ( 0.094)	Loss 2.8476e-04 (6.6760e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.08 (  0.05)
+Epoch: [36][120/219]	Time  0.404 ( 0.484)	Data  0.001 ( 0.086)	Loss 1.1040e-03 (6.8787e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.05)
+Epoch: [36][130/219]	Time  0.408 ( 0.477)	Data  0.001 ( 0.080)	Loss 2.2214e-04 (6.9328e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [36][140/219]	Time  0.388 ( 0.472)	Data  0.002 ( 0.074)	Loss 7.5288e-04 (6.9968e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [36][150/219]	Time  0.397 ( 0.467)	Data  0.001 ( 0.070)	Loss 3.9322e-04 (6.9106e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [36][160/219]	Time  0.394 ( 0.463)	Data  0.001 ( 0.065)	Loss 1.4418e-03 (7.0518e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.06 (  0.05)
+Epoch: [36][170/219]	Time  0.404 ( 0.459)	Data  0.001 ( 0.062)	Loss 5.5171e-04 (7.2474e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.05)
+Epoch: [36][180/219]	Time  0.387 ( 0.455)	Data  0.002 ( 0.058)	Loss 5.6102e-04 (7.3390e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.08 (  0.05)
+Epoch: [36][190/219]	Time  0.416 ( 0.453)	Data  0.002 ( 0.055)	Loss 1.8127e-04 (7.3337e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [36][200/219]	Time  0.393 ( 0.450)	Data  0.001 ( 0.053)	Loss 3.5529e-04 (7.4739e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.05)
+Epoch: [36][210/219]	Time  0.393 ( 0.447)	Data  0.001 ( 0.050)	Loss 3.4926e-04 (7.2997e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.365 (10.365)
+Test_reference: [10/28]	Time  0.263 ( 1.120)
+Test_reference: [20/28]	Time  0.285 ( 0.676)
+Test_query: [ 0/55]	Time 10.941 ( 0.913)
+Test_query: [10/55]	Time  0.054 ( 0.862)
+Test_query: [20/55]	Time  0.054 ( 0.793)
+Test_query: [30/55]	Time  0.054 ( 0.747)
+Test_query: [40/55]	Time  0.054 ( 0.702)
+Test_query: [50/55]	Time  0.054 ( 0.675)
+Percentage-top1:3.8154897494305238, top5:10.876993166287017, top10:16.059225512528474, top1%:21.810933940774486, time:0.20568132400512695
+start epoch:37, date:2026-07-16 04:38:40.433609
+Epoch: [37][  0/219]	Time 11.106 (11.106)	Data 10.756 (10.756)	Loss 1.1810e-03 (1.1810e-03)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.01)
+Epoch: [37][ 10/219]	Time  0.389 ( 1.373)	Data  0.001 ( 0.979)	Loss 1.2586e-04 (4.5350e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.03)
+Epoch: [37][ 20/219]	Time  0.399 ( 0.910)	Data  0.001 ( 0.513)	Loss 7.2182e-04 (5.6442e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][ 30/219]	Time  0.397 ( 0.746)	Data  0.001 ( 0.348)	Loss 3.5231e-04 (6.0010e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][ 40/219]	Time  0.390 ( 0.661)	Data  0.002 ( 0.264)	Loss 9.2243e-04 (5.9983e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][ 50/219]	Time  0.398 ( 0.610)	Data  0.001 ( 0.212)	Loss 5.0261e-04 (6.8192e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][ 60/219]	Time  0.411 ( 0.576)	Data  0.001 ( 0.178)	Loss 3.0540e-04 (6.6692e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [37][ 70/219]	Time  0.397 ( 0.551)	Data  0.001 ( 0.153)	Loss 4.4751e-04 (6.7181e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [37][ 80/219]	Time  0.397 ( 0.531)	Data  0.001 ( 0.134)	Loss 1.0148e-03 (6.6325e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [37][ 90/219]	Time  0.403 ( 0.517)	Data  0.001 ( 0.120)	Loss 1.1232e-03 (6.7949e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.09 (  0.04)
+Epoch: [37][100/219]	Time  0.397 ( 0.505)	Data  0.001 ( 0.108)	Loss 8.1869e-04 (6.9113e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [37][110/219]	Time  0.387 ( 0.495)	Data  0.001 ( 0.098)	Loss 3.7072e-04 (6.9508e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.08 (  0.04)
+Epoch: [37][120/219]	Time  0.396 ( 0.487)	Data  0.001 ( 0.090)	Loss 3.3761e-04 (7.2085e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][130/219]	Time  0.412 ( 0.481)	Data  0.001 ( 0.083)	Loss 4.3109e-03 (7.6002e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [37][140/219]	Time  0.397 ( 0.475)	Data  0.001 ( 0.078)	Loss 7.0510e-04 (7.8285e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.00 (  0.04)
+Epoch: [37][150/219]	Time  0.404 ( 0.470)	Data  0.001 ( 0.073)	Loss 5.8003e-04 (7.7705e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][160/219]	Time  0.384 ( 0.465)	Data  0.002 ( 0.068)	Loss 6.9820e-04 (7.7559e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][170/219]	Time  0.419 ( 0.462)	Data  0.002 ( 0.064)	Loss 9.1662e-04 (7.7001e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [37][180/219]	Time  0.406 ( 0.458)	Data  0.001 ( 0.061)	Loss 9.6004e-04 (7.7058e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][190/219]	Time  0.400 ( 0.455)	Data  0.001 ( 0.058)	Loss 1.2604e-03 (8.1186e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [37][200/219]	Time  0.409 ( 0.452)	Data  0.002 ( 0.055)	Loss 2.6237e-04 (8.0299e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [37][210/219]	Time  0.392 ( 0.450)	Data  0.001 ( 0.052)	Loss 3.5774e-04 (7.9215e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.04)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.348 (10.348)
+Test_reference: [10/28]	Time  0.273 ( 1.130)
+Test_reference: [20/28]	Time  0.237 ( 0.690)
+Test_query: [ 0/55]	Time 11.075 ( 0.928)
+Test_query: [10/55]	Time  0.054 ( 0.871)
+Test_query: [20/55]	Time  0.054 ( 0.798)
+Test_query: [30/55]	Time  0.054 ( 0.751)
+Test_query: [40/55]	Time  0.054 ( 0.703)
+Test_query: [50/55]	Time  0.491 ( 0.682)
+Percentage-top1:3.5876993166287017, top5:10.649202733485193, top10:16.343963553530752, top1%:22.209567198177677, time:0.2381904125213623
+start epoch:38, date:2026-07-16 04:41:18.072558
+Epoch: [38][  0/219]	Time 10.723 (10.723)	Data 10.379 (10.379)	Loss 5.3592e-04 (5.3592e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.11 (  0.11)
+Epoch: [38][ 10/219]	Time  0.402 ( 1.335)	Data  0.001 ( 0.945)	Loss 4.6514e-04 (9.0807e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.07 (  0.04)
+Epoch: [38][ 20/219]	Time  0.394 ( 0.889)	Data  0.001 ( 0.496)	Loss 4.8637e-04 (6.5233e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [38][ 30/219]	Time  0.394 ( 0.731)	Data  0.001 ( 0.336)	Loss 3.1293e-03 (7.9209e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [38][ 40/219]	Time  0.400 ( 0.648)	Data  0.002 ( 0.255)	Loss 7.6378e-04 (8.5915e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [38][ 50/219]	Time  0.392 ( 0.599)	Data  0.001 ( 0.205)	Loss 9.8003e-04 (7.8945e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [38][ 60/219]	Time  0.388 ( 0.566)	Data  0.001 ( 0.171)	Loss 9.0124e-04 (7.5962e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [38][ 70/219]	Time  0.395 ( 0.542)	Data  0.001 ( 0.148)	Loss 1.9894e-04 (7.2453e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [38][ 80/219]	Time  0.391 ( 0.524)	Data  0.001 ( 0.129)	Loss 1.1157e-03 (7.2714e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [38][ 90/219]	Time  0.395 ( 0.511)	Data  0.001 ( 0.115)	Loss 5.1909e-04 (7.2027e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [38][100/219]	Time  0.406 ( 0.500)	Data  0.002 ( 0.104)	Loss 1.5546e-04 (7.2629e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.08 (  0.04)
+Epoch: [38][110/219]	Time  0.383 ( 0.490)	Data  0.001 ( 0.095)	Loss 4.3544e-04 (7.1963e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [38][120/219]	Time  0.405 ( 0.483)	Data  0.001 ( 0.087)	Loss 2.2737e-04 (7.1140e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.01 (  0.04)
+Epoch: [38][130/219]	Time  0.410 ( 0.476)	Data  0.001 ( 0.081)	Loss 7.1209e-04 (6.9128e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.04)
+Epoch: [38][140/219]	Time  0.397 ( 0.471)	Data  0.001 ( 0.075)	Loss 3.8860e-04 (7.2327e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.08 (  0.04)
+Epoch: [38][150/219]	Time  0.388 ( 0.466)	Data  0.001 ( 0.070)	Loss 4.0485e-04 (7.1183e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [38][160/219]	Time  0.400 ( 0.462)	Data  0.001 ( 0.066)	Loss 4.5296e-04 (6.9631e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [38][170/219]	Time  0.400 ( 0.458)	Data  0.001 ( 0.062)	Loss 7.0125e-04 (6.8511e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [38][180/219]	Time  0.394 ( 0.454)	Data  0.001 ( 0.059)	Loss 5.7646e-04 (6.9042e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [38][190/219]	Time  0.398 ( 0.452)	Data  0.002 ( 0.056)	Loss 5.7506e-04 (6.9645e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.02 (  0.05)
+Epoch: [38][200/219]	Time  0.407 ( 0.449)	Data  0.001 ( 0.053)	Loss 6.2765e-04 (6.8905e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.05)
+Epoch: [38][210/219]	Time  0.398 ( 0.447)	Data  0.002 ( 0.051)	Loss 6.3769e-04 (6.9236e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.11 (  0.05)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.549 (10.549)
+Test_reference: [10/28]	Time  0.286 ( 1.150)
+Test_reference: [20/28]	Time  0.313 ( 0.709)
+Test_query: [ 0/55]	Time 10.618 ( 0.927)
+Test_query: [10/55]	Time  0.054 ( 0.865)
+Test_query: [20/55]	Time  0.054 ( 0.795)
+Test_query: [30/55]	Time  0.054 ( 0.745)
+Test_query: [40/55]	Time  0.054 ( 0.698)
+Test_query: [50/55]	Time  0.528 ( 0.677)
+Percentage-top1:3.7015945330296125, top5:10.70615034168565, top10:16.287015945330296, top1%:22.15261958997722, time:0.20087409019470215
+start epoch:39, date:2026-07-16 04:43:54.807954
+Epoch: [39][  0/219]	Time 10.956 (10.956)	Data 10.605 (10.605)	Loss 2.4513e-04 (2.4513e-04)	Mean-P   0.77 (  0.77)	Mean-N   0.04 (  0.04)
+Epoch: [39][ 10/219]	Time  0.398 ( 1.359)	Data  0.002 ( 0.965)	Loss 1.2549e-03 (6.2806e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [39][ 20/219]	Time  0.397 ( 0.902)	Data  0.001 ( 0.506)	Loss 7.0599e-04 (7.4004e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [39][ 30/219]	Time  0.387 ( 0.740)	Data  0.001 ( 0.343)	Loss 2.0720e-03 (8.4080e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.08 (  0.04)
+Epoch: [39][ 40/219]	Time  0.397 ( 0.657)	Data  0.001 ( 0.260)	Loss 2.2586e-04 (9.2026e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [39][ 50/219]	Time  0.394 ( 0.606)	Data  0.001 ( 0.209)	Loss 6.0778e-04 (9.0057e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [39][ 60/219]	Time  0.403 ( 0.572)	Data  0.001 ( 0.175)	Loss 1.5317e-03 (8.8530e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [39][ 70/219]	Time  0.437 ( 0.548)	Data  0.001 ( 0.151)	Loss 7.0969e-04 (8.6363e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.04)
+Epoch: [39][ 80/219]	Time  0.405 ( 0.530)	Data  0.001 ( 0.132)	Loss 1.7692e-04 (8.1701e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.01 (  0.04)
+Epoch: [39][ 90/219]	Time  0.390 ( 0.515)	Data  0.002 ( 0.118)	Loss 1.6560e-03 (8.3223e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.06 (  0.04)
+Epoch: [39][100/219]	Time  0.392 ( 0.503)	Data  0.002 ( 0.106)	Loss 6.5035e-04 (8.2644e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [39][110/219]	Time  0.409 ( 0.493)	Data  0.001 ( 0.097)	Loss 3.6372e-04 (7.9391e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.00 (  0.04)
+Epoch: [39][120/219]	Time  0.402 ( 0.485)	Data  0.001 ( 0.089)	Loss 1.9517e-03 (7.9066e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.07 (  0.04)
+Epoch: [39][130/219]	Time  0.403 ( 0.479)	Data  0.001 ( 0.082)	Loss 3.1970e-04 (7.6436e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [39][140/219]	Time  0.409 ( 0.473)	Data  0.001 ( 0.077)	Loss 2.0286e-03 (7.7765e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [39][150/219]	Time  0.400 ( 0.468)	Data  0.001 ( 0.072)	Loss 1.6100e-03 (7.9290e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.03 (  0.04)
+Epoch: [39][160/219]	Time  0.401 ( 0.463)	Data  0.001 ( 0.067)	Loss 7.3326e-04 (7.8329e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.04 (  0.04)
+Epoch: [39][170/219]	Time  0.396 ( 0.459)	Data  0.002 ( 0.063)	Loss 8.9580e-04 (7.8433e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [39][180/219]	Time  0.400 ( 0.456)	Data  0.002 ( 0.060)	Loss 1.2023e-03 (7.7631e-04)	Mean-P   0.76 (  0.76)	Mean-N   0.05 (  0.04)
+Epoch: [39][190/219]	Time  0.409 ( 0.453)	Data  0.002 ( 0.057)	Loss 7.7949e-04 (7.8427e-04)	Mean-P   0.75 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [39][200/219]	Time  0.415 ( 0.450)	Data  0.001 ( 0.054)	Loss 8.6321e-04 (7.9942e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.02 (  0.04)
+Epoch: [39][210/219]	Time  0.393 ( 0.448)	Data  0.002 ( 0.052)	Loss 8.4568e-04 (7.8473e-04)	Mean-P   0.77 (  0.76)	Mean-N   0.05 (  0.04)
+model validate on cuda 0
+Test_reference: [ 0/28]	Time 10.473 (10.473)
+Test_reference: [10/28]	Time  0.287 ( 1.131)
+Test_reference: [20/28]	Time  0.166 ( 0.692)
+Test_query: [ 0/55]	Time 10.868 ( 0.923)
+Test_query: [10/55]	Time  0.054 ( 0.872)
+Test_query: [20/55]	Time  0.054 ( 0.803)
+Test_query: [30/55]	Time  0.054 ( 0.755)
+Test_query: [40/55]	Time  0.054 ( 0.708)
+Test_query: [50/55]	Time  0.382 ( 0.684)
+Percentage-top1:3.7015945330296125, top5:10.592255125284739, top10:16.343963553530752, top1%:21.981776765375855, time:0.20654630661010742
+Scan:[  0/220]	Time 10.505 (10.505)	Data 10.415 (10.415)
+Scan:[ 10/220]	Time  0.076 ( 1.268)	Data  0.000 ( 1.188)
+Scan:[ 20/220]	Time  0.077 ( 0.828)	Data  0.000 ( 0.749)
+Scan:[ 30/220]	Time  0.079 ( 0.679)	Data  0.000 ( 0.600)
+Scan:[ 40/220]	Time  0.082 ( 0.598)	Data  0.000 ( 0.518)
+Scan:[ 50/220]	Time  0.437 ( 0.548)	Data  0.349 ( 0.465)
+Scan:[ 60/220]	Time  0.420 ( 0.511)	Data  0.343 ( 0.429)
+Scan:[ 70/220]	Time  0.458 ( 0.484)	Data  0.381 ( 0.401)
+Scan:[ 80/220]	Time  0.555 ( 0.462)	Data  0.477 ( 0.379)
+Scan:[ 90/220]	Time  0.659 ( 0.448)	Data  0.567 ( 0.365)
+Scan:[100/220]	Time  0.472 ( 0.439)	Data  0.395 ( 0.356)
+Scan:[110/220]	Time  0.713 ( 0.428)	Data  0.615 ( 0.345)
+Scan:[120/220]	Time  0.364 ( 0.421)	Data  0.282 ( 0.337)
+Scan:[130/220]	Time  0.859 ( 0.413)	Data  0.783 ( 0.330)
+Scan:[140/220]	Time  0.710 ( 0.410)	Data  0.632 ( 0.327)
+Scan:[150/220]	Time  0.426 ( 0.405)	Data  0.346 ( 0.322)
+Scan:[160/220]	Time  0.099 ( 0.397)	Data  0.021 ( 0.314)
+Scan:[170/220]	Time  0.082 ( 0.394)	Data  0.000 ( 0.311)
+Scan:[180/220]	Time  0.097 ( 0.393)	Data  0.000 ( 0.310)
+Scan:[190/220]	Time  0.083 ( 0.390)	Data  0.000 ( 0.307)
+Scan:[200/220]	Time  0.081 ( 0.388)	Data  0.000 ( 0.305)
+Scan:[210/220]	Time  0.088 ( 0.384)	Data  0.000 ( 0.301)
+Scan:[ 0/55]	Time 10.683 (10.683)	Data 10.603 (10.603)
+Scan:[10/55]	Time  0.695 ( 1.270)	Data  0.620 ( 1.196)
+Scan:[20/55]	Time  0.623 ( 0.811)	Data  0.551 ( 0.737)
+Scan:[30/55]	Time  0.897 ( 0.678)	Data  0.816 ( 0.604)
+Scan:[40/55]	Time  0.433 ( 0.587)	Data  0.358 ( 0.513)
+Scan:[50/55]	Time  0.358 ( 0.538)	Data  0.286 ( 0.464)
+[rank0]:[W716 04:48:27.444260415 ProcessGroupNCCL.cpp:1479] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:400: UserWarning: resource_tracker: There appear to be 42 leaked semaphore objects to clean up at shutdown: {'/mp-ixj3dhku', '/mp-cyeea02d', '/mp-thjxztqv', '/mp-jldt8kax', '/mp-p260q8u6', '/mp-5pni3rft', '/mp-8wm5naka', '/mp-pdugjj7u', '/mp-_2aonrs5', '/mp-nfw_nwf4', '/mp-8xbf6_if', '/mp-g9n_i433', '/mp-_cnkmbar', '/mp-50yq7nms', '/mp-ki92olzm', '/mp-4qg3irc1', '/mp-e0cn3toy', '/mp-ks5v_h6h', '/mp-w1z2xyw8', '/mp-52wl3buk', '/mp-4swx4tjy', '/mp-8rex7t5z', '/mp-i96n5y98', '/mp-exv5ei4b', '/mp-ooqb189g', '/mp-oc7wm0l9', '/mp-_6a2m074', '/mp-aisql342', '/mp-sudkp5sq', '/mp-xyb6ooum', '/mp-tlox436j', '/mp-v1444bq6', '/mp-xdu5xbxz', '/mp-6qgjs410', '/mp-do5oiia2', '/mp-c2isqfb0', '/mp-xyi56m39', '/mp-blfoyyqb', '/mp-1s3sk8v4', '/mp-4lldbu36', '/mp-lvdarv9h', '/mp-1r_5gonv'}
+  warnings.warn(
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-ixj3dhku': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-cyeea02d': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-thjxztqv': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-jldt8kax': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-p260q8u6': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-5pni3rft': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-8wm5naka': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-pdugjj7u': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-_2aonrs5': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-nfw_nwf4': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-8xbf6_if': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-g9n_i433': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-_cnkmbar': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-50yq7nms': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-ki92olzm': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-4qg3irc1': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-e0cn3toy': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-ks5v_h6h': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-w1z2xyw8': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-52wl3buk': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-4swx4tjy': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-8rex7t5z': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-i96n5y98': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-exv5ei4b': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-ooqb189g': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-oc7wm0l9': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-_6a2m074': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-aisql342': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-sudkp5sq': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-xyb6ooum': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-tlox436j': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-v1444bq6': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-xdu5xbxz': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-6qgjs410': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-do5oiia2': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-c2isqfb0': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-xyi56m39': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-blfoyyqb': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-1s3sk8v4': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-4lldbu36': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-lvdarv9h': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))
+<conda>/envs/cvgeo-transgeo/lib/python3.13/multiprocessing/resource_tracker.py:416: UserWarning: resource_tracker: '/mp-1r_5gonv': [Errno 2] No such file or directory
+  warnings.warn('resource_tracker: %r: %s' % (name, e))

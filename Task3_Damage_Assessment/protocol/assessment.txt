@@ -1,0 +1,21 @@
+Classify post-disaster Volunteered Geographic Information (VGI) images by visible damage evidence only.
+
+{context_note}Use exactly these six indicators, in this order:
+{indicators}
+
+Scoring scheme:
+0 = Low: no visible damage or only minor/localized impact.
+1 = Medium: clear but partial damage or moderate disruption.
+2 = High: severe, widespread, or function-disrupting damage.
+
+Severity mapping:
+{severity_mapping}
+
+Output requirement:
+Respond with ONLY a valid JSON array, without markdown code fences or extra commentary. The array must contain exactly 6 objects, one per indicator, in the order listed above. Each object must have exactly these keys:
+- "vgi_filename": string, the exact filename of this image
+- "indicator_name": string, one of the 6 indicator names above
+- "reasoning": string, concise visual-evidence explanation for this indicator
+- "indicator_score": integer, 0, 1, or 2
+- "total_score": integer, sum of the 6 indicator scores, same value in all 6 objects
+- "damage_severity_level": string, the overall damage severity level, same value in all 6 objects
